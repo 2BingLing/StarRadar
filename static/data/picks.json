@@ -1,172 +1,491 @@
 [
   {
     "repo": {
-      "owner": "dazacode",
-      "name": "vilauncher",
-      "full_name": "dazacode/vilauncher",
-      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
-      "stars": 993,
-      "forks": 98,
-      "open_issues": 21,
-      "created_at": "2026-11-27T01:11:31+00:00",
-      "pushed_at": "2026-12-04T05:01:39+00:00",
-      "updated_at": "2026-12-05T15:00:24+00:00",
+      "owner": "crafter-station",
+      "name": "Muelle",
+      "full_name": "crafter-station/Muelle",
+      "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.",
+      "stars": 998,
+      "forks": 88,
+      "open_issues": 6,
+      "created_at": "2026-11-14T00:21:28+00:00",
+      "pushed_at": "2026-12-06T14:54:30+00:00",
+      "updated_at": "2026-12-06T14:51:04+00:00",
       "topics": [
-        "game-tools",
-        "gta",
-        "launcher",
-        "rockstar",
-        "rockstar-games",
-        "rockstargames",
+        "app-desktop",
+        "astro",
+        "macos",
+        "muelle",
         "rust",
+        "task-bar",
         "tauri",
         "windows"
       ],
       "language": "Rust",
-      "license": "GPL-3.0",
-      "homepage": "https://fluxer.gg/U4KIVqnB",
-      "html_url": "https://github.com/dazacode/vilauncher",
+      "license": "MIT",
+      "homepage": "https://muelle.crafter.run",
+      "html_url": "https://github.com/crafter-station/Muelle",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 892,
+      "stars_7d_ago": 903,
       "star_series": [
         {
-          "d": "11-06",
-          "s": 892
-        },
-        {
           "d": "11-07",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-08",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-09",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-10",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-11",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-12",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-13",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-14",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-15",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-16",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-17",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-18",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-19",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-20",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-21",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-22",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-23",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-24",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-25",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-26",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-27",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-28",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-29",
-          "s": 892
+          "s": 903
         },
         {
           "d": "11-30",
-          "s": 892
+          "s": 903
         },
         {
           "d": "12-01",
-          "s": 892
+          "s": 903
         },
         {
           "d": "12-02",
-          "s": 918
+          "s": 903
         },
         {
           "d": "12-03",
-          "s": 942
+          "s": 903
         },
         {
           "d": "12-04",
-          "s": 964
+          "s": 932
         },
         {
           "d": "12-05",
-          "s": 993
+          "s": 974
+        },
+        {
+          "d": "12-06",
+          "s": 998
         }
       ]
     },
     "score": {
-      "score": 100.0,
+      "score": 99.89,
       "breakdown": {
-        "vel": 77,
+        "vel": 86,
         "acc": 99,
-        "health": 89,
-        "fresh": 98,
+        "health": 88,
+        "fresh": 94,
         "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 90.81,
+      "explanation": "Muelle 是 Rust 开源项目，主打「A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect.」；处于中早期增长，本周涨速 14 star/天，涨速在加快；社区健康（fork/star 比 8.8%，6 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "elripalda",
+      "name": "RecompLauncher",
+      "full_name": "elripalda/RecompLauncher",
+      "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
+      "stars": 4988,
+      "forks": 143,
+      "open_issues": 187,
+      "created_at": "2026-10-29T06:03:48+00:00",
+      "pushed_at": "2026-12-06T14:02:17+00:00",
+      "updated_at": "2026-12-06T15:07:10+00:00",
+      "topics": [],
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/elripalda/RecompLauncher",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4818,
+      "star_series": [
+        {
+          "d": "11-07",
+          "s": 4818
+        },
+        {
+          "d": "11-08",
+          "s": 4818
+        },
+        {
+          "d": "11-09",
+          "s": 4818
+        },
+        {
+          "d": "11-10",
+          "s": 4818
+        },
+        {
+          "d": "11-11",
+          "s": 4818
+        },
+        {
+          "d": "11-12",
+          "s": 4818
+        },
+        {
+          "d": "11-13",
+          "s": 4818
+        },
+        {
+          "d": "11-14",
+          "s": 4818
+        },
+        {
+          "d": "11-15",
+          "s": 4818
+        },
+        {
+          "d": "11-16",
+          "s": 4818
+        },
+        {
+          "d": "11-17",
+          "s": 4818
+        },
+        {
+          "d": "11-18",
+          "s": 4818
+        },
+        {
+          "d": "11-19",
+          "s": 4818
+        },
+        {
+          "d": "11-20",
+          "s": 4818
+        },
+        {
+          "d": "11-21",
+          "s": 4818
+        },
+        {
+          "d": "11-22",
+          "s": 4818
+        },
+        {
+          "d": "11-23",
+          "s": 4818
+        },
+        {
+          "d": "11-24",
+          "s": 4818
+        },
+        {
+          "d": "11-25",
+          "s": 4818
+        },
+        {
+          "d": "11-26",
+          "s": 4818
+        },
+        {
+          "d": "11-27",
+          "s": 4818
+        },
+        {
+          "d": "11-28",
+          "s": 4818
+        },
+        {
+          "d": "11-29",
+          "s": 4818
+        },
+        {
+          "d": "11-30",
+          "s": 4818
+        },
+        {
+          "d": "12-01",
+          "s": 4818
+        },
+        {
+          "d": "12-02",
+          "s": 4818
+        },
+        {
+          "d": "12-03",
+          "s": 4818
+        },
+        {
+          "d": "12-04",
+          "s": 4818
+        },
+        {
+          "d": "12-05",
+          "s": 4887
+        },
+        {
+          "d": "12-06",
+          "s": 4988
+        }
+      ]
+    },
+    "score": {
+      "score": 91.9,
+      "breakdown": {
+        "vel": 100,
+        "acc": 99,
+        "health": 60,
+        "fresh": 90,
+        "signal": 55
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 83.54,
+      "explanation": "RecompLauncher 是 Rust 开源项目，主打「PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.」；处于中早期增长，本周涨速 24 star/天，涨速在加快；开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "dsta022",
+      "name": "Loop-Engineering-for-VLA",
+      "full_name": "dsta022/Loop-Engineering-for-VLA",
+      "description": "Toolkit for collecting, merging, auditing, visualizing, and publishing RGB/RGB-D LeRobot VLA datasets.",
+      "stars": 1000,
+      "forks": 82,
+      "open_issues": 0,
+      "created_at": "2026-05-30T09:53:31+00:00",
+      "pushed_at": "2026-12-04T03:32:58+00:00",
+      "updated_at": "2026-12-06T15:01:35+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": null,
+      "html_url": "https://github.com/dsta022/Loop-Engineering-for-VLA",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 947,
+      "star_series": [
+        {
+          "d": "11-07",
+          "s": 789
+        },
+        {
+          "d": "11-08",
+          "s": 799
+        },
+        {
+          "d": "11-09",
+          "s": 809
+        },
+        {
+          "d": "11-10",
+          "s": 820
+        },
+        {
+          "d": "11-11",
+          "s": 829
+        },
+        {
+          "d": "11-12",
+          "s": 838
+        },
+        {
+          "d": "11-13",
+          "s": 841
+        },
+        {
+          "d": "11-14",
+          "s": 842
+        },
+        {
+          "d": "11-15",
+          "s": 844
+        },
+        {
+          "d": "11-16",
+          "s": 853
+        },
+        {
+          "d": "11-17",
+          "s": 858
+        },
+        {
+          "d": "11-18",
+          "s": 863
+        },
+        {
+          "d": "11-19",
+          "s": 863
+        },
+        {
+          "d": "11-20",
+          "s": 867
+        },
+        {
+          "d": "11-21",
+          "s": 877
+        },
+        {
+          "d": "11-22",
+          "s": 886
+        },
+        {
+          "d": "11-23",
+          "s": 897
+        },
+        {
+          "d": "11-24",
+          "s": 908
+        },
+        {
+          "d": "11-25",
+          "s": 921
+        },
+        {
+          "d": "11-26",
+          "s": 926
+        },
+        {
+          "d": "11-27",
+          "s": 938
+        },
+        {
+          "d": "11-28",
+          "s": 946
+        },
+        {
+          "d": "11-29",
+          "s": 946
+        },
+        {
+          "d": "11-30",
+          "s": 947
+        },
+        {
+          "d": "12-01",
+          "s": 957
+        },
+        {
+          "d": "12-02",
+          "s": 960
+        },
+        {
+          "d": "12-03",
+          "s": 968
+        },
+        {
+          "d": "12-04",
+          "s": 983
+        },
+        {
+          "d": "12-05",
+          "s": 994
+        },
+        {
+          "d": "12-06",
+          "s": 1000
+        }
+      ]
+    },
+    "score": {
+      "score": 74.68,
+      "breakdown": {
+        "vel": 69,
+        "acc": 51,
+        "health": 87,
+        "fresh": 48,
+        "signal": 55
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 88.43,
-      "explanation": "vilauncher 是 Rust 开源项目，主打「VILauncher: install, update and play community game projects. You bring your own game build.」；处于增长早期，本周涨速 14 star/天，涨速在加快；社区健康（fork/star 比 9.9%，21 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 62.24,
+      "explanation": "Loop-Engineering-for-VLA 是 Python 开源项目，主打「Toolkit for collecting, merging, auditing, visualizing, and publishing RGB/RGB-D LeRobot VLA datasets.」；处于增长早期，本周涨速 7.6 star/天；社区健康（fork/star 比 8.2%，0 个 open issue）。"
     }
   },
   {
@@ -175,12 +494,12 @@
       "name": "scrawl",
       "full_name": "kitlangton/scrawl",
       "description": "Show an agent a problem: mark up, record, send",
-      "stars": 993,
+      "stars": 996,
       "forks": 105,
-      "open_issues": 52,
+      "open_issues": 53,
       "created_at": "2026-10-14T23:21:44+00:00",
       "pushed_at": "2026-11-30T04:11:59+00:00",
-      "updated_at": "2026-12-05T07:02:27+00:00",
+      "updated_at": "2026-12-06T04:44:34+00:00",
       "topics": [
         "ai-agents",
         "claude-code",
@@ -199,79 +518,75 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 973,
+      "stars_7d_ago": 975,
       "star_series": [
         {
-          "d": "11-06",
-          "s": 947
-        },
-        {
           "d": "11-07",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-08",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-09",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-10",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-11",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-12",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-13",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-14",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-15",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-16",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-17",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-18",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-19",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-20",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-21",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-22",
-          "s": 947
+          "s": 954
         },
         {
           "d": "11-23",
-          "s": 953
+          "s": 954
         },
         {
           "d": "11-24",
@@ -319,15 +634,19 @@
         },
         {
           "d": "12-05",
-          "s": 993
+          "s": 995
+        },
+        {
+          "d": "12-06",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 68.03,
+      "score": 73.45,
       "breakdown": {
-        "vel": 38,
-        "acc": 44,
+        "vel": 45,
+        "acc": 50,
         "health": 83,
         "fresh": 86,
         "signal": 85
@@ -335,509 +654,168 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 56.69,
-      "explanation": "scrawl 是 Rust 开源项目，主打「Show an agent a problem: mark up, record, send」；处于增长早期；社区健康（fork/star 比 10.6%，52 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 61.21,
+      "explanation": "scrawl 是 Rust 开源项目，主打「Show an agent a problem: mark up, record, send」；处于增长早期，本周涨速 3.0 star/天；社区健康（fork/star 比 10.5%，53 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "agent-sh",
-      "name": "computer-use-linux",
-      "full_name": "agent-sh/computer-use-linux",
-      "description": "Native Linux desktop control for AI agents (MCP, Pi, CLI): semantic AT-SPI trees, screenshots, window targeting, and input across GNOME, KDE, Hyprland, niri, COSMIC, i3, Sway, labwc and other wlroots compositors, and X11.",
-      "stars": 992,
-      "forks": 118,
-      "open_issues": 0,
-      "created_at": "2026-05-13T20:56:23+00:00",
-      "pushed_at": "2026-12-04T16:45:51+00:00",
-      "updated_at": "2026-12-05T10:55:46+00:00",
-      "topics": [
-        "accessibility",
-        "agent",
-        "ai",
-        "at-spi",
-        "claude",
-        "codex",
-        "computer-use",
-        "gnome",
-        "hermes-agent",
-        "hyprland",
-        "kde",
-        "linux",
-        "llm",
-        "mcp",
-        "rust",
-        "skill",
-        "sway",
-        "wayland",
-        "x11",
-        "ydotool"
-      ],
-      "language": "Rust",
+      "owner": "DannyMac180",
+      "name": "skills",
+      "full_name": "DannyMac180/skills",
+      "description": "AI agent skills created by me: Dan McAteer",
+      "stars": 996,
+      "forks": 75,
+      "open_issues": 3,
+      "created_at": "2026-05-29T14:54:55+00:00",
+      "pushed_at": "2026-12-06T13:04:44+00:00",
+      "updated_at": "2026-12-06T14:57:27+00:00",
+      "topics": [],
+      "language": "TypeScript",
       "license": "MIT",
       "homepage": null,
-      "html_url": "https://github.com/agent-sh/computer-use-linux",
+      "html_url": "https://github.com/DannyMac180/skills",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 965,
+      "stars_7d_ago": 925,
       "star_series": [
         {
-          "d": "11-06",
-          "s": 949
-        },
-        {
           "d": "11-07",
-          "s": 949
+          "s": 759
         },
         {
           "d": "11-08",
-          "s": 949
+          "s": 768
         },
         {
           "d": "11-09",
-          "s": 949
+          "s": 777
         },
         {
           "d": "11-10",
-          "s": 949
+          "s": 782
         },
         {
           "d": "11-11",
-          "s": 949
+          "s": 788
         },
         {
           "d": "11-12",
-          "s": 949
+          "s": 794
         },
         {
           "d": "11-13",
-          "s": 949
+          "s": 797
         },
         {
           "d": "11-14",
-          "s": 949
+          "s": 801
         },
         {
           "d": "11-15",
-          "s": 949
+          "s": 803
         },
         {
           "d": "11-16",
-          "s": 949
+          "s": 805
         },
         {
           "d": "11-17",
-          "s": 949
+          "s": 806
         },
         {
           "d": "11-18",
-          "s": 949
+          "s": 806
         },
         {
           "d": "11-19",
-          "s": 949
+          "s": 806
         },
         {
           "d": "11-20",
-          "s": 949
+          "s": 807
         },
         {
           "d": "11-21",
-          "s": 949
+          "s": 808
         },
         {
           "d": "11-22",
-          "s": 949
+          "s": 808
         },
         {
           "d": "11-23",
-          "s": 949
+          "s": 808
         },
         {
           "d": "11-24",
-          "s": 949
+          "s": 808
         },
         {
           "d": "11-25",
-          "s": 949
+          "s": 809
         },
         {
           "d": "11-26",
-          "s": 950
+          "s": 813
         },
         {
           "d": "11-27",
-          "s": 953
+          "s": 834
         },
         {
           "d": "11-28",
-          "s": 959
+          "s": 843
         },
         {
           "d": "11-29",
-          "s": 965
+          "s": 887
         },
         {
           "d": "11-30",
-          "s": 971
+          "s": 925
         },
         {
           "d": "12-01",
-          "s": 978
+          "s": 942
         },
         {
           "d": "12-02",
-          "s": 981
+          "s": 955
         },
         {
           "d": "12-03",
-          "s": 984
+          "s": 969
         },
         {
           "d": "12-04",
-          "s": 989
+          "s": 983
         },
         {
           "d": "12-05",
-          "s": 992
+          "s": 989
+        },
+        {
+          "d": "12-06",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 66.56,
+      "score": 72.21,
       "breakdown": {
-        "vel": 45,
-        "acc": 67,
-        "health": 100,
-        "fresh": 44,
-        "signal": 70
+        "vel": 78,
+        "acc": 40,
+        "health": 84,
+        "fresh": 48,
+        "signal": 55
       },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 60.51,
-      "explanation": "computer-use-linux 是 Rust 开源项目，主打「Native Linux desktop control for AI agents (MCP, Pi, CLI): semantic AT-SPI trees, screenshots, window targeting, and input across GNOME, KDE, Hyprland, niri, COSMIC, i3, Sway, labwc and other wlroots compositors, and X11.」；处于中早期增长，本周涨速 3.9 star/天；社区健康（fork/star 比 11.9%，0 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "NuvioMedia",
-      "name": "NuvioTVSmart",
-      "full_name": "NuvioMedia/NuvioTVSmart",
-      "description": "Official Nuvio WebOS, TizenOS Repository",
-      "stars": 998,
-      "forks": 237,
-      "open_issues": 1,
-      "created_at": "2026-03-12T10:33:34+00:00",
-      "pushed_at": "2026-12-04T23:32:53+00:00",
-      "updated_at": "2026-12-05T11:43:48+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "GPL-3.0",
-      "homepage": "https://nuvio.tv",
-      "html_url": "https://github.com/NuvioMedia/NuvioTVSmart",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 983,
-      "star_series": [
-        {
-          "d": "11-06",
-          "s": 983
-        },
-        {
-          "d": "11-07",
-          "s": 983
-        },
-        {
-          "d": "11-08",
-          "s": 983
-        },
-        {
-          "d": "11-09",
-          "s": 983
-        },
-        {
-          "d": "11-10",
-          "s": 983
-        },
-        {
-          "d": "11-11",
-          "s": 983
-        },
-        {
-          "d": "11-12",
-          "s": 983
-        },
-        {
-          "d": "11-13",
-          "s": 983
-        },
-        {
-          "d": "11-14",
-          "s": 983
-        },
-        {
-          "d": "11-15",
-          "s": 983
-        },
-        {
-          "d": "11-16",
-          "s": 983
-        },
-        {
-          "d": "11-17",
-          "s": 983
-        },
-        {
-          "d": "11-18",
-          "s": 983
-        },
-        {
-          "d": "11-19",
-          "s": 983
-        },
-        {
-          "d": "11-20",
-          "s": 983
-        },
-        {
-          "d": "11-21",
-          "s": 983
-        },
-        {
-          "d": "11-22",
-          "s": 983
-        },
-        {
-          "d": "11-23",
-          "s": 983
-        },
-        {
-          "d": "11-24",
-          "s": 983
-        },
-        {
-          "d": "11-25",
-          "s": 983
-        },
-        {
-          "d": "11-26",
-          "s": 983
-        },
-        {
-          "d": "11-27",
-          "s": 983
-        },
-        {
-          "d": "11-28",
-          "s": 983
-        },
-        {
-          "d": "11-29",
-          "s": 983
-        },
-        {
-          "d": "11-30",
-          "s": 983
-        },
-        {
-          "d": "12-01",
-          "s": 989
-        },
-        {
-          "d": "12-02",
-          "s": 989
-        },
-        {
-          "d": "12-03",
-          "s": 993
-        },
-        {
-          "d": "12-04",
-          "s": 995
-        },
-        {
-          "d": "12-05",
-          "s": 998
-        }
-      ]
-    },
-    "score": {
-      "score": 60.48,
-      "breakdown": {
-        "vel": 32,
-        "acc": 89,
-        "health": 100,
-        "fresh": 27,
-        "signal": 70
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 54.99,
-      "explanation": "NuvioTVSmart 是 JavaScript 开源项目，主打「Official Nuvio WebOS, TizenOS Repository」；处于中早期增长，涨速在加快；社区健康（fork/star 比 23.7%，1 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "DrEAmSs59",
-      "name": "CS2-insight-agent",
-      "full_name": "DrEAmSs59/CS2-insight-agent",
-      "description": "CS2 一站式创作套件：Demo 库与分析（高光/下饭/仿实战POV/2D 回放/热力图/饰品换肤），OBS 自动录制成片，合辑工作台 + LiteCut 多轨精剪，可选 LLM 毒舌锐评。0 注入、0 Hook、0 逆向游戏进程，本地回放低风险。",
-      "stars": 1000,
-      "forks": 60,
-      "open_issues": 10,
-      "created_at": "2026-04-14T14:58:43+00:00",
-      "pushed_at": "2026-12-04T01:43:31+00:00",
-      "updated_at": "2026-12-04T15:57:05+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "homepage": "ciacut.cc",
-      "html_url": "https://github.com/DrEAmSs59/CS2-insight-agent",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 992,
-      "star_series": [
-        {
-          "d": "11-06",
-          "s": 967
-        },
-        {
-          "d": "11-07",
-          "s": 967
-        },
-        {
-          "d": "11-08",
-          "s": 967
-        },
-        {
-          "d": "11-09",
-          "s": 967
-        },
-        {
-          "d": "11-10",
-          "s": 968
-        },
-        {
-          "d": "11-11",
-          "s": 971
-        },
-        {
-          "d": "11-12",
-          "s": 972
-        },
-        {
-          "d": "11-13",
-          "s": 974
-        },
-        {
-          "d": "11-14",
-          "s": 976
-        },
-        {
-          "d": "11-15",
-          "s": 977
-        },
-        {
-          "d": "11-16",
-          "s": 979
-        },
-        {
-          "d": "11-17",
-          "s": 980
-        },
-        {
-          "d": "11-18",
-          "s": 981
-        },
-        {
-          "d": "11-19",
-          "s": 981
-        },
-        {
-          "d": "11-20",
-          "s": 981
-        },
-        {
-          "d": "11-21",
-          "s": 981
-        },
-        {
-          "d": "11-22",
-          "s": 983
-        },
-        {
-          "d": "11-23",
-          "s": 984
-        },
-        {
-          "d": "11-24",
-          "s": 987
-        },
-        {
-          "d": "11-25",
-          "s": 987
-        },
-        {
-          "d": "11-26",
-          "s": 987
-        },
-        {
-          "d": "11-27",
-          "s": 987
-        },
-        {
-          "d": "11-28",
-          "s": 989
-        },
-        {
-          "d": "11-29",
-          "s": 992
-        },
-        {
-          "d": "11-30",
-          "s": 995
-        },
-        {
-          "d": "12-01",
-          "s": 995
-        },
-        {
-          "d": "12-02",
-          "s": 997
-        },
-        {
-          "d": "12-03",
-          "s": 998
-        },
-        {
-          "d": "12-04",
-          "s": 1000
-        },
-        {
-          "d": "12-05",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 45.27,
-      "breakdown": {
-        "vel": 22,
-        "acc": 47,
-        "health": 77,
-        "fresh": 36,
-        "signal": 70
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 41.15,
-      "explanation": "CS2-insight-agent 是 Python 开源项目，主打「CS2 一站式创作套件：Demo 库与分析（高光/下饭/仿实战POV/2D 回放/热力图/饰品换肤），OBS 自动录制成片，合辑工作台 + LiteCut 多轨精剪，可选 LLM 毒舌锐评。0 注入、0 Hook、0 逆向游戏进程，本地回放低风险。」；处于中早期增长；社区健康（fork/star 比 6.0%，10 个 open issue）。"
+      "base_score": 60.18,
+      "explanation": "skills 是 TypeScript 开源项目，主打「AI agent skills created by me: Dan McAteer」；处于增长早期，本周涨速 10 star/天；社区健康（fork/star 比 7.5%，3 个 open issue）。"
     }
   }
 ]
