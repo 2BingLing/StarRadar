@@ -1,155 +1,163 @@
 [
   {
     "repo": {
-      "owner": "lengsukq",
-      "name": "OpalDesk",
-      "full_name": "lengsukq/OpalDesk",
-      "description": "Root-free Android multi-display desktop workstation (LocalDeX, native macOS streaming & Type-C external display) with Liquid Glass window engine.",
+      "owner": "synvia-corp",
+      "name": "Open-Higgsfield",
+      "full_name": "synvia-corp/Open-Higgsfield",
+      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
       "stars": 200,
-      "forks": 13,
-      "open_issues": 3,
-      "created_at": "2026-11-22T08:33:24+00:00",
-      "pushed_at": "2026-12-07T11:15:55+00:00",
-      "updated_at": "2026-12-07T16:50:58+00:00",
+      "forks": 43,
+      "open_issues": 0,
+      "created_at": "2026-12-04T00:36:38+00:00",
+      "pushed_at": "2026-12-06T21:34:41+00:00",
+      "updated_at": "2026-12-08T17:29:13+00:00",
       "topics": [
-        "android",
-        "desktop-mode",
-        "dex",
-        "jetpack-compose",
-        "kotlin",
-        "macos",
-        "no-root",
-        "screen-mirroring",
-        "shizuku",
-        "swiftui"
+        "ai-agent",
+        "ai-video",
+        "fastapi",
+        "flux",
+        "generative-ai",
+        "higgsfield",
+        "higgsfield-alternative",
+        "image-generation",
+        "kling",
+        "mcp",
+        "open-higgsfield",
+        "open-source",
+        "seedance",
+        "self-hosted",
+        "text-to-image",
+        "text-to-video",
+        "video-generation",
+        "wan"
       ],
-      "language": "Kotlin",
+      "language": "JavaScript",
       "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/lengsukq/OpalDesk",
+      "homepage": "https://videorouter.sh/open-higgsfield/docs",
+      "html_url": "https://github.com/synvia-corp/Open-Higgsfield",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 118,
+      "stars_7d_ago": 52,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 118
-        },
-        {
           "d": "11-09",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-10",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-11",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-12",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-13",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-14",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-15",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-16",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-17",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-18",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-19",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-20",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-21",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-22",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-23",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-24",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-25",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-26",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-27",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-28",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-29",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-30",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-01",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-02",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-03",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-04",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-05",
-          "s": 174
+          "s": 52
         },
         {
           "d": "12-06",
-          "s": 189
+          "s": 90
         },
         {
           "d": "12-07",
+          "s": 163
+        },
+        {
+          "d": "12-08",
           "s": 200
         }
       ]
@@ -157,172 +165,174 @@
     "score": {
       "score": 100.0,
       "breakdown": {
-        "vel": 79,
+        "vel": 88,
         "acc": 99,
-        "health": 74,
-        "fresh": 96,
-        "signal": 70
+        "health": 100,
+        "fresh": 99,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 83.98,
-      "explanation": "OpalDesk 是 Kotlin 开源项目，主打「Root-free Android multi-display desktop workstation (LocalDeX, native macOS streaming & Type-C external display) with Liquid Glass window engine.」；处于增长早期，本周涨速 12 star/天，涨速在加快；社区健康（fork/star 比 6.5%，3 个 open issue）、开发活跃。"
+      "base_score": 95.86,
+      "explanation": "Open-Higgsfield 是 JavaScript 开源项目，主打「Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.」；处于增长早期，本周涨速 21 star/天，涨速在加快；社区健康（fork/star 比 21.5%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "open-net-worth-ai",
-      "name": "open-net-worth",
-      "full_name": "open-net-worth-ai/open-net-worth",
-      "description": "Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.",
+      "owner": "sherwinvishesh",
+      "name": "clara",
+      "full_name": "sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "stars": 995,
-      "forks": 64,
-      "open_issues": 49,
-      "created_at": "2026-10-15T14:27:55+00:00",
-      "pushed_at": "2026-12-07T17:05:24+00:00",
-      "updated_at": "2026-12-07T18:06:07+00:00",
+      "forks": 164,
+      "open_issues": 5,
+      "created_at": "2026-11-26T23:46:06+00:00",
+      "pushed_at": "2026-12-08T07:02:13+00:00",
+      "updated_at": "2026-12-08T16:38:11+00:00",
       "topics": [
-        "agentic-trader",
-        "agentic-trading-team",
-        "ai-agent",
-        "budgeting",
-        "envelope-budgeting",
-        "investment-tracker",
-        "local-first",
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
         "mcp",
-        "net-worth",
-        "personal-finance",
-        "self-hosted",
-        "ynab-alternative"
+        "model-context-protocol",
+        "project-management",
+        "typescript"
       ],
-      "language": "Python",
-      "license": "AGPL-3.0",
-      "homepage": "https://opennetworth.ai",
-      "html_url": "https://github.com/open-net-worth-ai/open-net-worth",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "homepage": "https://sherwinvishesh.github.io/clara/",
+      "html_url": "https://github.com/sherwinvishesh/clara",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 803,
+      "stars_7d_ago": 740,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 803
-        },
-        {
           "d": "11-09",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-10",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-11",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-12",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-13",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-14",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-15",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-16",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-17",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-18",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-19",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-20",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-21",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-22",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-23",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-24",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-25",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-26",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-27",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-28",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-29",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-30",
-          "s": 803
+          "s": 740
         },
         {
           "d": "12-01",
-          "s": 803
+          "s": 740
         },
         {
           "d": "12-02",
-          "s": 803
+          "s": 740
         },
         {
           "d": "12-03",
-          "s": 817
+          "s": 781
         },
         {
           "d": "12-04",
-          "s": 854
+          "s": 845
         },
         {
           "d": "12-05",
-          "s": 946
+          "s": 945
         },
         {
           "d": "12-06",
-          "s": 948
+          "s": 966
         },
         {
           "d": "12-07",
+          "s": 986
+        },
+        {
+          "d": "12-08",
           "s": 995
         }
       ]
@@ -332,15 +342,175 @@
       "breakdown": {
         "vel": 100,
         "acc": 99,
-        "health": 69,
-        "fresh": 85,
-        "signal": 85
+        "health": 99,
+        "fresh": 97,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 89.1,
-      "explanation": "open-net-worth 是 Python 开源项目，主打「Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.」；处于增长早期，本周涨速 27 star/天，涨速在加快；项目元数据完整、开发活跃。"
+      "base_score": 99.25,
+      "explanation": "clara 是 TypeScript 开源项目，主打「Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.」；处于增长早期，本周涨速 36 star/天，涨速在加快；社区健康（fork/star 比 16.5%，5 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "uernamezzj",
+      "name": "WorkBuddy-Prompt-Patcher",
+      "full_name": "uernamezzj/WorkBuddy-Prompt-Patcher",
+      "description": "WorkBuddy desktop client system prompt backup/patching/customization tool",
+      "stars": 999,
+      "forks": 304,
+      "open_issues": 2,
+      "created_at": "2026-07-23T11:39:33+00:00",
+      "pushed_at": "2026-12-07T04:33:29+00:00",
+      "updated_at": "2026-12-08T17:24:45+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": null,
+      "homepage": null,
+      "html_url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 919,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 919
+        },
+        {
+          "d": "11-10",
+          "s": 919
+        },
+        {
+          "d": "11-11",
+          "s": 919
+        },
+        {
+          "d": "11-12",
+          "s": 919
+        },
+        {
+          "d": "11-13",
+          "s": 919
+        },
+        {
+          "d": "11-14",
+          "s": 919
+        },
+        {
+          "d": "11-15",
+          "s": 919
+        },
+        {
+          "d": "11-16",
+          "s": 919
+        },
+        {
+          "d": "11-17",
+          "s": 919
+        },
+        {
+          "d": "11-18",
+          "s": 919
+        },
+        {
+          "d": "11-19",
+          "s": 919
+        },
+        {
+          "d": "11-20",
+          "s": 919
+        },
+        {
+          "d": "11-21",
+          "s": 919
+        },
+        {
+          "d": "11-22",
+          "s": 919
+        },
+        {
+          "d": "11-23",
+          "s": 919
+        },
+        {
+          "d": "11-24",
+          "s": 919
+        },
+        {
+          "d": "11-25",
+          "s": 919
+        },
+        {
+          "d": "11-26",
+          "s": 919
+        },
+        {
+          "d": "11-27",
+          "s": 919
+        },
+        {
+          "d": "11-28",
+          "s": 919
+        },
+        {
+          "d": "11-29",
+          "s": 919
+        },
+        {
+          "d": "11-30",
+          "s": 919
+        },
+        {
+          "d": "12-01",
+          "s": 919
+        },
+        {
+          "d": "12-02",
+          "s": 919
+        },
+        {
+          "d": "12-03",
+          "s": 919
+        },
+        {
+          "d": "12-04",
+          "s": 919
+        },
+        {
+          "d": "12-05",
+          "s": 919
+        },
+        {
+          "d": "12-06",
+          "s": 929
+        },
+        {
+          "d": "12-07",
+          "s": 960
+        },
+        {
+          "d": "12-08",
+          "s": 999
+        }
+      ]
+    },
+    "score": {
+      "score": 83.27,
+      "breakdown": {
+        "vel": 71,
+        "acc": 99,
+        "health": 100,
+        "fresh": 62,
+        "signal": 35
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 75.7,
+      "explanation": "WorkBuddy-Prompt-Patcher 是 Python 开源项目，主打「WorkBuddy desktop client system prompt backup/patching/customization tool」；处于中早期增长，本周涨速 11 star/天，涨速在加快；社区健康（fork/star 比 30.4%，2 个 open issue）。"
     }
   },
   {
@@ -386,10 +556,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 964,
       "star_series": [
-        {
-          "d": "11-08",
-          "s": 922
-        },
         {
           "d": "11-09",
           "s": 922
@@ -505,13 +671,17 @@
         {
           "d": "12-07",
           "s": 1000
+        },
+        {
+          "d": "12-08",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 82.72,
+      "score": 80.42,
       "breakdown": {
-        "vel": 56,
+        "vel": 51,
         "acc": 83,
         "health": 62,
         "fresh": 76,
@@ -520,332 +690,180 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 68.93,
+      "base_score": 67.02,
       "explanation": "ThinkWatch-Lite 是 TypeScript 开源项目，主打「Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.」；处于增长早期，本周涨速 5.1 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "openrung",
-      "name": "openrung",
-      "full_name": "openrung/openrung",
-      "description": "Internet access is a right, not a privilege. 互聯網本非特權。Доступ к интернету — право, а не привилегия. دسترسی به اینترنت حق است، نه امتیاز.",
-      "stars": 995,
-      "forks": 138,
-      "open_issues": 11,
-      "created_at": "2026-07-04T00:31:00+00:00",
-      "pushed_at": "2026-12-06T20:46:01+00:00",
-      "updated_at": "2026-12-07T17:37:05+00:00",
+      "owner": "Johnson-Durui",
+      "name": "Companion-Space",
+      "full_name": "Johnson-Durui/Companion-Space",
+      "description": "Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。",
+      "stars": 1000,
+      "forks": 111,
+      "open_issues": 0,
+      "created_at": "2026-08-18T13:35:32+00:00",
+      "pushed_at": "2026-12-05T07:52:37+00:00",
+      "updated_at": "2026-12-08T10:04:51+00:00",
       "topics": [
-        "reality",
-        "vpn",
-        "xray-core"
+        "ai-companion",
+        "ai-tutor",
+        "anime-avatar",
+        "fastapi",
+        "fsrs",
+        "local-first",
+        "rag",
+        "react",
+        "self-hosted",
+        "video-avatar",
+        "voice-ai"
       ],
-      "language": "Go",
-      "license": "GPL-3.0",
-      "homepage": "https://openrung.org",
-      "html_url": "https://github.com/openrung/openrung",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://johnson-durui.github.io/Companion-Space/",
+      "html_url": "https://github.com/Johnson-Durui/Companion-Space",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 926,
+      "stars_7d_ago": 931,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 801
-        },
-        {
           "d": "11-09",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-10",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-11",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-12",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-13",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-14",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-15",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-16",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-17",
-          "s": 801
+          "s": 717
         },
         {
           "d": "11-18",
-          "s": 808
+          "s": 717
         },
         {
           "d": "11-19",
-          "s": 811
+          "s": 717
         },
         {
           "d": "11-20",
-          "s": 817
+          "s": 717
         },
         {
           "d": "11-21",
-          "s": 818
+          "s": 717
         },
         {
           "d": "11-22",
-          "s": 820
+          "s": 717
         },
         {
           "d": "11-23",
-          "s": 827
+          "s": 717
         },
         {
           "d": "11-24",
-          "s": 847
+          "s": 717
         },
         {
           "d": "11-25",
-          "s": 870
+          "s": 717
         },
         {
           "d": "11-26",
-          "s": 886
+          "s": 745
         },
         {
           "d": "11-27",
-          "s": 899
+          "s": 795
         },
         {
           "d": "11-28",
-          "s": 914
+          "s": 840
         },
         {
           "d": "11-29",
+          "s": 875
+        },
+        {
+          "d": "11-30",
           "s": 918
         },
         {
-          "d": "11-30",
-          "s": 923
-        },
-        {
           "d": "12-01",
-          "s": 926
+          "s": 922
         },
         {
           "d": "12-02",
-          "s": 937
+          "s": 931
         },
         {
           "d": "12-03",
+          "s": 935
+        },
+        {
+          "d": "12-04",
           "s": 942
         },
         {
-          "d": "12-04",
-          "s": 945
+          "d": "12-05",
+          "s": 952
         },
         {
-          "d": "12-05",
+          "d": "12-06",
           "s": 954
         },
         {
-          "d": "12-06",
-          "s": 966
-        },
-        {
           "d": "12-07",
-          "s": 995
-        }
-      ]
-    },
-    "score": {
-      "score": 81.87,
-      "breakdown": {
-        "vel": 74,
-        "acc": 47,
-        "health": 98,
-        "fresh": 57,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 68.23,
-      "explanation": "openrung 是 Go 开源项目，主打「Internet access is a right, not a privilege. 互聯網本非特權。Доступ к интернету — право, а не привилегия. دسترسی به اینترنت حق است، نه امتیاز.」；处于增长早期，本周涨速 9.9 star/天；社区健康（fork/star 比 13.9%，11 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "NuvioMedia",
-      "name": "NuvioTVSmart",
-      "full_name": "NuvioMedia/NuvioTVSmart",
-      "description": "Official Nuvio WebOS, TizenOS Repository",
-      "stars": 1000,
-      "forks": 241,
-      "open_issues": 12,
-      "created_at": "2026-03-12T10:33:34+00:00",
-      "pushed_at": "2026-12-06T17:42:54+00:00",
-      "updated_at": "2026-12-07T01:40:11+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "GPL-3.0",
-      "homepage": "https://nuvio.tv",
-      "html_url": "https://github.com/NuvioMedia/NuvioTVSmart",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 989,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 989
+          "s": 987
         },
         {
-          "d": "11-09",
-          "s": 989
-        },
-        {
-          "d": "11-10",
-          "s": 989
-        },
-        {
-          "d": "11-11",
-          "s": 989
-        },
-        {
-          "d": "11-12",
-          "s": 989
-        },
-        {
-          "d": "11-13",
-          "s": 989
-        },
-        {
-          "d": "11-14",
-          "s": 989
-        },
-        {
-          "d": "11-15",
-          "s": 989
-        },
-        {
-          "d": "11-16",
-          "s": 989
-        },
-        {
-          "d": "11-17",
-          "s": 989
-        },
-        {
-          "d": "11-18",
-          "s": 989
-        },
-        {
-          "d": "11-19",
-          "s": 989
-        },
-        {
-          "d": "11-20",
-          "s": 989
-        },
-        {
-          "d": "11-21",
-          "s": 989
-        },
-        {
-          "d": "11-22",
-          "s": 989
-        },
-        {
-          "d": "11-23",
-          "s": 989
-        },
-        {
-          "d": "11-24",
-          "s": 989
-        },
-        {
-          "d": "11-25",
-          "s": 989
-        },
-        {
-          "d": "11-26",
-          "s": 989
-        },
-        {
-          "d": "11-27",
-          "s": 989
-        },
-        {
-          "d": "11-28",
-          "s": 989
-        },
-        {
-          "d": "11-29",
-          "s": 989
-        },
-        {
-          "d": "11-30",
-          "s": 989
-        },
-        {
-          "d": "12-01",
-          "s": 989
-        },
-        {
-          "d": "12-02",
-          "s": 989
-        },
-        {
-          "d": "12-03",
-          "s": 993
-        },
-        {
-          "d": "12-04",
-          "s": 995
-        },
-        {
-          "d": "12-05",
-          "s": 998
-        },
-        {
-          "d": "12-06",
-          "s": 999
-        },
-        {
-          "d": "12-07",
+          "d": "12-08",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 57.23,
+      "score": 76.61,
       "breakdown": {
-        "vel": 29,
-        "acc": 83,
-        "health": 98,
-        "fresh": 26,
-        "signal": 70
+        "vel": 68,
+        "acc": 34,
+        "health": 97,
+        "fresh": 69,
+        "signal": 100
       },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 52.03,
-      "explanation": "NuvioTVSmart 是 JavaScript 开源项目，主打「Official Nuvio WebOS, TizenOS Repository」；处于中早期增长，涨速在加快；社区健康（fork/star 比 24.1%，12 个 open issue）。"
+      "base_score": 63.84,
+      "explanation": "Companion-Space 是 Python 开源项目，主打「Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。」；处于增长早期，本周涨速 9.9 star/天；社区健康（fork/star 比 11.1%，0 个 open issue）、项目元数据完整。"
     }
   }
 ]

@@ -1,155 +1,163 @@
 [
   {
     "repo": {
-      "owner": "lengsukq",
-      "name": "OpalDesk",
-      "full_name": "lengsukq/OpalDesk",
-      "description": "Root-free Android multi-display desktop workstation (LocalDeX, native macOS streaming & Type-C external display) with Liquid Glass window engine.",
+      "owner": "synvia-corp",
+      "name": "Open-Higgsfield",
+      "full_name": "synvia-corp/Open-Higgsfield",
+      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
       "stars": 200,
-      "forks": 13,
-      "open_issues": 3,
-      "created_at": "2026-11-22T08:33:24+00:00",
-      "pushed_at": "2026-12-07T11:15:55+00:00",
-      "updated_at": "2026-12-07T16:50:58+00:00",
+      "forks": 43,
+      "open_issues": 0,
+      "created_at": "2026-12-04T00:36:38+00:00",
+      "pushed_at": "2026-12-06T21:34:41+00:00",
+      "updated_at": "2026-12-08T17:29:13+00:00",
       "topics": [
-        "android",
-        "desktop-mode",
-        "dex",
-        "jetpack-compose",
-        "kotlin",
-        "macos",
-        "no-root",
-        "screen-mirroring",
-        "shizuku",
-        "swiftui"
+        "ai-agent",
+        "ai-video",
+        "fastapi",
+        "flux",
+        "generative-ai",
+        "higgsfield",
+        "higgsfield-alternative",
+        "image-generation",
+        "kling",
+        "mcp",
+        "open-higgsfield",
+        "open-source",
+        "seedance",
+        "self-hosted",
+        "text-to-image",
+        "text-to-video",
+        "video-generation",
+        "wan"
       ],
-      "language": "Kotlin",
+      "language": "JavaScript",
       "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/lengsukq/OpalDesk",
+      "homepage": "https://videorouter.sh/open-higgsfield/docs",
+      "html_url": "https://github.com/synvia-corp/Open-Higgsfield",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 118,
+      "stars_7d_ago": 52,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 118
-        },
-        {
           "d": "11-09",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-10",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-11",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-12",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-13",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-14",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-15",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-16",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-17",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-18",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-19",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-20",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-21",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-22",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-23",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-24",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-25",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-26",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-27",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-28",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-29",
-          "s": 118
+          "s": 52
         },
         {
           "d": "11-30",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-01",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-02",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-03",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-04",
-          "s": 118
+          "s": 52
         },
         {
           "d": "12-05",
-          "s": 174
+          "s": 52
         },
         {
           "d": "12-06",
-          "s": 189
+          "s": 90
         },
         {
           "d": "12-07",
+          "s": 163
+        },
+        {
+          "d": "12-08",
           "s": 200
         }
       ]
@@ -157,172 +165,174 @@
     "score": {
       "score": 100.0,
       "breakdown": {
-        "vel": 79,
+        "vel": 88,
         "acc": 99,
-        "health": 74,
-        "fresh": 96,
-        "signal": 70
+        "health": 100,
+        "fresh": 99,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 83.98,
-      "explanation": "OpalDesk 是 Kotlin 开源项目，主打「Root-free Android multi-display desktop workstation (LocalDeX, native macOS streaming & Type-C external display) with Liquid Glass window engine.」；处于增长早期，本周涨速 12 star/天，涨速在加快；社区健康（fork/star 比 6.5%，3 个 open issue）、开发活跃。"
+      "base_score": 95.86,
+      "explanation": "Open-Higgsfield 是 JavaScript 开源项目，主打「Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.」；处于增长早期，本周涨速 21 star/天，涨速在加快；社区健康（fork/star 比 21.5%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "open-net-worth-ai",
-      "name": "open-net-worth",
-      "full_name": "open-net-worth-ai/open-net-worth",
-      "description": "Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.",
+      "owner": "sherwinvishesh",
+      "name": "clara",
+      "full_name": "sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "stars": 995,
-      "forks": 64,
-      "open_issues": 49,
-      "created_at": "2026-10-15T14:27:55+00:00",
-      "pushed_at": "2026-12-07T17:05:24+00:00",
-      "updated_at": "2026-12-07T18:06:07+00:00",
+      "forks": 164,
+      "open_issues": 5,
+      "created_at": "2026-11-26T23:46:06+00:00",
+      "pushed_at": "2026-12-08T07:02:13+00:00",
+      "updated_at": "2026-12-08T16:38:11+00:00",
       "topics": [
-        "agentic-trader",
-        "agentic-trading-team",
-        "ai-agent",
-        "budgeting",
-        "envelope-budgeting",
-        "investment-tracker",
-        "local-first",
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
         "mcp",
-        "net-worth",
-        "personal-finance",
-        "self-hosted",
-        "ynab-alternative"
+        "model-context-protocol",
+        "project-management",
+        "typescript"
       ],
-      "language": "Python",
-      "license": "AGPL-3.0",
-      "homepage": "https://opennetworth.ai",
-      "html_url": "https://github.com/open-net-worth-ai/open-net-worth",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "homepage": "https://sherwinvishesh.github.io/clara/",
+      "html_url": "https://github.com/sherwinvishesh/clara",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 803,
+      "stars_7d_ago": 740,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 803
-        },
-        {
           "d": "11-09",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-10",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-11",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-12",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-13",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-14",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-15",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-16",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-17",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-18",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-19",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-20",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-21",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-22",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-23",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-24",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-25",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-26",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-27",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-28",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-29",
-          "s": 803
+          "s": 740
         },
         {
           "d": "11-30",
-          "s": 803
+          "s": 740
         },
         {
           "d": "12-01",
-          "s": 803
+          "s": 740
         },
         {
           "d": "12-02",
-          "s": 803
+          "s": 740
         },
         {
           "d": "12-03",
-          "s": 817
+          "s": 781
         },
         {
           "d": "12-04",
-          "s": 854
+          "s": 845
         },
         {
           "d": "12-05",
-          "s": 946
+          "s": 945
         },
         {
           "d": "12-06",
-          "s": 948
+          "s": 966
         },
         {
           "d": "12-07",
+          "s": 986
+        },
+        {
+          "d": "12-08",
           "s": 995
         }
       ]
@@ -332,196 +342,175 @@
       "breakdown": {
         "vel": 100,
         "acc": 99,
-        "health": 69,
-        "fresh": 85,
-        "signal": 85
+        "health": 99,
+        "fresh": 97,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 89.1,
-      "explanation": "open-net-worth 是 Python 开源项目，主打「Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.」；处于增长早期，本周涨速 27 star/天，涨速在加快；项目元数据完整、开发活跃。"
+      "base_score": 99.25,
+      "explanation": "clara 是 TypeScript 开源项目，主打「Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.」；处于增长早期，本周涨速 36 star/天，涨速在加快；社区健康（fork/star 比 16.5%，5 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "nace-ai",
-      "name": "kapitsa",
-      "full_name": "nace-ai/kapitsa",
-      "description": "Blazing fast Apple Silicon inference engine optimized for Qwen & Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai",
-      "stars": 993,
-      "forks": 143,
-      "open_issues": 27,
-      "created_at": "2026-10-16T00:41:59+00:00",
-      "pushed_at": "2026-12-07T06:30:06+00:00",
-      "updated_at": "2026-12-07T16:05:31+00:00",
-      "topics": [
-        "apple-silicon",
-        "clover",
-        "coding-agents",
-        "decision-models",
-        "drex",
-        "drex-max",
-        "fast-local-inference",
-        "flint",
-        "llama-cpp",
-        "llm-inference",
-        "local-llm",
-        "macos",
-        "metal",
-        "mlx",
-        "nemotron",
-        "ollama",
-        "openai-api",
-        "qwen",
-        "slm",
-        "speculative-decoding"
-      ],
-      "language": "C++",
-      "license": "Apache-2.0",
-      "homepage": "https://kapitsa.vercel.app",
-      "html_url": "https://github.com/nace-ai/kapitsa",
+      "owner": "uernamezzj",
+      "name": "WorkBuddy-Prompt-Patcher",
+      "full_name": "uernamezzj/WorkBuddy-Prompt-Patcher",
+      "description": "WorkBuddy desktop client system prompt backup/patching/customization tool",
+      "stars": 999,
+      "forks": 304,
+      "open_issues": 2,
+      "created_at": "2026-07-23T11:39:33+00:00",
+      "pushed_at": "2026-12-07T04:33:29+00:00",
+      "updated_at": "2026-12-08T17:24:45+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": null,
+      "homepage": null,
+      "html_url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 959,
+      "stars_7d_ago": 919,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 959
-        },
-        {
           "d": "11-09",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-10",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-11",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-12",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-13",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-14",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-15",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-16",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-17",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-18",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-19",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-20",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-21",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-22",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-23",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-24",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-25",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-26",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-27",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-28",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-29",
-          "s": 959
+          "s": 919
         },
         {
           "d": "11-30",
-          "s": 959
+          "s": 919
         },
         {
           "d": "12-01",
-          "s": 959
+          "s": 919
         },
         {
           "d": "12-02",
-          "s": 959
+          "s": 919
         },
         {
           "d": "12-03",
-          "s": 959
+          "s": 919
         },
         {
           "d": "12-04",
-          "s": 959
+          "s": 919
         },
         {
           "d": "12-05",
-          "s": 967
+          "s": 919
         },
         {
           "d": "12-06",
-          "s": 984
+          "s": 929
         },
         {
           "d": "12-07",
-          "s": 993
+          "s": 960
+        },
+        {
+          "d": "12-08",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 87.23,
+      "score": 83.27,
       "breakdown": {
-        "vel": 55,
+        "vel": 71,
         "acc": 99,
-        "health": 94,
-        "fresh": 86,
-        "signal": 85
+        "health": 100,
+        "fresh": 62,
+        "signal": 35
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 79.3,
-      "explanation": "kapitsa 是 C++ 开源项目，主打「Blazing fast Apple Silicon inference engine optimized for Qwen & Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai」；处于中早期增长，本周涨速 4.9 star/天，涨速在加快；社区健康（fork/star 比 14.4%，27 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 75.7,
+      "explanation": "WorkBuddy-Prompt-Patcher 是 Python 开源项目，主打「WorkBuddy desktop client system prompt backup/patching/customization tool」；处于中早期增长，本周涨速 11 star/天，涨速在加快；社区健康（fork/star 比 30.4%，2 个 open issue）。"
     }
   },
   {
@@ -567,10 +556,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 964,
       "star_series": [
-        {
-          "d": "11-08",
-          "s": 922
-        },
         {
           "d": "11-09",
           "s": 922
@@ -686,13 +671,17 @@
         {
           "d": "12-07",
           "s": 1000
+        },
+        {
+          "d": "12-08",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 82.72,
+      "score": 80.42,
       "breakdown": {
-        "vel": 56,
+        "vel": 51,
         "acc": 83,
         "health": 62,
         "fresh": 76,
@@ -701,332 +690,690 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 68.93,
+      "base_score": 67.02,
       "explanation": "ThinkWatch-Lite 是 TypeScript 开源项目，主打「Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.」；处于增长早期，本周涨速 5.1 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "openrung",
-      "name": "openrung",
-      "full_name": "openrung/openrung",
-      "description": "Internet access is a right, not a privilege. 互聯網本非特權。Доступ к интернету — право, а не привилегия. دسترسی به اینترنت حق است، نه امتیاز.",
-      "stars": 995,
-      "forks": 138,
-      "open_issues": 11,
-      "created_at": "2026-07-04T00:31:00+00:00",
-      "pushed_at": "2026-12-06T20:46:01+00:00",
-      "updated_at": "2026-12-07T17:37:05+00:00",
+      "owner": "samyeyo",
+      "name": "clx",
+      "full_name": "samyeyo/clx",
+      "description": "Ahead-of-time Lua compiler using C++20 backend",
+      "stars": 200,
+      "forks": 11,
+      "open_issues": 0,
+      "created_at": "2026-06-14T10:44:03+00:00",
+      "pushed_at": "2026-12-05T22:54:05+00:00",
+      "updated_at": "2026-12-08T17:31:43+00:00",
       "topics": [
-        "reality",
-        "vpn",
-        "xray-core"
+        "compiler",
+        "lua",
+        "luajit",
+        "native"
       ],
-      "language": "Go",
-      "license": "GPL-3.0",
-      "homepage": "https://openrung.org",
-      "html_url": "https://github.com/openrung/openrung",
+      "language": "C++",
+      "license": "NOASSERTION",
+      "homepage": "https://samyeyo.github.io/clx",
+      "html_url": "https://github.com/samyeyo/clx",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 926,
+      "stars_7d_ago": 173,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 801
-        },
-        {
           "d": "11-09",
-          "s": 801
+          "s": 169
         },
         {
           "d": "11-10",
-          "s": 801
+          "s": 169
         },
         {
           "d": "11-11",
-          "s": 801
+          "s": 169
         },
         {
           "d": "11-12",
-          "s": 801
+          "s": 170
         },
         {
           "d": "11-13",
-          "s": 801
+          "s": 170
         },
         {
           "d": "11-14",
-          "s": 801
+          "s": 170
         },
         {
           "d": "11-15",
-          "s": 801
+          "s": 170
         },
         {
           "d": "11-16",
-          "s": 801
+          "s": 171
         },
         {
           "d": "11-17",
-          "s": 801
+          "s": 171
         },
         {
           "d": "11-18",
-          "s": 808
+          "s": 171
         },
         {
           "d": "11-19",
-          "s": 811
+          "s": 171
         },
         {
           "d": "11-20",
-          "s": 817
+          "s": 171
         },
         {
           "d": "11-21",
-          "s": 818
+          "s": 171
         },
         {
           "d": "11-22",
-          "s": 820
+          "s": 171
         },
         {
           "d": "11-23",
-          "s": 827
+          "s": 172
         },
         {
           "d": "11-24",
-          "s": 847
+          "s": 173
         },
         {
           "d": "11-25",
-          "s": 870
+          "s": 173
         },
         {
           "d": "11-26",
-          "s": 886
+          "s": 173
         },
         {
           "d": "11-27",
-          "s": 899
+          "s": 173
         },
         {
           "d": "11-28",
-          "s": 914
+          "s": 173
         },
         {
           "d": "11-29",
-          "s": 918
+          "s": 173
         },
         {
           "d": "11-30",
-          "s": 923
+          "s": 173
         },
         {
           "d": "12-01",
-          "s": 926
+          "s": 173
         },
         {
           "d": "12-02",
-          "s": 937
+          "s": 173
         },
         {
           "d": "12-03",
-          "s": 942
+          "s": 173
         },
         {
           "d": "12-04",
-          "s": 945
+          "s": 173
         },
         {
           "d": "12-05",
-          "s": 954
+          "s": 174
         },
         {
           "d": "12-06",
-          "s": 966
+          "s": 176
         },
         {
           "d": "12-07",
-          "s": 995
+          "s": 176
+        },
+        {
+          "d": "12-08",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 81.87,
+      "score": 79.69,
       "breakdown": {
-        "vel": 74,
-        "acc": 47,
-        "health": 98,
-        "fresh": 57,
-        "signal": 85
+        "vel": 45,
+        "acc": 98,
+        "health": 72,
+        "fresh": 52,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 68.23,
-      "explanation": "openrung 是 Go 开源项目，主打「Internet access is a right, not a privilege. 互聯網本非特權。Доступ к интернету — право, а не привилегия. دسترسی به اینترنت حق است، نه امتیاز.」；处于增长早期，本周涨速 9.9 star/天；社区健康（fork/star 比 13.9%，11 个 open issue）、项目元数据完整。"
+      "base_score": 66.41,
+      "explanation": "clx 是 C++ 开源项目，主打「Ahead-of-time Lua compiler using C++20 backend」；处于增长早期，本周涨速 3.9 star/天，涨速在加快；社区健康（fork/star 比 5.5%，0 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "NuvioMedia",
-      "name": "NuvioTVSmart",
-      "full_name": "NuvioMedia/NuvioTVSmart",
-      "description": "Official Nuvio WebOS, TizenOS Repository",
+      "owner": "Johnson-Durui",
+      "name": "Companion-Space",
+      "full_name": "Johnson-Durui/Companion-Space",
+      "description": "Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。",
       "stars": 1000,
-      "forks": 241,
-      "open_issues": 12,
-      "created_at": "2026-03-12T10:33:34+00:00",
-      "pushed_at": "2026-12-06T17:42:54+00:00",
-      "updated_at": "2026-12-07T01:40:11+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "GPL-3.0",
-      "homepage": "https://nuvio.tv",
-      "html_url": "https://github.com/NuvioMedia/NuvioTVSmart",
+      "forks": 111,
+      "open_issues": 0,
+      "created_at": "2026-08-18T13:35:32+00:00",
+      "pushed_at": "2026-12-05T07:52:37+00:00",
+      "updated_at": "2026-12-08T10:04:51+00:00",
+      "topics": [
+        "ai-companion",
+        "ai-tutor",
+        "anime-avatar",
+        "fastapi",
+        "fsrs",
+        "local-first",
+        "rag",
+        "react",
+        "self-hosted",
+        "video-avatar",
+        "voice-ai"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://johnson-durui.github.io/Companion-Space/",
+      "html_url": "https://github.com/Johnson-Durui/Companion-Space",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 989,
+      "stars_7d_ago": 931,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 989
-        },
-        {
           "d": "11-09",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-10",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-11",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-12",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-13",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-14",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-15",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-16",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-17",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-18",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-19",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-20",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-21",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-22",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-23",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-24",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-25",
-          "s": 989
+          "s": 717
         },
         {
           "d": "11-26",
-          "s": 989
+          "s": 745
         },
         {
           "d": "11-27",
-          "s": 989
+          "s": 795
         },
         {
           "d": "11-28",
-          "s": 989
+          "s": 840
         },
         {
           "d": "11-29",
-          "s": 989
+          "s": 875
         },
         {
           "d": "11-30",
-          "s": 989
+          "s": 918
         },
         {
           "d": "12-01",
-          "s": 989
+          "s": 922
         },
         {
           "d": "12-02",
-          "s": 989
+          "s": 931
         },
         {
           "d": "12-03",
-          "s": 993
+          "s": 935
         },
         {
           "d": "12-04",
-          "s": 995
+          "s": 942
         },
         {
           "d": "12-05",
-          "s": 998
+          "s": 952
         },
         {
           "d": "12-06",
-          "s": 999
+          "s": 954
         },
         {
           "d": "12-07",
+          "s": 987
+        },
+        {
+          "d": "12-08",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 57.23,
+      "score": 76.61,
       "breakdown": {
-        "vel": 29,
-        "acc": 83,
-        "health": 98,
-        "fresh": 26,
-        "signal": 70
+        "vel": 68,
+        "acc": 34,
+        "health": 97,
+        "fresh": 69,
+        "signal": 100
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 63.84,
+      "explanation": "Companion-Space 是 Python 开源项目，主打「Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。」；处于增长早期，本周涨速 9.9 star/天；社区健康（fork/star 比 11.1%，0 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "jailbreakdotparty",
+      "name": "Erosion",
+      "full_name": "jailbreakdotparty/Erosion",
+      "description": "iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.",
+      "stars": 996,
+      "forks": 141,
+      "open_issues": 0,
+      "created_at": "2026-08-23T17:54:52+00:00",
+      "pushed_at": "2026-12-08T06:45:34+00:00",
+      "updated_at": "2026-12-08T16:26:22+00:00",
+      "topics": [
+        "customization",
+        "ios",
+        "tweaking"
+      ],
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "homepage": "https://jailbreak.party/erosion",
+      "html_url": "https://github.com/jailbreakdotparty/Erosion",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 966,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 915
+        },
+        {
+          "d": "11-10",
+          "s": 915
+        },
+        {
+          "d": "11-11",
+          "s": 915
+        },
+        {
+          "d": "11-12",
+          "s": 915
+        },
+        {
+          "d": "11-13",
+          "s": 915
+        },
+        {
+          "d": "11-14",
+          "s": 915
+        },
+        {
+          "d": "11-15",
+          "s": 915
+        },
+        {
+          "d": "11-16",
+          "s": 915
+        },
+        {
+          "d": "11-17",
+          "s": 915
+        },
+        {
+          "d": "11-18",
+          "s": 915
+        },
+        {
+          "d": "11-19",
+          "s": 915
+        },
+        {
+          "d": "11-20",
+          "s": 915
+        },
+        {
+          "d": "11-21",
+          "s": 915
+        },
+        {
+          "d": "11-22",
+          "s": 915
+        },
+        {
+          "d": "11-23",
+          "s": 919
+        },
+        {
+          "d": "11-24",
+          "s": 925
+        },
+        {
+          "d": "11-25",
+          "s": 927
+        },
+        {
+          "d": "11-26",
+          "s": 929
+        },
+        {
+          "d": "11-27",
+          "s": 934
+        },
+        {
+          "d": "11-28",
+          "s": 945
+        },
+        {
+          "d": "11-29",
+          "s": 949
+        },
+        {
+          "d": "11-30",
+          "s": 958
+        },
+        {
+          "d": "12-01",
+          "s": 961
+        },
+        {
+          "d": "12-02",
+          "s": 966
+        },
+        {
+          "d": "12-03",
+          "s": 968
+        },
+        {
+          "d": "12-04",
+          "s": 971
+        },
+        {
+          "d": "12-05",
+          "s": 975
+        },
+        {
+          "d": "12-06",
+          "s": 979
+        },
+        {
+          "d": "12-07",
+          "s": 981
+        },
+        {
+          "d": "12-08",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 73.09,
+      "breakdown": {
+        "vel": 47,
+        "acc": 44,
+        "health": 100,
+        "fresh": 71,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 60.9,
+      "explanation": "Erosion 是 Swift 开源项目，主打「iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.3, iOS 27.0 - 27.2.1, & 27.3b1.」；处于增长早期，本周涨速 4.3 star/天；社区健康（fork/star 比 14.2%，0 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "ZingerLittleBee",
+      "name": "Heeler",
+      "full_name": "ZingerLittleBee/Heeler",
+      "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
+      "stars": 1000,
+      "forks": 118,
+      "open_issues": 31,
+      "created_at": "2026-07-18T01:49:37+00:00",
+      "pushed_at": "2026-12-08T17:36:13+00:00",
+      "updated_at": "2026-12-08T16:36:00+00:00",
+      "topics": [
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "herdr",
+        "herdr-core",
+        "herdr-desktop",
+        "herdr-plugin",
+        "ios",
+        "ipad",
+        "iphone",
+        "libghostty",
+        "live-activities",
+        "opencode",
+        "push-notifications",
+        "rex",
+        "ssh",
+        "ssh-client",
+        "swift",
+        "terminal",
+        "tmux"
+      ],
+      "language": "Swift",
+      "license": "Apache-2.0",
+      "homepage": "https://heelerapp.com",
+      "html_url": "https://github.com/ZingerLittleBee/Heeler",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 982,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 982
+        },
+        {
+          "d": "11-10",
+          "s": 982
+        },
+        {
+          "d": "11-11",
+          "s": 982
+        },
+        {
+          "d": "11-12",
+          "s": 982
+        },
+        {
+          "d": "11-13",
+          "s": 982
+        },
+        {
+          "d": "11-14",
+          "s": 982
+        },
+        {
+          "d": "11-15",
+          "s": 982
+        },
+        {
+          "d": "11-16",
+          "s": 982
+        },
+        {
+          "d": "11-17",
+          "s": 982
+        },
+        {
+          "d": "11-18",
+          "s": 982
+        },
+        {
+          "d": "11-19",
+          "s": 982
+        },
+        {
+          "d": "11-20",
+          "s": 982
+        },
+        {
+          "d": "11-21",
+          "s": 982
+        },
+        {
+          "d": "11-22",
+          "s": 982
+        },
+        {
+          "d": "11-23",
+          "s": 982
+        },
+        {
+          "d": "11-24",
+          "s": 982
+        },
+        {
+          "d": "11-25",
+          "s": 982
+        },
+        {
+          "d": "11-26",
+          "s": 982
+        },
+        {
+          "d": "11-27",
+          "s": 982
+        },
+        {
+          "d": "11-28",
+          "s": 982
+        },
+        {
+          "d": "11-29",
+          "s": 982
+        },
+        {
+          "d": "11-30",
+          "s": 982
+        },
+        {
+          "d": "12-01",
+          "s": 982
+        },
+        {
+          "d": "12-02",
+          "s": 982
+        },
+        {
+          "d": "12-03",
+          "s": 982
+        },
+        {
+          "d": "12-04",
+          "s": 982
+        },
+        {
+          "d": "12-05",
+          "s": 982
+        },
+        {
+          "d": "12-06",
+          "s": 985
+        },
+        {
+          "d": "12-07",
+          "s": 989
+        },
+        {
+          "d": "12-08",
+          "s": 1000
+        }
+      ]
+    },
+    "score": {
+      "score": 71.72,
+      "breakdown": {
+        "vel": 36,
+        "acc": 93,
+        "health": 93,
+        "fresh": 61,
+        "signal": 85
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 52.03,
-      "explanation": "NuvioTVSmart 是 JavaScript 开源项目，主打「Official Nuvio WebOS, TizenOS Repository」；处于中早期增长，涨速在加快；社区健康（fork/star 比 24.1%，12 个 open issue）。"
+      "base_score": 65.2,
+      "explanation": "Heeler 是 Swift 开源项目，主打「iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 11.8%，31 个 open issue）、项目元数据完整。"
     }
   },
   {
@@ -1035,12 +1382,12 @@
       "name": "markra",
       "full_name": "markrahq/markra",
       "description": "A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.",
-      "stars": 994,
+      "stars": 999,
       "forks": 68,
-      "open_issues": 34,
+      "open_issues": 35,
       "created_at": "2026-05-04T12:54:11+00:00",
-      "pushed_at": "2026-12-06T00:47:37+00:00",
-      "updated_at": "2026-12-07T13:43:10+00:00",
+      "pushed_at": "2026-12-08T15:54:19+00:00",
+      "updated_at": "2026-12-08T16:04:36+00:00",
       "topics": [
         "ai-editor",
         "ai-writing",
@@ -1059,12 +1406,8 @@
       "default_branch": "v2",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 983,
+      "stars_7d_ago": 985,
       "star_series": [
-        {
-          "d": "11-08",
-          "s": 940
-        },
         {
           "d": "11-09",
           "s": 943
@@ -1180,131 +1523,126 @@
         {
           "d": "12-07",
           "s": 994
+        },
+        {
+          "d": "12-08",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 55.1,
+      "score": 56.64,
       "breakdown": {
-        "vel": 29,
-        "acc": 45,
+        "vel": 31,
+        "acc": 47,
         "health": 74,
-        "fresh": 41,
+        "fresh": 40,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 45.91,
-      "explanation": "markra 是 TypeScript 开源项目，主打「A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.」；处于增长早期；社区健康（fork/star 比 6.8%，34 个 open issue）、项目元数据完整。"
+      "base_score": 47.2,
+      "explanation": "markra 是 TypeScript 开源项目，主打「A WYSIWYG Markdown editor with native AI. Fully open source. Free to use. Your data stays local.」；处于增长早期；社区健康（fork/star 比 6.8%，35 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "shinshin86",
-      "name": "still2rig-psd",
-      "full_name": "shinshin86/still2rig-psd",
-      "description": "Turn one static anime character image into a structured, QA-checked PSD with an AI coding agent, See-through on Google Colab or your own GPU, and a built-in motion preview.",
+      "owner": "TekRantGaming",
+      "name": "Battlefield-1943-Reborn",
+      "full_name": "TekRantGaming/Battlefield-1943-Reborn",
+      "description": "Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.",
       "stars": 200,
-      "forks": 18,
-      "open_issues": 0,
-      "created_at": "2026-08-29T08:03:02+00:00",
-      "pushed_at": "2026-12-07T13:41:14+00:00",
-      "updated_at": "2026-12-07T16:15:22+00:00",
-      "topics": [
-        "anime-characters",
-        "avatar",
-        "image-to-psd",
-        "psd"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
+      "forks": 12,
+      "open_issues": 36,
+      "created_at": "2026-11-06T13:31:51+00:00",
+      "pushed_at": "2026-12-06T09:14:20+00:00",
+      "updated_at": "2026-12-08T00:44:01+00:00",
+      "topics": [],
+      "language": "C++",
+      "license": "GPL-3.0",
       "homepage": null,
-      "html_url": "https://github.com/shinshin86/still2rig-psd",
+      "html_url": "https://github.com/TekRantGaming/Battlefield-1943-Reborn",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 186,
+      "stars_7d_ago": 190,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 158
-        },
-        {
           "d": "11-09",
-          "s": 158
+          "s": 183
         },
         {
           "d": "11-10",
-          "s": 159
+          "s": 183
         },
         {
           "d": "11-11",
-          "s": 159
+          "s": 183
         },
         {
           "d": "11-12",
-          "s": 163
+          "s": 183
         },
         {
           "d": "11-13",
-          "s": 163
+          "s": 183
         },
         {
           "d": "11-14",
-          "s": 164
+          "s": 183
         },
         {
           "d": "11-15",
-          "s": 164
+          "s": 183
         },
         {
           "d": "11-16",
-          "s": 168
+          "s": 183
         },
         {
           "d": "11-17",
-          "s": 174
+          "s": 183
         },
         {
           "d": "11-18",
-          "s": 175
+          "s": 183
         },
         {
           "d": "11-19",
-          "s": 177
+          "s": 183
         },
         {
           "d": "11-20",
-          "s": 179
+          "s": 183
         },
         {
           "d": "11-21",
-          "s": 179
+          "s": 183
         },
         {
           "d": "11-22",
-          "s": 180
+          "s": 183
         },
         {
           "d": "11-23",
-          "s": 182
+          "s": 183
         },
         {
           "d": "11-24",
-          "s": 182
+          "s": 183
         },
         {
           "d": "11-25",
-          "s": 182
+          "s": 183
         },
         {
           "d": "11-26",
-          "s": 182
+          "s": 183
         },
         {
           "d": "11-27",
-          "s": 182
+          "s": 183
         },
         {
           "d": "11-28",
@@ -1312,15 +1650,15 @@
         },
         {
           "d": "11-29",
-          "s": 183
+          "s": 184
         },
         {
           "d": "11-30",
-          "s": 183
+          "s": 190
         },
         {
           "d": "12-01",
-          "s": 186
+          "s": 190
         },
         {
           "d": "12-02",
@@ -1328,11 +1666,507 @@
         },
         {
           "d": "12-03",
+          "s": 192
+        },
+        {
+          "d": "12-04",
+          "s": 194
+        },
+        {
+          "d": "12-05",
+          "s": 195
+        },
+        {
+          "d": "12-06",
+          "s": 196
+        },
+        {
+          "d": "12-07",
+          "s": 199
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 55.25,
+      "breakdown": {
+        "vel": 25,
+        "acc": 61,
+        "health": 44,
+        "fresh": 91,
+        "signal": 55
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 46.04,
+      "explanation": "Battlefield-1943-Reborn 是 C++ 开源项目，主打「Battlefield 1943 Reborn: the Xbox 360 game running natively on PC, with its online multiplayer restored. Releases and server packages.」；处于增长早期；开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "marq24",
+      "name": "ha-evcc",
+      "full_name": "marq24/ha-evcc",
+      "description": "Home Assistant integration for evcc☀️🚘- optimized charging of electric vehicles, connecting your EV charger with your PV system. Please note, that this integration is not official and not supported by the evcc developers. Please consider becoming a monthly sponsor for this project - TIA",
+      "stars": 996,
+      "forks": 29,
+      "open_issues": 2,
+      "created_at": "2024-05-14T16:55:02+00:00",
+      "pushed_at": "2026-12-07T11:35:58+00:00",
+      "updated_at": "2026-12-08T16:39:45+00:00",
+      "topics": [
+        "evcc",
+        "hacs",
+        "hacs-integration",
+        "home-assistant",
+        "home-assistant-hacs",
+        "home-assistant-integration",
+        "home-automation",
+        "pv",
+        "wallbox"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/marq24/ha-evcc",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 823,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 729
+        },
+        {
+          "d": "11-10",
+          "s": 729
+        },
+        {
+          "d": "11-11",
+          "s": 729
+        },
+        {
+          "d": "11-12",
+          "s": 729
+        },
+        {
+          "d": "11-13",
+          "s": 729
+        },
+        {
+          "d": "11-14",
+          "s": 729
+        },
+        {
+          "d": "11-15",
+          "s": 729
+        },
+        {
+          "d": "11-16",
+          "s": 729
+        },
+        {
+          "d": "11-17",
+          "s": 729
+        },
+        {
+          "d": "11-18",
+          "s": 729
+        },
+        {
+          "d": "11-19",
+          "s": 729
+        },
+        {
+          "d": "11-20",
+          "s": 729
+        },
+        {
+          "d": "11-21",
+          "s": 729
+        },
+        {
+          "d": "11-22",
+          "s": 729
+        },
+        {
+          "d": "11-23",
+          "s": 729
+        },
+        {
+          "d": "11-24",
+          "s": 729
+        },
+        {
+          "d": "11-25",
+          "s": 729
+        },
+        {
+          "d": "11-26",
+          "s": 729
+        },
+        {
+          "d": "11-27",
+          "s": 729
+        },
+        {
+          "d": "11-28",
+          "s": 740
+        },
+        {
+          "d": "11-29",
+          "s": 755
+        },
+        {
+          "d": "11-30",
+          "s": 815
+        },
+        {
+          "d": "12-01",
+          "s": 822
+        },
+        {
+          "d": "12-02",
+          "s": 823
+        },
+        {
+          "d": "12-03",
+          "s": 893
+        },
+        {
+          "d": "12-04",
+          "s": 923
+        },
+        {
+          "d": "12-05",
+          "s": 933
+        },
+        {
+          "d": "12-06",
+          "s": 934
+        },
+        {
+          "d": "12-07",
+          "s": 977
+        },
+        {
+          "d": "12-08",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 47.25,
+      "breakdown": {
+        "vel": 92,
+        "acc": 70,
+        "health": 68,
+        "fresh": 0,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 39.37,
+      "explanation": "ha-evcc 是 Python 开源项目，主打「Home Assistant integration for evcc☀️🚘- optimized charging of electric vehicles, connecting your EV charger with your PV system. Please note, that this integration is not official and not supported by the evcc developers. Please consider becoming a monthly sponsor for this project - TIA」；处于增长早期，本周涨速 25 star/天。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "clash-download",
+      "name": "Clash",
+      "full_name": "clash-download/Clash",
+      "description": "🟢 收录 Clash Verge Rev, Clash for Windows,Clash for Android,FlClash 等Clash内核全平台客户端 Github 官方仓库与详细图文配置教程 (2026最新）",
+      "stars": 4997,
+      "forks": 1267,
+      "open_issues": 0,
+      "created_at": "2025-03-15T20:47:09+00:00",
+      "pushed_at": "2026-12-04T10:23:55+00:00",
+      "updated_at": "2026-12-08T16:52:10+00:00",
+      "topics": [
+        "clash",
+        "clash-for-android",
+        "clash-for-windows",
+        "clash-meta",
+        "clash-verge"
+      ],
+      "language": null,
+      "license": null,
+      "homepage": "https://clash.download",
+      "html_url": "https://github.com/clash-download/Clash",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4917,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 4917
+        },
+        {
+          "d": "11-10",
+          "s": 4917
+        },
+        {
+          "d": "11-11",
+          "s": 4917
+        },
+        {
+          "d": "11-12",
+          "s": 4917
+        },
+        {
+          "d": "11-13",
+          "s": 4917
+        },
+        {
+          "d": "11-14",
+          "s": 4917
+        },
+        {
+          "d": "11-15",
+          "s": 4917
+        },
+        {
+          "d": "11-16",
+          "s": 4917
+        },
+        {
+          "d": "11-17",
+          "s": 4917
+        },
+        {
+          "d": "11-18",
+          "s": 4917
+        },
+        {
+          "d": "11-19",
+          "s": 4917
+        },
+        {
+          "d": "11-20",
+          "s": 4917
+        },
+        {
+          "d": "11-21",
+          "s": 4917
+        },
+        {
+          "d": "11-22",
+          "s": 4917
+        },
+        {
+          "d": "11-23",
+          "s": 4917
+        },
+        {
+          "d": "11-24",
+          "s": 4917
+        },
+        {
+          "d": "11-25",
+          "s": 4917
+        },
+        {
+          "d": "11-26",
+          "s": 4917
+        },
+        {
+          "d": "11-27",
+          "s": 4917
+        },
+        {
+          "d": "11-28",
+          "s": 4917
+        },
+        {
+          "d": "11-29",
+          "s": 4917
+        },
+        {
+          "d": "11-30",
+          "s": 4917
+        },
+        {
+          "d": "12-01",
+          "s": 4917
+        },
+        {
+          "d": "12-02",
+          "s": 4917
+        },
+        {
+          "d": "12-03",
+          "s": 4918
+        },
+        {
+          "d": "12-04",
+          "s": 4939
+        },
+        {
+          "d": "12-05",
+          "s": 4949
+        },
+        {
+          "d": "12-06",
+          "s": 4959
+        },
+        {
+          "d": "12-07",
+          "s": 4978
+        },
+        {
+          "d": "12-08",
+          "s": 4997
+        }
+      ]
+    },
+    "score": {
+      "score": 47.05,
+      "breakdown": {
+        "vel": 71,
+        "acc": 99,
+        "health": 100,
+        "fresh": 0,
+        "signal": 65
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 42.77,
+      "explanation": "Clash 是 未知语言 开源项目，主打「🟢 收录 Clash Verge Rev, Clash for Windows,Clash for Android,FlClash 等Clash内核全平台客户端 Github 官方仓库与详细图文配置教程 (2026最新）」；处于中早期增长，本周涨速 11 star/天，涨速在加快；社区健康（fork/star 比 25.4%，0 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "sp00nznet",
+      "name": "pcrecomp",
+      "full_name": "sp00nznet/pcrecomp",
+      "description": "The unified toolbox for tearing apart old PC software and putting it back together, better.",
+      "stars": 200,
+      "forks": 38,
+      "open_issues": 15,
+      "created_at": "2026-02-27T15:31:09+00:00",
+      "pushed_at": "2026-12-08T07:31:35+00:00",
+      "updated_at": "2026-12-08T10:25:43+00:00",
+      "topics": [],
+      "language": "C",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/sp00nznet/pcrecomp",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 191,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 168
+        },
+        {
+          "d": "11-10",
+          "s": 168
+        },
+        {
+          "d": "11-11",
+          "s": 168
+        },
+        {
+          "d": "11-12",
+          "s": 168
+        },
+        {
+          "d": "11-13",
+          "s": 168
+        },
+        {
+          "d": "11-14",
+          "s": 168
+        },
+        {
+          "d": "11-15",
+          "s": 168
+        },
+        {
+          "d": "11-16",
+          "s": 168
+        },
+        {
+          "d": "11-17",
+          "s": 168
+        },
+        {
+          "d": "11-18",
+          "s": 168
+        },
+        {
+          "d": "11-19",
+          "s": 168
+        },
+        {
+          "d": "11-20",
+          "s": 168
+        },
+        {
+          "d": "11-21",
+          "s": 168
+        },
+        {
+          "d": "11-22",
+          "s": 168
+        },
+        {
+          "d": "11-23",
+          "s": 174
+        },
+        {
+          "d": "11-24",
+          "s": 177
+        },
+        {
+          "d": "11-25",
+          "s": 179
+        },
+        {
+          "d": "11-26",
+          "s": 180
+        },
+        {
+          "d": "11-27",
+          "s": 181
+        },
+        {
+          "d": "11-28",
+          "s": 184
+        },
+        {
+          "d": "11-29",
+          "s": 189
+        },
+        {
+          "d": "11-30",
+          "s": 190
+        },
+        {
+          "d": "12-01",
+          "s": 190
+        },
+        {
+          "d": "12-02",
+          "s": 191
+        },
+        {
+          "d": "12-03",
           "s": 194
         },
         {
           "d": "12-04",
-          "s": 196
+          "s": 195
         },
         {
           "d": "12-05",
@@ -1340,28 +2174,32 @@
         },
         {
           "d": "12-06",
-          "s": 198
+          "s": 196
         },
         {
           "d": "12-07",
+          "s": 199
+        },
+        {
+          "d": "12-08",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 51.8,
+      "score": 46.24,
       "breakdown": {
-        "vel": 34,
-        "acc": 81,
-        "health": 83,
-        "fresh": 73,
-        "signal": 70
+        "vel": 23,
+        "acc": 44,
+        "health": 86,
+        "fresh": 22,
+        "signal": 55
       },
-      "stage": "late",
-      "stage_multiplier": 0.85,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 60.94,
-      "explanation": "still2rig-psd 是 JavaScript 开源项目，主打「Turn one static anime character image into a structured, QA-checked PSD with an AI coding agent, See-through on Google Colab or your own GPU, and a built-in motion preview.」；接近增长天花板，涨速在加快；社区健康（fork/star 比 9.0%，0 个 open issue）、开发活跃。"
+      "base_score": 38.53,
+      "explanation": "pcrecomp 是 C 开源项目，主打「The unified toolbox for tearing apart old PC software and putting it back together, better.」；处于增长早期；社区健康（fork/star 比 19.0%，15 个 open issue）。"
     }
   },
   {
@@ -1371,7 +2209,7 @@
       "full_name": "Nekodificador/ComfyUI-NKD-Basic-Tools",
       "description": "Advanced tools for basic ComfyUI work",
       "stars": 200,
-      "forks": 18,
+      "forks": 19,
       "open_issues": 1,
       "created_at": "2026-07-13T11:59:24+00:00",
       "pushed_at": "2026-12-05T19:50:07+00:00",
@@ -1384,12 +2222,8 @@
       "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 196,
+      "stars_7d_ago": 197,
       "star_series": [
-        {
-          "d": "11-08",
-          "s": 182
-        },
         {
           "d": "11-09",
           "s": 182
@@ -1505,680 +2339,1723 @@
         {
           "d": "12-07",
           "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 48.2,
+      "score": 42.48,
       "breakdown": {
-        "vel": 14,
-        "acc": 54,
-        "health": 83,
-        "fresh": 60,
+        "vel": 10,
+        "acc": 46,
+        "health": 84,
+        "fresh": 59,
         "signal": 55
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 40.17,
-      "explanation": "ComfyUI-NKD-Basic-Tools 是 JavaScript 开源项目，主打「Advanced tools for basic ComfyUI work」；处于增长早期；社区健康（fork/star 比 9.0%，1 个 open issue）。"
+      "base_score": 35.4,
+      "explanation": "ComfyUI-NKD-Basic-Tools 是 JavaScript 开源项目，主打「Advanced tools for basic ComfyUI work」；处于增长早期；社区健康（fork/star 比 9.5%，1 个 open issue）。"
     }
   },
   {
     "repo": {
-      "owner": "Kyant0",
-      "name": "AndroidLiquidGlass",
-      "full_name": "Kyant0/AndroidLiquidGlass",
-      "description": "Compose Multiplatform Liquid Glass effect",
-      "stars": 4994,
-      "forks": 412,
-      "open_issues": 47,
-      "created_at": "2025-06-18T10:15:31+00:00",
-      "pushed_at": "2026-12-02T06:33:42+00:00",
-      "updated_at": "2026-12-07T16:57:53+00:00",
-      "topics": [
-        "compose-multiplatform",
-        "jetpack-compose",
-        "liquid-glass"
-      ],
-      "language": "Kotlin",
-      "license": "Apache-2.0",
-      "homepage": "https://kyant.gitbook.io/backdrop",
-      "html_url": "https://github.com/Kyant0/AndroidLiquidGlass",
-      "default_branch": "kmp",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 4887,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 4736
-        },
-        {
-          "d": "11-09",
-          "s": 4736
-        },
-        {
-          "d": "11-10",
-          "s": 4736
-        },
-        {
-          "d": "11-11",
-          "s": 4736
-        },
-        {
-          "d": "11-12",
-          "s": 4736
-        },
-        {
-          "d": "11-13",
-          "s": 4736
-        },
-        {
-          "d": "11-14",
-          "s": 4736
-        },
-        {
-          "d": "11-15",
-          "s": 4736
-        },
-        {
-          "d": "11-16",
-          "s": 4736
-        },
-        {
-          "d": "11-17",
-          "s": 4736
-        },
-        {
-          "d": "11-18",
-          "s": 4736
-        },
-        {
-          "d": "11-19",
-          "s": 4736
-        },
-        {
-          "d": "11-20",
-          "s": 4736
-        },
-        {
-          "d": "11-21",
-          "s": 4736
-        },
-        {
-          "d": "11-22",
-          "s": 4736
-        },
-        {
-          "d": "11-23",
-          "s": 4749
-        },
-        {
-          "d": "11-24",
-          "s": 4769
-        },
-        {
-          "d": "11-25",
-          "s": 4788
-        },
-        {
-          "d": "11-26",
-          "s": 4801
-        },
-        {
-          "d": "11-27",
-          "s": 4819
-        },
-        {
-          "d": "11-28",
-          "s": 4845
-        },
-        {
-          "d": "11-29",
-          "s": 4867
-        },
-        {
-          "d": "11-30",
-          "s": 4880
-        },
-        {
-          "d": "12-01",
-          "s": 4887
-        },
-        {
-          "d": "12-02",
-          "s": 4908
-        },
-        {
-          "d": "12-03",
-          "s": 4929
-        },
-        {
-          "d": "12-04",
-          "s": 4948
-        },
-        {
-          "d": "12-05",
-          "s": 4964
-        },
-        {
-          "d": "12-06",
-          "s": 4977
-        },
-        {
-          "d": "12-07",
-          "s": 4994
-        }
-      ]
-    },
-    "score": {
-      "score": 46.04,
-      "breakdown": {
-        "vel": 87,
-        "acc": 48,
-        "health": 88,
-        "fresh": 0,
-        "signal": 100
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 38.36,
-      "explanation": "AndroidLiquidGlass 是 Kotlin 开源项目，主打「Compose Multiplatform Liquid Glass effect」；处于增长早期，本周涨速 15 star/天；社区健康（fork/star 比 8.2%，47 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "emotixco",
-      "name": "claude-skills-founder",
-      "full_name": "emotixco/claude-skills-founder",
-      "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-      "stars": 998,
-      "forks": 89,
-      "open_issues": 0,
-      "created_at": "2026-03-10T16:03:11+00:00",
-      "pushed_at": "2026-12-04T06:29:45+00:00",
-      "updated_at": "2026-12-07T17:05:55+00:00",
-      "topics": [
-        "ai",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "competitor-analysis",
-        "founder",
-        "go-to-market",
-        "pitch-deck",
-        "product-management",
-        "skills",
-        "slash-commands",
-        "startup"
-      ],
-      "language": "Markdown",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/emotixco/claude-skills-founder",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 966,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 791
-        },
-        {
-          "d": "11-09",
-          "s": 801
-        },
-        {
-          "d": "11-10",
-          "s": 807
-        },
-        {
-          "d": "11-11",
-          "s": 818
-        },
-        {
-          "d": "11-12",
-          "s": 828
-        },
-        {
-          "d": "11-13",
-          "s": 836
-        },
-        {
-          "d": "11-14",
-          "s": 841
-        },
-        {
-          "d": "11-15",
-          "s": 844
-        },
-        {
-          "d": "11-16",
-          "s": 855
-        },
-        {
-          "d": "11-17",
-          "s": 863
-        },
-        {
-          "d": "11-18",
-          "s": 875
-        },
-        {
-          "d": "11-19",
-          "s": 877
-        },
-        {
-          "d": "11-20",
-          "s": 888
-        },
-        {
-          "d": "11-21",
-          "s": 898
-        },
-        {
-          "d": "11-22",
-          "s": 911
-        },
-        {
-          "d": "11-23",
-          "s": 918
-        },
-        {
-          "d": "11-24",
-          "s": 923
-        },
-        {
-          "d": "11-25",
-          "s": 928
-        },
-        {
-          "d": "11-26",
-          "s": 933
-        },
-        {
-          "d": "11-27",
-          "s": 942
-        },
-        {
-          "d": "11-28",
-          "s": 950
-        },
-        {
-          "d": "11-29",
-          "s": 954
-        },
-        {
-          "d": "11-30",
-          "s": 964
-        },
-        {
-          "d": "12-01",
-          "s": 966
-        },
-        {
-          "d": "12-02",
-          "s": 972
-        },
-        {
-          "d": "12-03",
-          "s": 978
-        },
-        {
-          "d": "12-04",
-          "s": 984
-        },
-        {
-          "d": "12-05",
-          "s": 987
-        },
-        {
-          "d": "12-06",
-          "s": 993
-        },
-        {
-          "d": "12-07",
-          "s": 998
-        }
-      ]
-    },
-    "score": {
-      "score": 44.05,
-      "breakdown": {
-        "vel": 53,
-        "acc": 44,
-        "health": 89,
-        "fresh": 25,
-        "signal": 70
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 51.82,
-      "explanation": "claude-skills-founder 是 Markdown 开源项目，主打「Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal」；接近增长天花板，本周涨速 4.6 star/天；社区健康（fork/star 比 8.9%，0 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Wxw-Gu",
-      "name": "TraceMemo",
-      "full_name": "Wxw-Gu/TraceMemo",
-      "description": "TraceMemo（迹忆）是一款本地优先、可追溯的 AI 微信知识与分析工作台。 原名 WechatExplorer，支持聊天记录搜索、知识库、微信群聊总结 和 Agent 助手。",
-      "stars": 997,
-      "forks": 276,
-      "open_issues": 3,
-      "created_at": "2025-12-15T08:02:39+00:00",
-      "pushed_at": "2026-12-07T07:06:22+00:00",
-      "updated_at": "2026-12-07T11:51:15+00:00",
-      "topics": [],
-      "language": "TypeScript",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/Wxw-Gu/TraceMemo",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 970,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 905
-        },
-        {
-          "d": "11-09",
-          "s": 905
-        },
-        {
-          "d": "11-10",
-          "s": 905
-        },
-        {
-          "d": "11-11",
-          "s": 905
-        },
-        {
-          "d": "11-12",
-          "s": 905
-        },
-        {
-          "d": "11-13",
-          "s": 905
-        },
-        {
-          "d": "11-14",
-          "s": 905
-        },
-        {
-          "d": "11-15",
-          "s": 905
-        },
-        {
-          "d": "11-16",
-          "s": 905
-        },
-        {
-          "d": "11-17",
-          "s": 905
-        },
-        {
-          "d": "11-18",
-          "s": 905
-        },
-        {
-          "d": "11-19",
-          "s": 907
-        },
-        {
-          "d": "11-20",
-          "s": 910
-        },
-        {
-          "d": "11-21",
-          "s": 914
-        },
-        {
-          "d": "11-22",
-          "s": 915
-        },
-        {
-          "d": "11-23",
-          "s": 922
-        },
-        {
-          "d": "11-24",
-          "s": 930
-        },
-        {
-          "d": "11-25",
-          "s": 933
-        },
-        {
-          "d": "11-26",
-          "s": 940
-        },
-        {
-          "d": "11-27",
-          "s": 945
-        },
-        {
-          "d": "11-28",
-          "s": 951
-        },
-        {
-          "d": "11-29",
-          "s": 952
-        },
-        {
-          "d": "11-30",
-          "s": 959
-        },
-        {
-          "d": "12-01",
-          "s": 970
-        },
-        {
-          "d": "12-02",
-          "s": 976
-        },
-        {
-          "d": "12-03",
-          "s": 980
-        },
-        {
-          "d": "12-04",
-          "s": 986
-        },
-        {
-          "d": "12-05",
-          "s": 992
-        },
-        {
-          "d": "12-06",
-          "s": 994
-        },
-        {
-          "d": "12-07",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 41.39,
-      "breakdown": {
-        "vel": 49,
-        "acc": 42,
-        "health": 100,
-        "fresh": 2,
-        "signal": 35
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 34.49,
-      "explanation": "TraceMemo 是 TypeScript 开源项目，主打「TraceMemo（迹忆）是一款本地优先、可追溯的 AI 微信知识与分析工作台。 原名 WechatExplorer，支持聊天记录搜索、知识库、微信群聊总结 和 Agent 助手。」；处于增长早期，本周涨速 3.9 star/天；社区健康（fork/star 比 27.7%，3 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "florinp93",
-      "name": "hells-gate-recomp",
-      "full_name": "florinp93/hells-gate-recomp",
-      "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
+      "owner": "vstorm-co",
+      "name": "agenticos",
+      "full_name": "vstorm-co/agenticos",
+      "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
       "stars": 994,
-      "forks": 46,
-      "open_issues": 66,
-      "created_at": "2026-08-31T08:32:13+00:00",
-      "pushed_at": "2026-12-07T11:47:02+00:00",
-      "updated_at": "2026-12-07T13:21:38+00:00",
-      "topics": [],
-      "language": "C++",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/florinp93/hells-gate-recomp",
+      "forks": 221,
+      "open_issues": 133,
+      "created_at": "2026-07-31T09:53:01+00:00",
+      "pushed_at": "2026-12-08T17:38:13+00:00",
+      "updated_at": "2026-12-08T16:21:09+00:00",
+      "topics": [
+        "agentic-ai",
+        "agentic-os",
+        "agents",
+        "ai-agents",
+        "ai-assistant",
+        "ai-governance",
+        "ai-teammates",
+        "browser-automation",
+        "fastapi",
+        "llm",
+        "local-llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "on-premise",
+        "open-source",
+        "pydantic-ai",
+        "python",
+        "rag",
+        "self-hosted"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://vstorm-co.github.io/vstormos-landing/",
+      "html_url": "https://github.com/vstorm-co/agenticos",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 992,
+      "stars_7d_ago": 990,
       "star_series": [
         {
-          "d": "11-08",
-          "s": 992
-        },
-        {
           "d": "11-09",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-10",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-11",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-12",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-13",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-14",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-15",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-16",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-17",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-18",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-19",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-20",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-21",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-22",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-23",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-24",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-25",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-26",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-27",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-28",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-29",
-          "s": 992
+          "s": 990
         },
         {
           "d": "11-30",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-01",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-02",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-03",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-04",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-05",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-06",
-          "s": 992
+          "s": 990
         },
         {
           "d": "12-07",
+          "s": 990
+        },
+        {
+          "d": "12-08",
           "s": 994
         }
       ]
     },
     "score": {
-      "score": 31.75,
+      "score": 42.47,
       "breakdown": {
-        "vel": 8,
-        "acc": 57,
-        "health": 58,
-        "fresh": 73,
-        "signal": 35
+        "vel": 13,
+        "acc": 64,
+        "health": 70,
+        "fresh": 64,
+        "signal": 100
       },
       "stage": "mid_late",
       "stage_multiplier": 1.0,
       "confidence": 1.0,
-      "base_score": 31.75,
-      "explanation": "hells-gate-recomp 是 C++ 开源项目，主打「Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)」；处于中后期增长；开发活跃。"
+      "base_score": 42.47,
+      "explanation": "agenticos 是 Python 开源项目，主打「Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.」；处于中后期增长；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "OpenPortroid",
+      "name": "ArmyOfTwoRecompilation",
+      "full_name": "OpenPortroid/ArmyOfTwoRecompilation",
+      "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
+      "stars": 200,
+      "forks": 5,
+      "open_issues": 7,
+      "created_at": "2026-10-16T18:05:56+00:00",
+      "pushed_at": "2026-12-07T08:45:50+00:00",
+      "updated_at": "2026-12-08T11:04:22+00:00",
+      "topics": [
+        "army-of-two",
+        "online-coop",
+        "rexglue",
+        "splitscreen",
+        "static-recompilation",
+        "windows",
+        "xbox360"
+      ],
+      "language": "C++",
+      "license": "MIT",
+      "homepage": "openportroid.com",
+      "html_url": "https://github.com/OpenPortroid/ArmyOfTwoRecompilation",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 192,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 166
+        },
+        {
+          "d": "11-10",
+          "s": 169
+        },
+        {
+          "d": "11-11",
+          "s": 171
+        },
+        {
+          "d": "11-12",
+          "s": 171
+        },
+        {
+          "d": "11-13",
+          "s": 174
+        },
+        {
+          "d": "11-14",
+          "s": 178
+        },
+        {
+          "d": "11-15",
+          "s": 179
+        },
+        {
+          "d": "11-16",
+          "s": 181
+        },
+        {
+          "d": "11-17",
+          "s": 183
+        },
+        {
+          "d": "11-18",
+          "s": 183
+        },
+        {
+          "d": "11-19",
+          "s": 184
+        },
+        {
+          "d": "11-20",
+          "s": 186
+        },
+        {
+          "d": "11-21",
+          "s": 186
+        },
+        {
+          "d": "11-22",
+          "s": 187
+        },
+        {
+          "d": "11-23",
+          "s": 188
+        },
+        {
+          "d": "11-24",
+          "s": 188
+        },
+        {
+          "d": "11-25",
+          "s": 188
+        },
+        {
+          "d": "11-26",
+          "s": 189
+        },
+        {
+          "d": "11-27",
+          "s": 189
+        },
+        {
+          "d": "11-28",
+          "s": 189
+        },
+        {
+          "d": "11-29",
+          "s": 189
+        },
+        {
+          "d": "11-30",
+          "s": 191
+        },
+        {
+          "d": "12-01",
+          "s": 191
+        },
+        {
+          "d": "12-02",
+          "s": 192
+        },
+        {
+          "d": "12-03",
+          "s": 193
+        },
+        {
+          "d": "12-04",
+          "s": 195
+        },
+        {
+          "d": "12-05",
+          "s": 198
+        },
+        {
+          "d": "12-06",
+          "s": 198
+        },
+        {
+          "d": "12-07",
+          "s": 199
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 34.34,
+      "breakdown": {
+        "vel": 22,
+        "acc": 64,
+        "health": 59,
+        "fresh": 86,
+        "signal": 85
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 49.05,
+      "explanation": "ArmyOfTwoRecompilation 是 C++ 开源项目，主打「Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.」；增长已饱和；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "anthropics",
+      "name": "claude-plugins-community",
+      "full_name": "anthropics/claude-plugins-community",
+      "description": "Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.",
+      "stars": 4999,
+      "forks": 377,
+      "open_issues": 780,
+      "created_at": "2026-03-20T02:20:30+00:00",
+      "pushed_at": "2026-12-08T01:18:19+00:00",
+      "updated_at": "2026-12-08T16:19:30+00:00",
+      "topics": [],
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/anthropics/claude-plugins-community",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4972,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 4817
+        },
+        {
+          "d": "11-10",
+          "s": 4829
+        },
+        {
+          "d": "11-11",
+          "s": 4843
+        },
+        {
+          "d": "11-12",
+          "s": 4852
+        },
+        {
+          "d": "11-13",
+          "s": 4865
+        },
+        {
+          "d": "11-14",
+          "s": 4870
+        },
+        {
+          "d": "11-15",
+          "s": 4879
+        },
+        {
+          "d": "11-16",
+          "s": 4884
+        },
+        {
+          "d": "11-17",
+          "s": 4896
+        },
+        {
+          "d": "11-18",
+          "s": 4904
+        },
+        {
+          "d": "11-19",
+          "s": 4910
+        },
+        {
+          "d": "11-20",
+          "s": 4916
+        },
+        {
+          "d": "11-21",
+          "s": 4917
+        },
+        {
+          "d": "11-22",
+          "s": 4924
+        },
+        {
+          "d": "11-23",
+          "s": 4931
+        },
+        {
+          "d": "11-24",
+          "s": 4937
+        },
+        {
+          "d": "11-25",
+          "s": 4943
+        },
+        {
+          "d": "11-26",
+          "s": 4948
+        },
+        {
+          "d": "11-27",
+          "s": 4951
+        },
+        {
+          "d": "11-28",
+          "s": 4956
+        },
+        {
+          "d": "11-29",
+          "s": 4958
+        },
+        {
+          "d": "11-30",
+          "s": 4964
+        },
+        {
+          "d": "12-01",
+          "s": 4968
+        },
+        {
+          "d": "12-02",
+          "s": 4972
+        },
+        {
+          "d": "12-03",
+          "s": 4975
+        },
+        {
+          "d": "12-04",
+          "s": 4979
+        },
+        {
+          "d": "12-05",
+          "s": 4981
+        },
+        {
+          "d": "12-06",
+          "s": 4986
+        },
+        {
+          "d": "12-07",
+          "s": 4993
+        },
+        {
+          "d": "12-08",
+          "s": 4999
+        }
+      ]
+    },
+    "score": {
+      "score": 31.95,
+      "breakdown": {
+        "vel": 45,
+        "acc": 48,
+        "health": 57,
+        "fresh": 28,
+        "signal": 55
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 45.64,
+      "explanation": "claude-plugins-community 是 JavaScript 开源项目，主打「Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror — submit plugins at clau.de/plugin-directory-submission.」；增长已饱和，本周涨速 3.9 star/天。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "alchaincyf",
+      "name": "steve-jobs-skill",
+      "full_name": "alchaincyf/steve-jobs-skill",
+      "description": "乔布斯.skill — Steve Jobs的认知操作系统。6个心智模型 + 8条决策启发式 + 完整表达DNA。由女娲.skill生成。",
+      "stars": 994,
+      "forks": 179,
+      "open_issues": 0,
+      "created_at": "2026-04-05T11:28:48+00:00",
+      "pushed_at": "2026-12-08T03:58:57+00:00",
+      "updated_at": "2026-12-08T14:26:27+00:00",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "decision-making",
+        "gemini-cli",
+        "hermes-agent",
+        "huashu-skills",
+        "mental-models",
+        "nuwa-skill",
+        "openclaw",
+        "opencode",
+        "persona",
+        "product-design",
+        "prompt-engineering",
+        "skills",
+        "steve-jobs"
+      ],
+      "language": null,
+      "license": "MIT",
+      "homepage": "https://www.huasheng.ai/skills/steve-jobs-skill/",
+      "html_url": "https://github.com/alchaincyf/steve-jobs-skill",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 988,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 972
+        },
+        {
+          "d": "11-10",
+          "s": 974
+        },
+        {
+          "d": "11-11",
+          "s": 977
+        },
+        {
+          "d": "11-12",
+          "s": 978
+        },
+        {
+          "d": "11-13",
+          "s": 978
+        },
+        {
+          "d": "11-14",
+          "s": 978
+        },
+        {
+          "d": "11-15",
+          "s": 978
+        },
+        {
+          "d": "11-16",
+          "s": 979
+        },
+        {
+          "d": "11-17",
+          "s": 980
+        },
+        {
+          "d": "11-18",
+          "s": 981
+        },
+        {
+          "d": "11-19",
+          "s": 981
+        },
+        {
+          "d": "11-20",
+          "s": 981
+        },
+        {
+          "d": "11-21",
+          "s": 982
+        },
+        {
+          "d": "11-22",
+          "s": 984
+        },
+        {
+          "d": "11-23",
+          "s": 985
+        },
+        {
+          "d": "11-24",
+          "s": 985
+        },
+        {
+          "d": "11-25",
+          "s": 986
+        },
+        {
+          "d": "11-26",
+          "s": 987
+        },
+        {
+          "d": "11-27",
+          "s": 987
+        },
+        {
+          "d": "11-28",
+          "s": 988
+        },
+        {
+          "d": "11-29",
+          "s": 988
+        },
+        {
+          "d": "11-30",
+          "s": 988
+        },
+        {
+          "d": "12-01",
+          "s": 988
+        },
+        {
+          "d": "12-02",
+          "s": 988
+        },
+        {
+          "d": "12-03",
+          "s": 988
+        },
+        {
+          "d": "12-04",
+          "s": 988
+        },
+        {
+          "d": "12-05",
+          "s": 989
+        },
+        {
+          "d": "12-06",
+          "s": 990
+        },
+        {
+          "d": "12-07",
+          "s": 993
+        },
+        {
+          "d": "12-08",
+          "s": 994
+        }
+      ]
+    },
+    "score": {
+      "score": 31.03,
+      "breakdown": {
+        "vel": 18,
+        "acc": 64,
+        "health": 100,
+        "fresh": 32,
+        "signal": 85
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 44.32,
+      "explanation": "steve-jobs-skill 是 未知语言 开源项目，主打「乔布斯.skill — Steve Jobs的认知操作系统。6个心智模型 + 8条决策启发式 + 完整表达DNA。由女娲.skill生成。」；增长已饱和；社区健康（fork/star 比 18.0%，0 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "infino-ai",
+      "name": "infino",
+      "full_name": "infino-ai/infino",
+      "description": "Full-text, vector, hybrid and SQL search over one copy of your data. 2× faster than Lucene. No servers: the index is plain Parquet on S3 or local disk.",
+      "stars": 200,
+      "forks": 38,
+      "open_issues": 144,
+      "created_at": "2026-05-19T10:00:40+00:00",
+      "pushed_at": "2026-12-08T15:36:02+00:00",
+      "updated_at": "2026-12-08T07:18:31+00:00",
+      "topics": [
+        "ai-agents",
+        "bm25",
+        "datafusion",
+        "embedded-database",
+        "full-text-search",
+        "hybrid-search",
+        "information-retrieval",
+        "lucene",
+        "object-storage",
+        "opensearch",
+        "parquet",
+        "rag",
+        "retrieval",
+        "rust",
+        "s3",
+        "search-engine",
+        "semantic-search",
+        "sql",
+        "vector-database",
+        "vector-search"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "homepage": "http://infino.ai",
+      "html_url": "https://github.com/infino-ai/infino",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 199,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 199
+        },
+        {
+          "d": "11-10",
+          "s": 199
+        },
+        {
+          "d": "11-11",
+          "s": 199
+        },
+        {
+          "d": "11-12",
+          "s": 199
+        },
+        {
+          "d": "11-13",
+          "s": 199
+        },
+        {
+          "d": "11-14",
+          "s": 199
+        },
+        {
+          "d": "11-15",
+          "s": 199
+        },
+        {
+          "d": "11-16",
+          "s": 199
+        },
+        {
+          "d": "11-17",
+          "s": 199
+        },
+        {
+          "d": "11-18",
+          "s": 199
+        },
+        {
+          "d": "11-19",
+          "s": 199
+        },
+        {
+          "d": "11-20",
+          "s": 199
+        },
+        {
+          "d": "11-21",
+          "s": 199
+        },
+        {
+          "d": "11-22",
+          "s": 199
+        },
+        {
+          "d": "11-23",
+          "s": 199
+        },
+        {
+          "d": "11-24",
+          "s": 199
+        },
+        {
+          "d": "11-25",
+          "s": 199
+        },
+        {
+          "d": "11-26",
+          "s": 199
+        },
+        {
+          "d": "11-27",
+          "s": 199
+        },
+        {
+          "d": "11-28",
+          "s": 199
+        },
+        {
+          "d": "11-29",
+          "s": 199
+        },
+        {
+          "d": "11-30",
+          "s": 199
+        },
+        {
+          "d": "12-01",
+          "s": 199
+        },
+        {
+          "d": "12-02",
+          "s": 199
+        },
+        {
+          "d": "12-03",
+          "s": 199
+        },
+        {
+          "d": "12-04",
+          "s": 199
+        },
+        {
+          "d": "12-05",
+          "s": 199
+        },
+        {
+          "d": "12-06",
+          "s": 199
+        },
+        {
+          "d": "12-07",
+          "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 27.21,
+      "breakdown": {
+        "vel": 4,
+        "acc": 54,
+        "health": 70,
+        "fresh": 44,
+        "signal": 85
+      },
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 1.0,
+      "base_score": 27.21,
+      "explanation": "infino 是 Rust 开源项目，主打「Full-text, vector, hybrid and SQL search over one copy of your data. 2× faster than Lucene. No servers: the index is plain Parquet on S3 or local disk.」；处于中后期增长；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "GroundedCoreAI",
+      "name": "nexusdesk",
+      "full_name": "GroundedCoreAI/nexusdesk",
+      "description": "Open-source, self-hosted, extensible Agent platform built around ReAct and Harness engineering, with AI customer support as its first complete reference application.",
+      "stars": 200,
+      "forks": 4,
+      "open_issues": 46,
+      "created_at": "2026-09-23T02:11:34+00:00",
+      "pushed_at": "2026-12-08T16:09:04+00:00",
+      "updated_at": "2026-12-06T19:20:37+00:00",
+      "topics": [
+        "ai-agent",
+        "customer-service",
+        "customer-support",
+        "fastapi",
+        "helpdesk",
+        "knowledge-base",
+        "langgraph",
+        "live-chat",
+        "llm",
+        "rag",
+        "self-hosted",
+        "ticketing-system"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://groundedcoreai.github.io/nexusdesk/",
+      "html_url": "https://github.com/GroundedCoreAI/nexusdesk",
+      "default_branch": "integration",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 199,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 199
+        },
+        {
+          "d": "11-10",
+          "s": 199
+        },
+        {
+          "d": "11-11",
+          "s": 199
+        },
+        {
+          "d": "11-12",
+          "s": 199
+        },
+        {
+          "d": "11-13",
+          "s": 199
+        },
+        {
+          "d": "11-14",
+          "s": 199
+        },
+        {
+          "d": "11-15",
+          "s": 199
+        },
+        {
+          "d": "11-16",
+          "s": 199
+        },
+        {
+          "d": "11-17",
+          "s": 199
+        },
+        {
+          "d": "11-18",
+          "s": 199
+        },
+        {
+          "d": "11-19",
+          "s": 199
+        },
+        {
+          "d": "11-20",
+          "s": 199
+        },
+        {
+          "d": "11-21",
+          "s": 199
+        },
+        {
+          "d": "11-22",
+          "s": 199
+        },
+        {
+          "d": "11-23",
+          "s": 199
+        },
+        {
+          "d": "11-24",
+          "s": 199
+        },
+        {
+          "d": "11-25",
+          "s": 199
+        },
+        {
+          "d": "11-26",
+          "s": 199
+        },
+        {
+          "d": "11-27",
+          "s": 199
+        },
+        {
+          "d": "11-28",
+          "s": 199
+        },
+        {
+          "d": "11-29",
+          "s": 199
+        },
+        {
+          "d": "11-30",
+          "s": 199
+        },
+        {
+          "d": "12-01",
+          "s": 199
+        },
+        {
+          "d": "12-02",
+          "s": 199
+        },
+        {
+          "d": "12-03",
+          "s": 199
+        },
+        {
+          "d": "12-04",
+          "s": 199
+        },
+        {
+          "d": "12-05",
+          "s": 199
+        },
+        {
+          "d": "12-06",
+          "s": 200
+        },
+        {
+          "d": "12-07",
+          "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 25.97,
+      "breakdown": {
+        "vel": 4,
+        "acc": 54,
+        "health": 33,
+        "fresh": 79,
+        "signal": 100
+      },
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 1.0,
+      "base_score": 25.97,
+      "explanation": "nexusdesk 是 Python 开源项目，主打「Open-source, self-hosted, extensible Agent platform built around ReAct and Harness engineering, with AI customer support as its first complete reference application.」；处于中后期增长；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "SandAI-org",
+      "name": "MagiAttention",
+      "full_name": "SandAI-org/MagiAttention",
+      "description": "A Distributed Attention Towards Linear Scalability for Ultra-Long Context, Heterogeneous Data Training",
+      "stars": 994,
+      "forks": 79,
+      "open_issues": 29,
+      "created_at": "2025-04-20T03:57:24+00:00",
+      "pushed_at": "2026-12-08T13:31:08+00:00",
+      "updated_at": "2026-12-08T11:45:58+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/SandAI-org/MagiAttention",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 987,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 973
+        },
+        {
+          "d": "11-10",
+          "s": 973
+        },
+        {
+          "d": "11-11",
+          "s": 973
+        },
+        {
+          "d": "11-12",
+          "s": 973
+        },
+        {
+          "d": "11-13",
+          "s": 973
+        },
+        {
+          "d": "11-14",
+          "s": 973
+        },
+        {
+          "d": "11-15",
+          "s": 973
+        },
+        {
+          "d": "11-16",
+          "s": 973
+        },
+        {
+          "d": "11-17",
+          "s": 973
+        },
+        {
+          "d": "11-18",
+          "s": 973
+        },
+        {
+          "d": "11-19",
+          "s": 973
+        },
+        {
+          "d": "11-20",
+          "s": 974
+        },
+        {
+          "d": "11-21",
+          "s": 974
+        },
+        {
+          "d": "11-22",
+          "s": 974
+        },
+        {
+          "d": "11-23",
+          "s": 974
+        },
+        {
+          "d": "11-24",
+          "s": 974
+        },
+        {
+          "d": "11-25",
+          "s": 977
+        },
+        {
+          "d": "11-26",
+          "s": 982
+        },
+        {
+          "d": "11-27",
+          "s": 984
+        },
+        {
+          "d": "11-28",
+          "s": 984
+        },
+        {
+          "d": "11-29",
+          "s": 984
+        },
+        {
+          "d": "11-30",
+          "s": 985
+        },
+        {
+          "d": "12-01",
+          "s": 987
+        },
+        {
+          "d": "12-02",
+          "s": 987
+        },
+        {
+          "d": "12-03",
+          "s": 988
+        },
+        {
+          "d": "12-04",
+          "s": 989
+        },
+        {
+          "d": "12-05",
+          "s": 991
+        },
+        {
+          "d": "12-06",
+          "s": 992
+        },
+        {
+          "d": "12-07",
+          "s": 993
+        },
+        {
+          "d": "12-08",
+          "s": 994
+        }
+      ]
+    },
+    "score": {
+      "score": 24.12,
+      "breakdown": {
+        "vel": 20,
+        "acc": 43,
+        "health": 80,
+        "fresh": 0,
+        "signal": 55
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 21.92,
+      "explanation": "MagiAttention 是 Python 开源项目，主打「A Distributed Attention Towards Linear Scalability for Ultra-Long Context, Heterogeneous Data Training」；处于中早期增长；社区健康（fork/star 比 7.9%，29 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "iamtouchskyer",
+      "name": "opc",
+      "full_name": "iamtouchskyer/opc",
+      "description": "OPC — One Person Company. A full team in a single Claude Code skill. Adaptive agent orchestrator with 21 built-in roles, 6 flow templates, and adversarial quality control.",
+      "stars": 200,
+      "forks": 44,
+      "open_issues": 0,
+      "created_at": "2026-03-27T03:46:49+00:00",
+      "pushed_at": "2026-12-04T12:11:13+00:00",
+      "updated_at": "2026-12-07T08:48:13+00:00",
+      "topics": [
+        "agent-orchestration",
+        "ai-agent",
+        "claude-code",
+        "multi-agent",
+        "skill"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/iamtouchskyer/opc",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 199,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 196
+        },
+        {
+          "d": "11-10",
+          "s": 196
+        },
+        {
+          "d": "11-11",
+          "s": 196
+        },
+        {
+          "d": "11-12",
+          "s": 198
+        },
+        {
+          "d": "11-13",
+          "s": 198
+        },
+        {
+          "d": "11-14",
+          "s": 198
+        },
+        {
+          "d": "11-15",
+          "s": 198
+        },
+        {
+          "d": "11-16",
+          "s": 198
+        },
+        {
+          "d": "11-17",
+          "s": 198
+        },
+        {
+          "d": "11-18",
+          "s": 198
+        },
+        {
+          "d": "11-19",
+          "s": 198
+        },
+        {
+          "d": "11-20",
+          "s": 199
+        },
+        {
+          "d": "11-21",
+          "s": 199
+        },
+        {
+          "d": "11-22",
+          "s": 199
+        },
+        {
+          "d": "11-23",
+          "s": 199
+        },
+        {
+          "d": "11-24",
+          "s": 199
+        },
+        {
+          "d": "11-25",
+          "s": 199
+        },
+        {
+          "d": "11-26",
+          "s": 199
+        },
+        {
+          "d": "11-27",
+          "s": 199
+        },
+        {
+          "d": "11-28",
+          "s": 199
+        },
+        {
+          "d": "11-29",
+          "s": 199
+        },
+        {
+          "d": "11-30",
+          "s": 199
+        },
+        {
+          "d": "12-01",
+          "s": 199
+        },
+        {
+          "d": "12-02",
+          "s": 199
+        },
+        {
+          "d": "12-03",
+          "s": 199
+        },
+        {
+          "d": "12-04",
+          "s": 199
+        },
+        {
+          "d": "12-05",
+          "s": 199
+        },
+        {
+          "d": "12-06",
+          "s": 199
+        },
+        {
+          "d": "12-07",
+          "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 18.92,
+      "breakdown": {
+        "vel": 4,
+        "acc": 54,
+        "health": 100,
+        "fresh": 30,
+        "signal": 70
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 27.03,
+      "explanation": "opc 是 JavaScript 开源项目，主打「OPC — One Person Company. A full team in a single Claude Code skill. Adaptive agent orchestrator with 21 built-in roles, 6 flow templates, and adversarial quality control.」；增长已饱和；社区健康（fork/star 比 22.0%，0 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "martinmilani",
+      "name": "rEFInd-theme-collection",
+      "full_name": "martinmilani/rEFInd-theme-collection",
+      "description": "A small collection of refind themes from github's that allow you to effortlessly chose your favorite and style your linux boot manager.",
+      "stars": 200,
+      "forks": 9,
+      "open_issues": 0,
+      "created_at": "2024-03-18T16:55:51+00:00",
+      "pushed_at": "2026-12-03T01:02:17+00:00",
+      "updated_at": "2026-12-06T18:02:30+00:00",
+      "topics": [
+        "astro",
+        "refind",
+        "refind-bootloader",
+        "refind-theme",
+        "refindplus-boot-manager",
+        "themes"
+      ],
+      "language": "Astro",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/martinmilani/rEFInd-theme-collection",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 199,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 197
+        },
+        {
+          "d": "11-10",
+          "s": 197
+        },
+        {
+          "d": "11-11",
+          "s": 197
+        },
+        {
+          "d": "11-12",
+          "s": 197
+        },
+        {
+          "d": "11-13",
+          "s": 197
+        },
+        {
+          "d": "11-14",
+          "s": 197
+        },
+        {
+          "d": "11-15",
+          "s": 197
+        },
+        {
+          "d": "11-16",
+          "s": 197
+        },
+        {
+          "d": "11-17",
+          "s": 197
+        },
+        {
+          "d": "11-18",
+          "s": 197
+        },
+        {
+          "d": "11-19",
+          "s": 197
+        },
+        {
+          "d": "11-20",
+          "s": 197
+        },
+        {
+          "d": "11-21",
+          "s": 198
+        },
+        {
+          "d": "11-22",
+          "s": 198
+        },
+        {
+          "d": "11-23",
+          "s": 198
+        },
+        {
+          "d": "11-24",
+          "s": 199
+        },
+        {
+          "d": "11-25",
+          "s": 199
+        },
+        {
+          "d": "11-26",
+          "s": 199
+        },
+        {
+          "d": "11-27",
+          "s": 199
+        },
+        {
+          "d": "11-28",
+          "s": 199
+        },
+        {
+          "d": "11-29",
+          "s": 199
+        },
+        {
+          "d": "11-30",
+          "s": 199
+        },
+        {
+          "d": "12-01",
+          "s": 199
+        },
+        {
+          "d": "12-02",
+          "s": 199
+        },
+        {
+          "d": "12-03",
+          "s": 199
+        },
+        {
+          "d": "12-04",
+          "s": 199
+        },
+        {
+          "d": "12-05",
+          "s": 199
+        },
+        {
+          "d": "12-06",
+          "s": 200
+        },
+        {
+          "d": "12-07",
+          "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 16.06,
+      "breakdown": {
+        "vel": 4,
+        "acc": 54,
+        "health": 70,
+        "fresh": 0,
+        "signal": 70
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 14.6,
+      "explanation": "rEFInd-theme-collection 是 Astro 开源项目，主打「A small collection of refind themes from github's that allow you to effortlessly chose your favorite and style your linux boot manager.」；处于中早期增长。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "cassandra",
+      "name": "home-information",
+      "full_name": "cassandra/home-information",
+      "description": "Home Information - Your home, your data, organized.",
+      "stars": 1000,
+      "forks": 76,
+      "open_issues": 51,
+      "created_at": "2024-08-14T02:27:33+00:00",
+      "pushed_at": "2026-12-06T21:59:23+00:00",
+      "updated_at": "2026-12-07T21:01:07+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": null,
+      "html_url": "https://github.com/cassandra/home-information",
+      "default_branch": "staging",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 999,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 995
+        },
+        {
+          "d": "11-10",
+          "s": 995
+        },
+        {
+          "d": "11-11",
+          "s": 995
+        },
+        {
+          "d": "11-12",
+          "s": 995
+        },
+        {
+          "d": "11-13",
+          "s": 995
+        },
+        {
+          "d": "11-14",
+          "s": 995
+        },
+        {
+          "d": "11-15",
+          "s": 995
+        },
+        {
+          "d": "11-16",
+          "s": 995
+        },
+        {
+          "d": "11-17",
+          "s": 995
+        },
+        {
+          "d": "11-18",
+          "s": 995
+        },
+        {
+          "d": "11-19",
+          "s": 995
+        },
+        {
+          "d": "11-20",
+          "s": 995
+        },
+        {
+          "d": "11-21",
+          "s": 995
+        },
+        {
+          "d": "11-22",
+          "s": 995
+        },
+        {
+          "d": "11-23",
+          "s": 995
+        },
+        {
+          "d": "11-24",
+          "s": 995
+        },
+        {
+          "d": "11-25",
+          "s": 995
+        },
+        {
+          "d": "11-26",
+          "s": 996
+        },
+        {
+          "d": "11-27",
+          "s": 996
+        },
+        {
+          "d": "11-28",
+          "s": 996
+        },
+        {
+          "d": "11-29",
+          "s": 998
+        },
+        {
+          "d": "11-30",
+          "s": 998
+        },
+        {
+          "d": "12-01",
+          "s": 999
+        },
+        {
+          "d": "12-02",
+          "s": 999
+        },
+        {
+          "d": "12-03",
+          "s": 999
+        },
+        {
+          "d": "12-04",
+          "s": 999
+        },
+        {
+          "d": "12-05",
+          "s": 999
+        },
+        {
+          "d": "12-06",
+          "s": 999
+        },
+        {
+          "d": "12-07",
+          "s": 1000
+        },
+        {
+          "d": "12-08",
+          "s": 1000
+        }
+      ]
+    },
+    "score": {
+      "score": 14.58,
+      "breakdown": {
+        "vel": 4,
+        "acc": 39,
+        "health": 73,
+        "fresh": 0,
+        "signal": 55
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 13.26,
+      "explanation": "home-information 是 Python 开源项目，主打「Home Information - Your home, your data, organized.」；处于中早期增长；社区健康（fork/star 比 7.6%，51 个 open issue）。"
     }
   },
   {
@@ -2219,12 +4096,8 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 998,
+      "stars_7d_ago": 1000,
       "star_series": [
-        {
-          "d": "11-08",
-          "s": 987
-        },
         {
           "d": "11-09",
           "s": 987
@@ -2340,14 +4213,18 @@
         {
           "d": "12-07",
           "s": 1000
+        },
+        {
+          "d": "12-08",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 29.42,
+      "score": 13.67,
       "breakdown": {
-        "vel": 8,
-        "acc": 36,
+        "vel": 0,
+        "acc": 27,
         "health": 74,
         "fresh": 24,
         "signal": 65
@@ -2355,2217 +4232,8 @@
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 26.75,
-      "explanation": "mlxstudio 是 未知语言 开源项目，主打「MLX Studio - Easiest way to run LLM's on your Mac. All in one engine.」；处于中早期增长；社区健康（fork/star 比 6.4%，28 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "zongmanqiu",
-      "name": "Pecia",
-      "full_name": "zongmanqiu/Pecia",
-      "description": "极简记事本，Windows Notepad的替代品，轻量markdown预览，支持lua脚本处理文本。",
-      "stars": 200,
-      "forks": 26,
-      "open_issues": 0,
-      "created_at": "2026-09-12T08:36:46+00:00",
-      "pushed_at": "2026-12-01T07:37:42+00:00",
-      "updated_at": "2026-12-02T07:44:32+00:00",
-      "topics": [],
-      "language": "C++",
-      "license": "AGPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/zongmanqiu/Pecia",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 11
-        },
-        {
-          "d": "11-09",
-          "s": 12
-        },
-        {
-          "d": "11-10",
-          "s": 55
-        },
-        {
-          "d": "11-11",
-          "s": 65
-        },
-        {
-          "d": "11-12",
-          "s": 65
-        },
-        {
-          "d": "11-13",
-          "s": 65
-        },
-        {
-          "d": "11-14",
-          "s": 65
-        },
-        {
-          "d": "11-15",
-          "s": 65
-        },
-        {
-          "d": "11-16",
-          "s": 65
-        },
-        {
-          "d": "11-17",
-          "s": 65
-        },
-        {
-          "d": "11-18",
-          "s": 66
-        },
-        {
-          "d": "11-19",
-          "s": 66
-        },
-        {
-          "d": "11-20",
-          "s": 66
-        },
-        {
-          "d": "11-21",
-          "s": 66
-        },
-        {
-          "d": "11-22",
-          "s": 66
-        },
-        {
-          "d": "11-23",
-          "s": 66
-        },
-        {
-          "d": "11-24",
-          "s": 66
-        },
-        {
-          "d": "11-25",
-          "s": 95
-        },
-        {
-          "d": "11-26",
-          "s": 159
-        },
-        {
-          "d": "11-27",
-          "s": 184
-        },
-        {
-          "d": "11-28",
-          "s": 189
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 200
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        },
-        {
-          "d": "12-04",
-          "s": 200
-        },
-        {
-          "d": "12-05",
-          "s": 200
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 28.59,
-      "breakdown": {
-        "vel": 4,
-        "acc": 27,
-        "health": 96,
-        "fresh": 76,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 25.99,
-      "explanation": "Pecia 是 C++ 开源项目，主打「极简记事本，Windows Notepad的替代品，轻量markdown预览，支持lua脚本处理文本。」；处于中早期增长，涨速已放缓；社区健康（fork/star 比 13.0%，0 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "openeverest",
-      "name": "openeverest",
-      "full_name": "openeverest/openeverest",
-      "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
-      "stars": 997,
-      "forks": 257,
-      "open_issues": 513,
-      "created_at": "2024-01-04T19:24:05+00:00",
-      "pushed_at": "2026-12-07T18:06:08+00:00",
-      "updated_at": "2026-12-06T05:49:15+00:00",
-      "topics": [
-        "databases",
-        "kubernetes",
-        "llm",
-        "open-source",
-        "storage"
-      ],
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "homepage": "https://openeverest.io/",
-      "html_url": "https://github.com/openeverest/openeverest",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 991,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 991
-        },
-        {
-          "d": "11-09",
-          "s": 991
-        },
-        {
-          "d": "11-10",
-          "s": 991
-        },
-        {
-          "d": "11-11",
-          "s": 991
-        },
-        {
-          "d": "11-12",
-          "s": 991
-        },
-        {
-          "d": "11-13",
-          "s": 991
-        },
-        {
-          "d": "11-14",
-          "s": 991
-        },
-        {
-          "d": "11-15",
-          "s": 991
-        },
-        {
-          "d": "11-16",
-          "s": 991
-        },
-        {
-          "d": "11-17",
-          "s": 991
-        },
-        {
-          "d": "11-18",
-          "s": 991
-        },
-        {
-          "d": "11-19",
-          "s": 991
-        },
-        {
-          "d": "11-20",
-          "s": 991
-        },
-        {
-          "d": "11-21",
-          "s": 991
-        },
-        {
-          "d": "11-22",
-          "s": 991
-        },
-        {
-          "d": "11-23",
-          "s": 991
-        },
-        {
-          "d": "11-24",
-          "s": 991
-        },
-        {
-          "d": "11-25",
-          "s": 991
-        },
-        {
-          "d": "11-26",
-          "s": 991
-        },
-        {
-          "d": "11-27",
-          "s": 991
-        },
-        {
-          "d": "11-28",
-          "s": 991
-        },
-        {
-          "d": "11-29",
-          "s": 991
-        },
-        {
-          "d": "11-30",
-          "s": 991
-        },
-        {
-          "d": "12-01",
-          "s": 991
-        },
-        {
-          "d": "12-02",
-          "s": 991
-        },
-        {
-          "d": "12-03",
-          "s": 991
-        },
-        {
-          "d": "12-04",
-          "s": 995
-        },
-        {
-          "d": "12-05",
-          "s": 996
-        },
-        {
-          "d": "12-06",
-          "s": 997
-        },
-        {
-          "d": "12-07",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 28.22,
-      "breakdown": {
-        "vel": 19,
-        "acc": 70,
-        "health": 70,
-        "fresh": 0,
-        "signal": 100
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 25.65,
-      "explanation": "openeverest 是 TypeScript 开源项目，主打「OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.」；处于中早期增长，涨速在加快；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "t895",
-      "name": "DNSNet",
-      "full_name": "t895/DNSNet",
-      "description": "DNS filter for Android",
-      "stars": 1000,
-      "forks": 46,
-      "open_issues": 36,
-      "created_at": "2024-04-19T16:36:07+00:00",
-      "pushed_at": "2026-12-05T22:29:49+00:00",
-      "updated_at": "2026-12-06T08:00:00+00:00",
-      "topics": [],
-      "language": "Kotlin",
-      "license": "GPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/t895/DNSNet",
-      "default_branch": "a-couple-updates",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 992,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 979
-        },
-        {
-          "d": "11-09",
-          "s": 981
-        },
-        {
-          "d": "11-10",
-          "s": 981
-        },
-        {
-          "d": "11-11",
-          "s": 982
-        },
-        {
-          "d": "11-12",
-          "s": 984
-        },
-        {
-          "d": "11-13",
-          "s": 984
-        },
-        {
-          "d": "11-14",
-          "s": 984
-        },
-        {
-          "d": "11-15",
-          "s": 984
-        },
-        {
-          "d": "11-16",
-          "s": 984
-        },
-        {
-          "d": "11-17",
-          "s": 984
-        },
-        {
-          "d": "11-18",
-          "s": 984
-        },
-        {
-          "d": "11-19",
-          "s": 986
-        },
-        {
-          "d": "11-20",
-          "s": 987
-        },
-        {
-          "d": "11-21",
-          "s": 987
-        },
-        {
-          "d": "11-22",
-          "s": 990
-        },
-        {
-          "d": "11-23",
-          "s": 990
-        },
-        {
-          "d": "11-24",
-          "s": 990
-        },
-        {
-          "d": "11-25",
-          "s": 990
-        },
-        {
-          "d": "11-26",
-          "s": 990
-        },
-        {
-          "d": "11-27",
-          "s": 991
-        },
-        {
-          "d": "11-28",
-          "s": 991
-        },
-        {
-          "d": "11-29",
-          "s": 992
-        },
-        {
-          "d": "11-30",
-          "s": 992
-        },
-        {
-          "d": "12-01",
-          "s": 992
-        },
-        {
-          "d": "12-02",
-          "s": 992
-        },
-        {
-          "d": "12-03",
-          "s": 994
-        },
-        {
-          "d": "12-04",
-          "s": 997
-        },
-        {
-          "d": "12-05",
-          "s": 999
-        },
-        {
-          "d": "12-06",
-          "s": 1000
-        },
-        {
-          "d": "12-07",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 27.9,
-      "breakdown": {
-        "vel": 24,
-        "acc": 70,
-        "health": 66,
-        "fresh": 0,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 25.37,
-      "explanation": "DNSNet 是 Kotlin 开源项目，主打「DNS filter for Android」；处于中早期增长，涨速在加快。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "GroundedCoreAI",
-      "name": "nexusdesk",
-      "full_name": "GroundedCoreAI/nexusdesk",
-      "description": "Open-source, self-hosted, extensible Agent platform built around ReAct and Harness engineering, with AI customer support as its first complete reference application.",
-      "stars": 200,
-      "forks": 4,
-      "open_issues": 46,
-      "created_at": "2026-09-23T02:11:34+00:00",
-      "pushed_at": "2026-12-07T15:28:38+00:00",
-      "updated_at": "2026-12-06T19:20:37+00:00",
-      "topics": [
-        "ai-agent",
-        "customer-service",
-        "customer-support",
-        "fastapi",
-        "helpdesk",
-        "knowledge-base",
-        "langgraph",
-        "live-chat",
-        "llm",
-        "rag",
-        "self-hosted",
-        "ticketing-system"
-      ],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://groundedcoreai.github.io/nexusdesk/",
-      "html_url": "https://github.com/GroundedCoreAI/nexusdesk",
-      "default_branch": "integration",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 199
-        },
-        {
-          "d": "11-09",
-          "s": 199
-        },
-        {
-          "d": "11-10",
-          "s": 199
-        },
-        {
-          "d": "11-11",
-          "s": 199
-        },
-        {
-          "d": "11-12",
-          "s": 199
-        },
-        {
-          "d": "11-13",
-          "s": 199
-        },
-        {
-          "d": "11-14",
-          "s": 199
-        },
-        {
-          "d": "11-15",
-          "s": 199
-        },
-        {
-          "d": "11-16",
-          "s": 199
-        },
-        {
-          "d": "11-17",
-          "s": 199
-        },
-        {
-          "d": "11-18",
-          "s": 199
-        },
-        {
-          "d": "11-19",
-          "s": 199
-        },
-        {
-          "d": "11-20",
-          "s": 199
-        },
-        {
-          "d": "11-21",
-          "s": 199
-        },
-        {
-          "d": "11-22",
-          "s": 199
-        },
-        {
-          "d": "11-23",
-          "s": 199
-        },
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 26.59,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 33,
-        "fresh": 79,
-        "signal": 100
-      },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
-      "confidence": 1.0,
-      "base_score": 26.59,
-      "explanation": "nexusdesk 是 Python 开源项目，主打「Open-source, self-hosted, extensible Agent platform built around ReAct and Harness engineering, with AI customer support as its first complete reference application.」；处于中后期增长；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "clojurewasm",
-      "name": "ClojureWasm",
-      "full_name": "clojurewasm/ClojureWasm",
-      "description": "A JVM-free Clojure runtime in Zig — call WebAssembly from Clojure to use libraries written in any language.",
-      "stars": 200,
-      "forks": 10,
-      "open_issues": 1,
-      "created_at": "2026-02-01T04:59:18+00:00",
-      "pushed_at": "2026-12-01T18:07:33+00:00",
-      "updated_at": "2026-12-02T05:43:17+00:00",
-      "topics": [
-        "clojure",
-        "compiler",
-        "ffi",
-        "interpreter",
-        "nrepl",
-        "programming-language",
-        "wasi",
-        "wasm",
-        "webassembly",
-        "zig"
-      ],
-      "language": "Zig",
-      "license": "EPL-2.0",
-      "homepage": null,
-      "html_url": "https://github.com/clojurewasm/ClojureWasm",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 194
-        },
-        {
-          "d": "11-09",
-          "s": 194
-        },
-        {
-          "d": "11-10",
-          "s": 194
-        },
-        {
-          "d": "11-11",
-          "s": 194
-        },
-        {
-          "d": "11-12",
-          "s": 195
-        },
-        {
-          "d": "11-13",
-          "s": 195
-        },
-        {
-          "d": "11-14",
-          "s": 195
-        },
-        {
-          "d": "11-15",
-          "s": 195
-        },
-        {
-          "d": "11-16",
-          "s": 195
-        },
-        {
-          "d": "11-17",
-          "s": 195
-        },
-        {
-          "d": "11-18",
-          "s": 195
-        },
-        {
-          "d": "11-19",
-          "s": 195
-        },
-        {
-          "d": "11-20",
-          "s": 196
-        },
-        {
-          "d": "11-21",
-          "s": 196
-        },
-        {
-          "d": "11-22",
-          "s": 196
-        },
-        {
-          "d": "11-23",
-          "s": 197
-        },
-        {
-          "d": "11-24",
-          "s": 198
-        },
-        {
-          "d": "11-25",
-          "s": 198
-        },
-        {
-          "d": "11-26",
-          "s": 198
-        },
-        {
-          "d": "11-27",
-          "s": 198
-        },
-        {
-          "d": "11-28",
-          "s": 198
-        },
-        {
-          "d": "11-29",
-          "s": 198
-        },
-        {
-          "d": "11-30",
-          "s": 198
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 200
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        },
-        {
-          "d": "12-04",
-          "s": 200
-        },
-        {
-          "d": "12-05",
-          "s": 200
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 25.21,
-      "breakdown": {
-        "vel": 4,
-        "acc": 50,
-        "health": 71,
-        "fresh": 15,
-        "signal": 70
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 22.92,
-      "explanation": "ClojureWasm 是 Zig 开源项目，主打「A JVM-free Clojure runtime in Zig — call WebAssembly from Clojure to use libraries written in any language.」；处于中早期增长；社区健康（fork/star 比 5.0%，1 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "iamtouchskyer",
-      "name": "opc",
-      "full_name": "iamtouchskyer/opc",
-      "description": "OPC — One Person Company. A full team in a single Claude Code skill. Adaptive agent orchestrator with 21 built-in roles, 6 flow templates, and adversarial quality control.",
-      "stars": 200,
-      "forks": 44,
-      "open_issues": 0,
-      "created_at": "2026-03-27T03:46:49+00:00",
-      "pushed_at": "2026-12-04T12:11:13+00:00",
-      "updated_at": "2026-12-07T08:48:13+00:00",
-      "topics": [
-        "agent-orchestration",
-        "ai-agent",
-        "claude-code",
-        "multi-agent",
-        "skill"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/iamtouchskyer/opc",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 196
-        },
-        {
-          "d": "11-09",
-          "s": 196
-        },
-        {
-          "d": "11-10",
-          "s": 196
-        },
-        {
-          "d": "11-11",
-          "s": 196
-        },
-        {
-          "d": "11-12",
-          "s": 198
-        },
-        {
-          "d": "11-13",
-          "s": 198
-        },
-        {
-          "d": "11-14",
-          "s": 198
-        },
-        {
-          "d": "11-15",
-          "s": 198
-        },
-        {
-          "d": "11-16",
-          "s": 198
-        },
-        {
-          "d": "11-17",
-          "s": 198
-        },
-        {
-          "d": "11-18",
-          "s": 198
-        },
-        {
-          "d": "11-19",
-          "s": 198
-        },
-        {
-          "d": "11-20",
-          "s": 199
-        },
-        {
-          "d": "11-21",
-          "s": 199
-        },
-        {
-          "d": "11-22",
-          "s": 199
-        },
-        {
-          "d": "11-23",
-          "s": 199
-        },
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 199
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 19.39,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 100,
-        "fresh": 30,
-        "signal": 70
-      },
-      "stage": "saturated",
-      "stage_multiplier": 0.7,
-      "confidence": 1.0,
-      "base_score": 27.7,
-      "explanation": "opc 是 JavaScript 开源项目，主打「OPC — One Person Company. A full team in a single Claude Code skill. Adaptive agent orchestrator with 21 built-in roles, 6 flow templates, and adversarial quality control.」；增长已饱和；社区健康（fork/star 比 22.0%，0 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "CloudNativeStudyGroup",
-      "name": "Linux-Foundation-Coupons",
-      "full_name": "CloudNativeStudyGroup/Linux-Foundation-Coupons",
-      "description": "Latest discount coupons for Linux Foundation certifications (CKA, CKAD, CKS, KCNA) and training bundles",
-      "stars": 200,
-      "forks": 29,
-      "open_issues": 0,
-      "created_at": "2024-10-13T08:51:38+00:00",
-      "pushed_at": "2026-12-05T18:51:15+00:00",
-      "updated_at": "2026-12-07T03:48:39+00:00",
-      "topics": [
-        "certification",
-        "certified-kubernetes-administrator",
-        "certified-kubernetes-application-developer",
-        "certified-kubernetes-security-specialist",
-        "cka",
-        "ckad",
-        "cks",
-        "cncf",
-        "devops",
-        "kcna",
-        "kcsa",
-        "kubernetes-and-cloud-native-associate",
-        "kubernetes-and-cloud-native-security-associate",
-        "kubernets",
-        "linuxfoundation"
-      ],
-      "language": null,
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/CloudNativeStudyGroup/Linux-Foundation-Coupons",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 198
-        },
-        {
-          "d": "11-09",
-          "s": 198
-        },
-        {
-          "d": "11-10",
-          "s": 198
-        },
-        {
-          "d": "11-11",
-          "s": 198
-        },
-        {
-          "d": "11-12",
-          "s": 198
-        },
-        {
-          "d": "11-13",
-          "s": 198
-        },
-        {
-          "d": "11-14",
-          "s": 198
-        },
-        {
-          "d": "11-15",
-          "s": 198
-        },
-        {
-          "d": "11-16",
-          "s": 198
-        },
-        {
-          "d": "11-17",
-          "s": 198
-        },
-        {
-          "d": "11-18",
-          "s": 198
-        },
-        {
-          "d": "11-19",
-          "s": 198
-        },
-        {
-          "d": "11-20",
-          "s": 198
-        },
-        {
-          "d": "11-21",
-          "s": 198
-        },
-        {
-          "d": "11-22",
-          "s": 198
-        },
-        {
-          "d": "11-23",
-          "s": 198
-        },
-        {
-          "d": "11-24",
-          "s": 198
-        },
-        {
-          "d": "11-25",
-          "s": 198
-        },
-        {
-          "d": "11-26",
-          "s": 198
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 199
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 16.83,
-      "breakdown": {
-        "vel": 4,
-        "acc": 50,
-        "health": 100,
-        "fresh": 0,
-        "signal": 50
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 15.3,
-      "explanation": "Linux-Foundation-Coupons 是 未知语言 开源项目，主打「Latest discount coupons for Linux Foundation certifications (CKA, CKAD, CKS, KCNA) and training bundles」；处于中早期增长；社区健康（fork/star 比 14.5%，0 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "martinmilani",
-      "name": "rEFInd-theme-collection",
-      "full_name": "martinmilani/rEFInd-theme-collection",
-      "description": "A small collection of refind themes from github's that allow you to effortlessly chose your favorite and style your linux boot manager.",
-      "stars": 200,
-      "forks": 9,
-      "open_issues": 0,
-      "created_at": "2024-03-18T16:55:51+00:00",
-      "pushed_at": "2026-12-03T01:02:17+00:00",
-      "updated_at": "2026-12-06T18:02:30+00:00",
-      "topics": [
-        "astro",
-        "refind",
-        "refind-bootloader",
-        "refind-theme",
-        "refindplus-boot-manager",
-        "themes"
-      ],
-      "language": "Astro",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/martinmilani/rEFInd-theme-collection",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 197
-        },
-        {
-          "d": "11-09",
-          "s": 197
-        },
-        {
-          "d": "11-10",
-          "s": 197
-        },
-        {
-          "d": "11-11",
-          "s": 197
-        },
-        {
-          "d": "11-12",
-          "s": 197
-        },
-        {
-          "d": "11-13",
-          "s": 197
-        },
-        {
-          "d": "11-14",
-          "s": 197
-        },
-        {
-          "d": "11-15",
-          "s": 197
-        },
-        {
-          "d": "11-16",
-          "s": 197
-        },
-        {
-          "d": "11-17",
-          "s": 197
-        },
-        {
-          "d": "11-18",
-          "s": 197
-        },
-        {
-          "d": "11-19",
-          "s": 197
-        },
-        {
-          "d": "11-20",
-          "s": 197
-        },
-        {
-          "d": "11-21",
-          "s": 198
-        },
-        {
-          "d": "11-22",
-          "s": 198
-        },
-        {
-          "d": "11-23",
-          "s": 198
-        },
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 16.44,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 70,
-        "fresh": 0,
-        "signal": 70
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 14.95,
-      "explanation": "rEFInd-theme-collection 是 Astro 开源项目，主打「A small collection of refind themes from github's that allow you to effortlessly chose your favorite and style your linux boot manager.」；处于中早期增长。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "1Password",
-      "name": "onepassword-sdk-python",
-      "full_name": "1Password/onepassword-sdk-python",
-      "description": null,
-      "stars": 200,
-      "forks": 29,
-      "open_issues": 41,
-      "created_at": "2024-01-23T16:55:31+00:00",
-      "pushed_at": "2026-12-03T21:30:21+00:00",
-      "updated_at": "2026-12-04T09:04:47+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": "https://www.1password.dev/sdks/",
-      "html_url": "https://github.com/1Password/onepassword-sdk-python",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 197
-        },
-        {
-          "d": "11-09",
-          "s": 197
-        },
-        {
-          "d": "11-10",
-          "s": 197
-        },
-        {
-          "d": "11-11",
-          "s": 197
-        },
-        {
-          "d": "11-12",
-          "s": 197
-        },
-        {
-          "d": "11-13",
-          "s": 197
-        },
-        {
-          "d": "11-14",
-          "s": 197
-        },
-        {
-          "d": "11-15",
-          "s": 197
-        },
-        {
-          "d": "11-16",
-          "s": 197
-        },
-        {
-          "d": "11-17",
-          "s": 197
-        },
-        {
-          "d": "11-18",
-          "s": 197
-        },
-        {
-          "d": "11-19",
-          "s": 197
-        },
-        {
-          "d": "11-20",
-          "s": 197
-        },
-        {
-          "d": "11-21",
-          "s": 197
-        },
-        {
-          "d": "11-22",
-          "s": 197
-        },
-        {
-          "d": "11-23",
-          "s": 197
-        },
-        {
-          "d": "11-24",
-          "s": 198
-        },
-        {
-          "d": "11-25",
-          "s": 198
-        },
-        {
-          "d": "11-26",
-          "s": 198
-        },
-        {
-          "d": "11-27",
-          "s": 198
-        },
-        {
-          "d": "11-28",
-          "s": 198
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 200
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        },
-        {
-          "d": "12-04",
-          "s": 200
-        },
-        {
-          "d": "12-05",
-          "s": 200
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 16.17,
-      "breakdown": {
-        "vel": 4,
-        "acc": 50,
-        "health": 70,
-        "fresh": 0,
-        "signal": 70
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 14.7,
-      "explanation": "onepassword-sdk-python 是 Python 方向的开源项目；处于中早期增长。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "mirrormode",
-      "name": "mirror-softcnkiller",
-      "full_name": "mirrormode/mirror-softcnkiller",
-      "description": "【镜像】四海一叶秋（林风） / 流氓软件黑名单: 流氓软件目录、数字签名黑名单。 仓库：https://gitee.com/softcnkiller/data https://github.com/SiHaiYiYeQiu/SoftCnKiller | 文章：https://softcnkiller.blog.csdn.net/article/details/104799162 | 网盘：https://free.lanzoui.com/b0cpu1guf",
-      "stars": 200,
-      "forks": 3,
-      "open_issues": 0,
-      "created_at": "2024-04-05T09:39:35+00:00",
-      "pushed_at": "2026-12-02T16:44:24+00:00",
-      "updated_at": "2026-12-06T22:38:19+00:00",
-      "topics": [
-        "blocklist",
-        "malware"
-      ],
-      "language": null,
-      "license": null,
-      "homepage": "https://gitee.com/softcnkiller/data",
-      "html_url": "https://github.com/mirrormode/mirror-softcnkiller",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 197
-        },
-        {
-          "d": "11-09",
-          "s": 197
-        },
-        {
-          "d": "11-10",
-          "s": 197
-        },
-        {
-          "d": "11-11",
-          "s": 197
-        },
-        {
-          "d": "11-12",
-          "s": 197
-        },
-        {
-          "d": "11-13",
-          "s": 197
-        },
-        {
-          "d": "11-14",
-          "s": 198
-        },
-        {
-          "d": "11-15",
-          "s": 198
-        },
-        {
-          "d": "11-16",
-          "s": 198
-        },
-        {
-          "d": "11-17",
-          "s": 198
-        },
-        {
-          "d": "11-18",
-          "s": 198
-        },
-        {
-          "d": "11-19",
-          "s": 198
-        },
-        {
-          "d": "11-20",
-          "s": 198
-        },
-        {
-          "d": "11-21",
-          "s": 198
-        },
-        {
-          "d": "11-22",
-          "s": 198
-        },
-        {
-          "d": "11-23",
-          "s": 198
-        },
-        {
-          "d": "11-24",
-          "s": 198
-        },
-        {
-          "d": "11-25",
-          "s": 198
-        },
-        {
-          "d": "11-26",
-          "s": 198
-        },
-        {
-          "d": "11-27",
-          "s": 198
-        },
-        {
-          "d": "11-28",
-          "s": 198
-        },
-        {
-          "d": "11-29",
-          "s": 198
-        },
-        {
-          "d": "11-30",
-          "s": 198
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        },
-        {
-          "d": "12-04",
-          "s": 200
-        },
-        {
-          "d": "12-05",
-          "s": 200
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 15.64,
-      "breakdown": {
-        "vel": 4,
-        "acc": 50,
-        "health": 62,
-        "fresh": 0,
-        "signal": 65
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 14.22,
-      "explanation": "mirror-softcnkiller 是 未知语言 开源项目，主打「【镜像】四海一叶秋（林风） / 流氓软件黑名单: 流氓软件目录、数字签名黑名单。 仓库：https://gitee.com/softcnkiller/data https://github.com/SiHaiYiYeQiu/SoftCnKiller | 文章：https://softcnkiller.blog.csdn.net/article/details/104799162 | 网盘：https://free.lanzoui.com/b0cpu1guf」；处于中早期增长。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "transferia",
-      "name": "transferia",
-      "full_name": "transferia/transferia",
-      "description": "Open Source Cloud Native Ingestion engine",
-      "stars": 200,
-      "forks": 28,
-      "open_issues": 57,
-      "created_at": "2024-06-29T09:12:50+00:00",
-      "pushed_at": "2026-12-07T12:44:42+00:00",
-      "updated_at": "2026-12-03T15:02:51+00:00",
-      "topics": [
-        "bigdata",
-        "cdc",
-        "clickhouse",
-        "elt",
-        "go",
-        "golang",
-        "ingestion-platform",
-        "kafka",
-        "streaming"
-      ],
-      "language": "Go",
-      "license": "Apache-2.0",
-      "homepage": "https://transferia.github.io/transferia/",
-      "html_url": "https://github.com/transferia/transferia",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 197
-        },
-        {
-          "d": "11-09",
-          "s": 198
-        },
-        {
-          "d": "11-10",
-          "s": 198
-        },
-        {
-          "d": "11-11",
-          "s": 198
-        },
-        {
-          "d": "11-12",
-          "s": 198
-        },
-        {
-          "d": "11-13",
-          "s": 198
-        },
-        {
-          "d": "11-14",
-          "s": 198
-        },
-        {
-          "d": "11-15",
-          "s": 198
-        },
-        {
-          "d": "11-16",
-          "s": 198
-        },
-        {
-          "d": "11-17",
-          "s": 198
-        },
-        {
-          "d": "11-18",
-          "s": 199
-        },
-        {
-          "d": "11-19",
-          "s": 199
-        },
-        {
-          "d": "11-20",
-          "s": 199
-        },
-        {
-          "d": "11-21",
-          "s": 199
-        },
-        {
-          "d": "11-22",
-          "s": 199
-        },
-        {
-          "d": "11-23",
-          "s": 199
-        },
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        },
-        {
-          "d": "12-04",
-          "s": 200
-        },
-        {
-          "d": "12-05",
-          "s": 200
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 13.19,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 69,
-        "fresh": 0,
-        "signal": 100
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 15.52,
-      "explanation": "transferia 是 Go 开源项目，主打「Open Source Cloud Native Ingestion engine」；接近增长天花板；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "beautifulrem",
-      "name": "tower",
-      "full_name": "beautifulrem/tower",
-      "description": "Tower — a Goal-centric supervision desk for coding agents, powered by Pi",
-      "stars": 994,
-      "forks": 97,
-      "open_issues": 2,
-      "created_at": "2026-10-26T10:15:49+00:00",
-      "pushed_at": "2026-12-01T23:52:33+00:00",
-      "updated_at": "2026-12-06T13:15:29+00:00",
-      "topics": [],
-      "language": "Rust",
-      "license": "AGPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/beautifulrem/tower",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 994,
-      "star_series": [
-        {
-          "d": "11-30",
-          "s": 994
-        },
-        {
-          "d": "12-07",
-          "s": 994
-        }
-      ]
-    },
-    "score": {
-      "score": 10.13,
-      "breakdown": {
-        "vel": 0,
-        "acc": 50,
-        "health": 92,
-        "fresh": 88,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 0.5,
-      "base_score": 18.42,
-      "explanation": "tower 是 Rust 开源项目，主打「Tower — a Goal-centric supervision desk for coding agents, powered by Pi」；处于中早期增长；社区健康（fork/star 比 9.8%，2 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "cassandra",
-      "name": "home-information",
-      "full_name": "cassandra/home-information",
-      "description": "Home Information - Your home, your data, organized.",
-      "stars": 999,
-      "forks": 76,
-      "open_issues": 49,
-      "created_at": "2024-08-14T02:27:33+00:00",
-      "pushed_at": "2026-12-06T21:59:23+00:00",
-      "updated_at": "2026-12-01T20:24:48+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/cassandra/home-information",
-      "default_branch": "staging",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 999,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 995
-        },
-        {
-          "d": "11-09",
-          "s": 995
-        },
-        {
-          "d": "11-10",
-          "s": 995
-        },
-        {
-          "d": "11-11",
-          "s": 995
-        },
-        {
-          "d": "11-12",
-          "s": 995
-        },
-        {
-          "d": "11-13",
-          "s": 995
-        },
-        {
-          "d": "11-14",
-          "s": 995
-        },
-        {
-          "d": "11-15",
-          "s": 995
-        },
-        {
-          "d": "11-16",
-          "s": 995
-        },
-        {
-          "d": "11-17",
-          "s": 995
-        },
-        {
-          "d": "11-18",
-          "s": 995
-        },
-        {
-          "d": "11-19",
-          "s": 995
-        },
-        {
-          "d": "11-20",
-          "s": 995
-        },
-        {
-          "d": "11-21",
-          "s": 995
-        },
-        {
-          "d": "11-22",
-          "s": 995
-        },
-        {
-          "d": "11-23",
-          "s": 995
-        },
-        {
-          "d": "11-24",
-          "s": 995
-        },
-        {
-          "d": "11-25",
-          "s": 995
-        },
-        {
-          "d": "11-26",
-          "s": 996
-        },
-        {
-          "d": "11-27",
-          "s": 996
-        },
-        {
-          "d": "11-28",
-          "s": 996
-        },
-        {
-          "d": "11-29",
-          "s": 998
-        },
-        {
-          "d": "11-30",
-          "s": 998
-        },
-        {
-          "d": "12-01",
-          "s": 999
-        },
-        {
-          "d": "12-02",
-          "s": 999
-        },
-        {
-          "d": "12-03",
-          "s": 999
-        },
-        {
-          "d": "12-04",
-          "s": 999
-        },
-        {
-          "d": "12-05",
-          "s": 999
-        },
-        {
-          "d": "12-06",
-          "s": 999
-        },
-        {
-          "d": "12-07",
-          "s": 999
-        }
-      ]
-    },
-    "score": {
-      "score": 8.51,
-      "breakdown": {
-        "vel": 0,
-        "acc": 36,
-        "health": 73,
-        "fresh": 0,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 7.74,
-      "explanation": "home-information 是 Python 开源项目，主打「Home Information - Your home, your data, organized.」；处于中早期增长；社区健康（fork/star 比 7.6%，49 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "F3FFO",
-      "name": "AndroidFossApps",
-      "full_name": "F3FFO/AndroidFossApps",
-      "description": "A well organized list of Free and Open Source Software (FOSS) for Android.",
-      "stars": 200,
-      "forks": 27,
-      "open_issues": 48,
-      "created_at": "2024-03-30T16:41:02+00:00",
-      "pushed_at": "2026-12-02T01:56:46+00:00",
-      "updated_at": "2026-11-30T06:56:44+00:00",
-      "topics": [
-        "android",
-        "android-application",
-        "android-foss",
-        "apps",
-        "foss",
-        "list",
-        "open-source",
-        "opensource"
-      ],
-      "language": "JavaScript",
-      "license": "GPL-3.0",
-      "homepage": "https://f3ffo.github.io/AndroidFossApps/",
-      "html_url": "https://github.com/F3FFO/AndroidFossApps",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 200,
-      "star_series": [
-        {
-          "d": "11-08",
-          "s": 190
-        },
-        {
-          "d": "11-09",
-          "s": 192
-        },
-        {
-          "d": "11-10",
-          "s": 192
-        },
-        {
-          "d": "11-11",
-          "s": 193
-        },
-        {
-          "d": "11-12",
-          "s": 194
-        },
-        {
-          "d": "11-13",
-          "s": 194
-        },
-        {
-          "d": "11-14",
-          "s": 194
-        },
-        {
-          "d": "11-15",
-          "s": 194
-        },
-        {
-          "d": "11-16",
-          "s": 194
-        },
-        {
-          "d": "11-17",
-          "s": 194
-        },
-        {
-          "d": "11-18",
-          "s": 195
-        },
-        {
-          "d": "11-19",
-          "s": 195
-        },
-        {
-          "d": "11-20",
-          "s": 195
-        },
-        {
-          "d": "11-21",
-          "s": 196
-        },
-        {
-          "d": "11-22",
-          "s": 196
-        },
-        {
-          "d": "11-23",
-          "s": 199
-        },
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 200
-        },
-        {
-          "d": "12-01",
-          "s": 200
-        },
-        {
-          "d": "12-02",
-          "s": 200
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        },
-        {
-          "d": "12-04",
-          "s": 200
-        },
-        {
-          "d": "12-05",
-          "s": 200
-        },
-        {
-          "d": "12-06",
-          "s": 200
-        },
-        {
-          "d": "12-07",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 6.09,
-      "breakdown": {
-        "vel": 0,
-        "acc": 46,
-        "health": 68,
-        "fresh": 0,
-        "signal": 100
-      },
-      "stage": "saturated",
-      "stage_multiplier": 0.7,
-      "confidence": 1.0,
-      "base_score": 8.7,
-      "explanation": "AndroidFossApps 是 JavaScript 开源项目，主打「A well organized list of Free and Open Source Software (FOSS) for Android.」；增长已饱和；项目元数据完整。"
+      "base_score": 12.43,
+      "explanation": "mlxstudio 是 未知语言 开源项目，主打「MLX Studio - Easiest way to run LLM's on your Mac. All in one engine.」；处于中早期增长，涨速已放缓；社区健康（fork/star 比 6.4%，28 个 open issue）。"
     }
   },
   {
@@ -4574,12 +4242,12 @@
       "name": "AnyLanguageModel",
       "full_name": "huggingface/AnyLanguageModel",
       "description": "An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers.",
-      "stars": 994,
+      "stars": 995,
       "forks": 112,
-      "open_issues": 15,
+      "open_issues": 12,
       "created_at": "2025-10-05T12:32:00+00:00",
-      "pushed_at": "2026-12-01T17:18:25+00:00",
-      "updated_at": "2026-11-28T18:07:07+00:00",
+      "pushed_at": "2026-12-08T11:48:36+00:00",
+      "updated_at": "2026-12-08T09:20:34+00:00",
       "topics": [],
       "language": "Swift",
       "license": "Apache-2.0",
@@ -4590,10 +4258,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 994,
       "star_series": [
-        {
-          "d": "11-08",
-          "s": 981
-        },
         {
           "d": "11-09",
           "s": 982
@@ -4709,23 +4373,410 @@
         {
           "d": "12-07",
           "s": 994
+        },
+        {
+          "d": "12-08",
+          "s": 995
         }
       ]
     },
     "score": {
-      "score": 5.74,
+      "score": 10.05,
       "breakdown": {
-        "vel": 0,
-        "acc": 36,
-        "health": 95,
+        "vel": 4,
+        "acc": 43,
+        "health": 96,
         "fresh": 0,
         "signal": 55
       },
       "stage": "saturated",
       "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 8.2,
-      "explanation": "AnyLanguageModel 是 Swift 开源项目，主打「An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers.」；增长已饱和；社区健康（fork/star 比 11.3%，15 个 open issue）。"
+      "base_score": 14.36,
+      "explanation": "AnyLanguageModel 是 Swift 开源项目，主打「An API-compatible, drop-in replacement for Apple's Foundation Models framework with support for custom language model providers.」；增长已饱和；社区健康（fork/star 比 11.3%，12 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "1Password",
+      "name": "onepassword-sdk-python",
+      "full_name": "1Password/onepassword-sdk-python",
+      "description": null,
+      "stars": 200,
+      "forks": 30,
+      "open_issues": 41,
+      "created_at": "2024-01-23T16:55:31+00:00",
+      "pushed_at": "2026-12-03T21:30:21+00:00",
+      "updated_at": "2026-12-04T09:04:47+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://www.1password.dev/sdks/",
+      "html_url": "https://github.com/1Password/onepassword-sdk-python",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 200,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 197
+        },
+        {
+          "d": "11-10",
+          "s": 197
+        },
+        {
+          "d": "11-11",
+          "s": 197
+        },
+        {
+          "d": "11-12",
+          "s": 197
+        },
+        {
+          "d": "11-13",
+          "s": 197
+        },
+        {
+          "d": "11-14",
+          "s": 197
+        },
+        {
+          "d": "11-15",
+          "s": 197
+        },
+        {
+          "d": "11-16",
+          "s": 197
+        },
+        {
+          "d": "11-17",
+          "s": 197
+        },
+        {
+          "d": "11-18",
+          "s": 197
+        },
+        {
+          "d": "11-19",
+          "s": 197
+        },
+        {
+          "d": "11-20",
+          "s": 197
+        },
+        {
+          "d": "11-21",
+          "s": 197
+        },
+        {
+          "d": "11-22",
+          "s": 197
+        },
+        {
+          "d": "11-23",
+          "s": 197
+        },
+        {
+          "d": "11-24",
+          "s": 198
+        },
+        {
+          "d": "11-25",
+          "s": 198
+        },
+        {
+          "d": "11-26",
+          "s": 198
+        },
+        {
+          "d": "11-27",
+          "s": 198
+        },
+        {
+          "d": "11-28",
+          "s": 198
+        },
+        {
+          "d": "11-29",
+          "s": 199
+        },
+        {
+          "d": "11-30",
+          "s": 199
+        },
+        {
+          "d": "12-01",
+          "s": 199
+        },
+        {
+          "d": "12-02",
+          "s": 200
+        },
+        {
+          "d": "12-03",
+          "s": 200
+        },
+        {
+          "d": "12-04",
+          "s": 200
+        },
+        {
+          "d": "12-05",
+          "s": 200
+        },
+        {
+          "d": "12-06",
+          "s": 200
+        },
+        {
+          "d": "12-07",
+          "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 9.07,
+      "breakdown": {
+        "vel": 0,
+        "acc": 43,
+        "health": 70,
+        "fresh": 0,
+        "signal": 70
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 8.25,
+      "explanation": "onepassword-sdk-python 是 Python 方向的开源项目；处于中早期增长。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "F3FFO",
+      "name": "AndroidFossApps",
+      "full_name": "F3FFO/AndroidFossApps",
+      "description": "A well organized list of Free and Open Source Software (FOSS) for Android.",
+      "stars": 200,
+      "forks": 27,
+      "open_issues": 50,
+      "created_at": "2024-03-30T16:41:02+00:00",
+      "pushed_at": "2026-12-02T01:56:46+00:00",
+      "updated_at": "2026-11-30T06:56:44+00:00",
+      "topics": [
+        "android",
+        "android-application",
+        "android-foss",
+        "apps",
+        "foss",
+        "list",
+        "open-source",
+        "opensource"
+      ],
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "homepage": "https://f3ffo.github.io/AndroidFossApps/",
+      "html_url": "https://github.com/F3FFO/AndroidFossApps",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 200,
+      "star_series": [
+        {
+          "d": "11-09",
+          "s": 192
+        },
+        {
+          "d": "11-10",
+          "s": 192
+        },
+        {
+          "d": "11-11",
+          "s": 193
+        },
+        {
+          "d": "11-12",
+          "s": 194
+        },
+        {
+          "d": "11-13",
+          "s": 194
+        },
+        {
+          "d": "11-14",
+          "s": 194
+        },
+        {
+          "d": "11-15",
+          "s": 194
+        },
+        {
+          "d": "11-16",
+          "s": 194
+        },
+        {
+          "d": "11-17",
+          "s": 194
+        },
+        {
+          "d": "11-18",
+          "s": 195
+        },
+        {
+          "d": "11-19",
+          "s": 195
+        },
+        {
+          "d": "11-20",
+          "s": 195
+        },
+        {
+          "d": "11-21",
+          "s": 196
+        },
+        {
+          "d": "11-22",
+          "s": 196
+        },
+        {
+          "d": "11-23",
+          "s": 199
+        },
+        {
+          "d": "11-24",
+          "s": 199
+        },
+        {
+          "d": "11-25",
+          "s": 199
+        },
+        {
+          "d": "11-26",
+          "s": 199
+        },
+        {
+          "d": "11-27",
+          "s": 199
+        },
+        {
+          "d": "11-28",
+          "s": 199
+        },
+        {
+          "d": "11-29",
+          "s": 199
+        },
+        {
+          "d": "11-30",
+          "s": 200
+        },
+        {
+          "d": "12-01",
+          "s": 200
+        },
+        {
+          "d": "12-02",
+          "s": 200
+        },
+        {
+          "d": "12-03",
+          "s": 200
+        },
+        {
+          "d": "12-04",
+          "s": 200
+        },
+        {
+          "d": "12-05",
+          "s": 200
+        },
+        {
+          "d": "12-06",
+          "s": 200
+        },
+        {
+          "d": "12-07",
+          "s": 200
+        },
+        {
+          "d": "12-08",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 6.09,
+      "breakdown": {
+        "vel": 0,
+        "acc": 46,
+        "health": 68,
+        "fresh": 0,
+        "signal": 100
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 8.7,
+      "explanation": "AndroidFossApps 是 JavaScript 开源项目，主打「A well organized list of Free and Open Source Software (FOSS) for Android.」；增长已饱和；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "openeverest",
+      "name": "openeverest",
+      "full_name": "openeverest/openeverest",
+      "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.",
+      "stars": 996,
+      "forks": 258,
+      "open_issues": 512,
+      "created_at": "2024-01-04T19:24:05+00:00",
+      "pushed_at": "2026-12-08T14:37:51+00:00",
+      "updated_at": "2026-12-08T16:37:29+00:00",
+      "topics": [
+        "databases",
+        "kubernetes",
+        "llm",
+        "open-source",
+        "storage"
+      ],
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "homepage": "https://openeverest.io/",
+      "html_url": "https://github.com/openeverest/openeverest",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 996,
+      "star_series": [
+        {
+          "d": "12-01",
+          "s": 996
+        },
+        {
+          "d": "12-08",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 3.8,
+      "breakdown": {
+        "vel": 0,
+        "acc": 50,
+        "health": 70,
+        "fresh": 0,
+        "signal": 100
+      },
+      "stage": "late",
+      "stage_multiplier": 0.85,
+      "confidence": 0.5,
+      "base_score": 8.94,
+      "explanation": "openeverest 是 TypeScript 开源项目，主打「OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in the cloud or on-premises.」；接近增长天花板；项目元数据完整。"
     }
   },
   {
@@ -4738,7 +4789,7 @@
       "forks": 7,
       "open_issues": 8,
       "created_at": "2025-01-22T23:58:13+00:00",
-      "pushed_at": "2026-12-07T06:31:59+00:00",
+      "pushed_at": "2026-12-07T19:57:29+00:00",
       "updated_at": "2026-11-05T23:41:00+00:00",
       "topics": [],
       "language": "JavaScript",
@@ -4751,11 +4802,11 @@
       "stars_7d_ago": 200,
       "star_series": [
         {
-          "d": "11-30",
+          "d": "12-01",
           "s": 200
         },
         {
-          "d": "12-07",
+          "d": "12-08",
           "s": 200
         }
       ]
