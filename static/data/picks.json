@@ -1,675 +1,500 @@
 [
   {
     "repo": {
-      "owner": "Henglie",
-      "name": "Evihcra",
-      "full_name": "Henglie/Evihcra",
-      "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
-      "stars": 998,
-      "forks": 59,
-      "open_issues": 11,
-      "created_at": "2026-11-28T11:45:22+00:00",
-      "pushed_at": "2026-12-09T14:38:31+00:00",
-      "updated_at": "2026-12-09T19:09:24+00:00",
+      "owner": "RyderAsKing",
+      "name": "PiChamber",
+      "full_name": "RyderAsKing/PiChamber",
+      "description": "A Pi-native workspace for coding sessions on desktop. Run agent work. Keep control. Ship from anywhere. ",
+      "stars": 200,
+      "forks": 23,
+      "open_issues": 4,
+      "created_at": "2026-08-10T15:52:29+00:00",
+      "pushed_at": "2026-12-10T21:44:26+00:00",
+      "updated_at": "2026-12-10T18:56:27+00:00",
       "topics": [
-        "7z",
-        "anti-compression",
-        "archiver",
-        "cli",
-        "compression",
-        "cpp",
-        "deflate",
-        "educational",
-        "encryption",
-        "gdi-plus",
-        "huffman-coding",
-        "lzma2",
-        "win32",
-        "zip",
-        "zip64"
+        "opensource",
+        "pi-agent",
+        "pi-coding-agent",
+        "pi-sdk",
+        "pichamber"
       ],
-      "language": "C++",
-      "license": "Apache-2.0",
-      "homepage": null,
-      "html_url": "https://github.com/Henglie/Evihcra",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 766,
-      "star_series": [
-        {
-          "d": "11-10",
-          "s": 766
-        },
-        {
-          "d": "11-11",
-          "s": 766
-        },
-        {
-          "d": "11-12",
-          "s": 766
-        },
-        {
-          "d": "11-13",
-          "s": 766
-        },
-        {
-          "d": "11-14",
-          "s": 766
-        },
-        {
-          "d": "11-15",
-          "s": 766
-        },
-        {
-          "d": "11-16",
-          "s": 766
-        },
-        {
-          "d": "11-17",
-          "s": 766
-        },
-        {
-          "d": "11-18",
-          "s": 766
-        },
-        {
-          "d": "11-19",
-          "s": 766
-        },
-        {
-          "d": "11-20",
-          "s": 766
-        },
-        {
-          "d": "11-21",
-          "s": 766
-        },
-        {
-          "d": "11-22",
-          "s": 766
-        },
-        {
-          "d": "11-23",
-          "s": 766
-        },
-        {
-          "d": "11-24",
-          "s": 766
-        },
-        {
-          "d": "11-25",
-          "s": 766
-        },
-        {
-          "d": "11-26",
-          "s": 766
-        },
-        {
-          "d": "11-27",
-          "s": 766
-        },
-        {
-          "d": "11-28",
-          "s": 766
-        },
-        {
-          "d": "11-29",
-          "s": 766
-        },
-        {
-          "d": "11-30",
-          "s": 766
-        },
-        {
-          "d": "12-01",
-          "s": 766
-        },
-        {
-          "d": "12-02",
-          "s": 766
-        },
-        {
-          "d": "12-03",
-          "s": 766
-        },
-        {
-          "d": "12-04",
-          "s": 766
-        },
-        {
-          "d": "12-05",
-          "s": 766
-        },
-        {
-          "d": "12-06",
-          "s": 766
-        },
-        {
-          "d": "12-07",
-          "s": 804
-        },
-        {
-          "d": "12-08",
-          "s": 920
-        },
-        {
-          "d": "12-09",
-          "s": 998
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 77,
-        "fresh": 97,
-        "signal": 70
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 90.92,
-      "explanation": "Evihcra 是 C++ 开源项目，主打「不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。」；处于增长早期，本周涨速 33 star/天，涨速在加快；社区健康（fork/star 比 5.9%，11 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "phuryn",
-      "name": "product-engineering",
-      "full_name": "phuryn/product-engineering",
-      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
-      "stars": 996,
-      "forks": 120,
-      "open_issues": 0,
-      "created_at": "2026-10-29T11:32:54+00:00",
-      "pushed_at": "2026-12-09T17:09:12+00:00",
-      "updated_at": "2026-12-09T14:08:35+00:00",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-code-marketplace",
-        "claude-code-plugins",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "product-engineering",
-        "product-management"
-      ],
-      "language": "Python",
+      "language": "TypeScript",
       "license": "MIT",
-      "homepage": "https://www.productcompass.pm/p/product-engineering-skills",
-      "html_url": "https://github.com/phuryn/product-engineering",
+      "homepage": "https://pichamber.ryder.pro",
+      "html_url": "https://github.com/RyderAsKing/PiChamber",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 937,
+      "stars_7d_ago": 169,
       "star_series": [
         {
-          "d": "11-10",
-          "s": 937
-        },
-        {
           "d": "11-11",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-12",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-13",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-14",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-15",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-16",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-17",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-18",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-19",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-20",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-21",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-22",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-23",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-24",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-25",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-26",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-27",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-28",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-29",
-          "s": 937
+          "s": 169
         },
         {
           "d": "11-30",
-          "s": 937
+          "s": 169
         },
         {
           "d": "12-01",
-          "s": 937
+          "s": 169
         },
         {
           "d": "12-02",
-          "s": 937
+          "s": 169
         },
         {
           "d": "12-03",
-          "s": 937
+          "s": 169
         },
         {
           "d": "12-04",
-          "s": 937
+          "s": 169
         },
         {
           "d": "12-05",
-          "s": 959
+          "s": 169
         },
         {
           "d": "12-06",
-          "s": 969
+          "s": 173
         },
         {
           "d": "12-07",
-          "s": 983
+          "s": 181
         },
         {
           "d": "12-08",
-          "s": 995
+          "s": 187
         },
         {
           "d": "12-09",
-          "s": 996
+          "s": 193
+        },
+        {
+          "d": "12-10",
+          "s": 200
         }
       ]
     },
     "score": {
       "score": 100.0,
       "breakdown": {
-        "vel": 68,
+        "vel": 78,
         "acc": 99,
-        "health": 100,
-        "fresh": 89,
+        "health": 89,
+        "fresh": 67,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 85.84,
-      "explanation": "product-engineering 是 Python 开源项目，主打「38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.」；处于增长早期，本周涨速 8.4 star/天，涨速在加快；社区健康（fork/star 比 12.0%，0 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 83.64,
+      "explanation": "PiChamber 是 TypeScript 开源项目，主打「A Pi-native workspace for coding sessions on desktop. Run agent work. Keep control. Ship from anywhere.」；处于增长早期，本周涨速 4.4 star/天，涨速在加快；社区健康（fork/star 比 11.5%，4 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "xiaoerofficial021-collab",
-      "name": "FlowHMR-Windows",
-      "full_name": "xiaoerofficial021-collab/FlowHMR-Windows",
-      "description": "FlowHMR for Windows: video-based motion capture, 3D preview, and motion export.",
+      "owner": "Johnson-Durui",
+      "name": "Companion-Space",
+      "full_name": "Johnson-Durui/Companion-Space",
+      "description": "Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。",
       "stars": 1000,
-      "forks": 95,
-      "open_issues": 9,
-      "created_at": "2026-11-09T06:00:11+00:00",
-      "pushed_at": "2026-12-03T13:45:12+00:00",
-      "updated_at": "2026-12-09T19:01:34+00:00",
-      "topics": [],
+      "forks": 111,
+      "open_issues": 0,
+      "created_at": "2026-08-18T13:35:32+00:00",
+      "pushed_at": "2026-12-05T07:52:37+00:00",
+      "updated_at": "2026-12-10T02:05:36+00:00",
+      "topics": [
+        "ai-companion",
+        "ai-tutor",
+        "anime-avatar",
+        "fastapi",
+        "fsrs",
+        "local-first",
+        "rag",
+        "react",
+        "self-hosted",
+        "video-avatar",
+        "voice-ai"
+      ],
       "language": "Python",
       "license": "Apache-2.0",
-      "homepage": null,
-      "html_url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
+      "homepage": "https://johnson-durui.github.io/Companion-Space/",
+      "html_url": "https://github.com/Johnson-Durui/Companion-Space",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 928,
+      "stars_7d_ago": 939,
       "star_series": [
         {
-          "d": "11-10",
-          "s": 844
-        },
-        {
           "d": "11-11",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-12",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-13",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-14",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-15",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-16",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-17",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-18",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-19",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-20",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-21",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-22",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-23",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-24",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-25",
-          "s": 844
+          "s": 718
         },
         {
           "d": "11-26",
-          "s": 844
+          "s": 742
         },
         {
           "d": "11-27",
-          "s": 844
+          "s": 792
         },
         {
           "d": "11-28",
-          "s": 844
+          "s": 837
         },
         {
           "d": "11-29",
-          "s": 845
+          "s": 872
         },
         {
           "d": "11-30",
-          "s": 873
+          "s": 915
         },
         {
           "d": "12-01",
-          "s": 889
+          "s": 919
         },
         {
           "d": "12-02",
-          "s": 908
-        },
-        {
-          "d": "12-03",
           "s": 928
         },
         {
+          "d": "12-03",
+          "s": 932
+        },
+        {
           "d": "12-04",
-          "s": 947
+          "s": 939
         },
         {
           "d": "12-05",
-          "s": 955
+          "s": 949
         },
         {
           "d": "12-06",
-          "s": 962
+          "s": 951
         },
         {
           "d": "12-07",
-          "s": 971
+          "s": 984
         },
         {
           "d": "12-08",
-          "s": 981
+          "s": 998
         },
         {
           "d": "12-09",
+          "s": 1000
+        },
+        {
+          "d": "12-10",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 82.14,
+      "score": 87.37,
       "breakdown": {
-        "vel": 73,
-        "acc": 46,
-        "health": 90,
-        "fresh": 92,
-        "signal": 55
+        "vel": 100,
+        "acc": 36,
+        "health": 97,
+        "fresh": 69,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 68.45,
-      "explanation": "FlowHMR-Windows 是 Python 开源项目，主打「FlowHMR for Windows: video-based motion capture, 3D preview, and motion export.」；处于增长早期，本周涨速 10 star/天；社区健康（fork/star 比 9.5%，9 个 open issue）、开发活跃。"
+      "base_score": 72.81,
+      "explanation": "Companion-Space 是 Python 开源项目，主打「Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。」；处于增长早期，本周涨速 8.7 star/天；社区健康（fork/star 比 11.1%，0 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "umputun",
-      "name": "revdiff",
-      "full_name": "umputun/revdiff",
-      "description": "TUI for reviewing diffs, files, and documents with inline annotations",
+      "owner": "leag1234",
+      "name": "elixiroffice",
+      "full_name": "leag1234/elixiroffice",
+      "description": "Open Source Office suite for users used to MS Office - multi-platform, tuned for performance ",
       "stars": 995,
-      "forks": 113,
-      "open_issues": 2,
-      "created_at": "2026-04-01T07:59:06+00:00",
-      "pushed_at": "2026-12-09T07:56:37+00:00",
-      "updated_at": "2026-12-09T14:47:15+00:00",
-      "topics": [
-        "agentic-workflow",
-        "claude-code",
-        "code-review",
-        "diff",
-        "tui"
-      ],
-      "language": "Go",
-      "license": "MIT",
-      "homepage": "https://revdiff.com",
-      "html_url": "https://github.com/umputun/revdiff",
-      "default_branch": "master",
+      "forks": 41,
+      "open_issues": 74,
+      "created_at": "2026-10-11T18:56:51+00:00",
+      "pushed_at": "2026-12-09T21:59:11+00:00",
+      "updated_at": "2026-12-10T20:23:47+00:00",
+      "topics": [],
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/leag1234/elixiroffice",
+      "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 977,
+      "stars_7d_ago": 957,
       "star_series": [
         {
-          "d": "11-10",
-          "s": 950
-        },
-        {
           "d": "11-11",
-          "s": 950
+          "s": 953
         },
         {
           "d": "11-12",
-          "s": 950
+          "s": 953
         },
         {
           "d": "11-13",
-          "s": 952
+          "s": 953
         },
         {
           "d": "11-14",
-          "s": 952
+          "s": 953
         },
         {
           "d": "11-15",
-          "s": 952
+          "s": 953
         },
         {
           "d": "11-16",
-          "s": 954
+          "s": 953
         },
         {
           "d": "11-17",
-          "s": 954
+          "s": 953
         },
         {
           "d": "11-18",
-          "s": 957
+          "s": 953
         },
         {
           "d": "11-19",
-          "s": 960
+          "s": 953
         },
         {
           "d": "11-20",
-          "s": 963
+          "s": 953
         },
         {
           "d": "11-21",
-          "s": 964
+          "s": 953
         },
         {
           "d": "11-22",
-          "s": 965
+          "s": 953
         },
         {
           "d": "11-23",
-          "s": 966
+          "s": 953
         },
         {
           "d": "11-24",
-          "s": 968
+          "s": 953
         },
         {
           "d": "11-25",
-          "s": 969
+          "s": 953
         },
         {
           "d": "11-26",
-          "s": 972
+          "s": 953
         },
         {
           "d": "11-27",
-          "s": 972
+          "s": 953
         },
         {
           "d": "11-28",
-          "s": 972
+          "s": 953
         },
         {
           "d": "11-29",
-          "s": 974
+          "s": 953
         },
         {
           "d": "11-30",
-          "s": 974
+          "s": 953
         },
         {
           "d": "12-01",
-          "s": 974
+          "s": 953
         },
         {
           "d": "12-02",
-          "s": 976
+          "s": 953
         },
         {
           "d": "12-03",
-          "s": 977
+          "s": 953
         },
         {
           "d": "12-04",
-          "s": 977
+          "s": 957
         },
         {
           "d": "12-05",
-          "s": 978
+          "s": 962
         },
         {
           "d": "12-06",
-          "s": 981
+          "s": 965
         },
         {
           "d": "12-07",
-          "s": 982
+          "s": 976
         },
         {
           "d": "12-08",
-          "s": 993
+          "s": 981
         },
         {
           "d": "12-09",
+          "s": 988
+        },
+        {
+          "d": "12-10",
           "s": 995
         }
       ]
     },
     "score": {
-      "score": 71.51,
+      "score": 85.11,
       "breakdown": {
-        "vel": 38,
-        "acc": 86,
-        "health": 98,
-        "fresh": 31,
-        "signal": 85
+        "vel": 86,
+        "acc": 99,
+        "health": 54,
+        "fresh": 84,
+        "signal": 55
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 59.59,
-      "explanation": "revdiff 是 Go 开源项目，主打「TUI for reviewing diffs, files, and documents with inline annotations」；处于增长早期，涨速在加快；社区健康（fork/star 比 11.4%，2 个 open issue）、项目元数据完整。"
+      "base_score": 77.37,
+      "explanation": "elixiroffice 是 JavaScript 开源项目，主打「Open Source Office suite for users used to MS Office - multi-platform, tuned for performance」；处于中早期增长，本周涨速 5.4 star/天，涨速在加快；开发活跃。"
     }
   },
   {
@@ -679,11 +504,11 @@
       "full_name": "torrentplayer/torrentplayer",
       "description": "Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.",
       "stars": 996,
-      "forks": 38,
+      "forks": 39,
       "open_issues": 13,
       "created_at": "2026-10-20T19:44:10+00:00",
       "pushed_at": "2026-12-08T00:46:24+00:00",
-      "updated_at": "2026-12-09T18:39:35+00:00",
+      "updated_at": "2026-12-10T12:59:11+00:00",
       "topics": [
         "audio-player",
         "bittorrent",
@@ -705,103 +530,263 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 983,
+      "stars_7d_ago": 980,
       "star_series": [
         {
-          "d": "11-10",
-          "s": 962
-        },
-        {
           "d": "11-11",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-12",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-13",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-14",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-15",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-16",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-17",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-18",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-19",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-20",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-21",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-22",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-23",
-          "s": 962
+          "s": 959
         },
         {
           "d": "11-24",
-          "s": 964
+          "s": 961
         },
         {
           "d": "11-25",
-          "s": 965
+          "s": 962
         },
         {
           "d": "11-26",
-          "s": 967
+          "s": 964
         },
         {
           "d": "11-27",
-          "s": 971
+          "s": 968
         },
         {
           "d": "11-28",
-          "s": 972
+          "s": 969
         },
         {
           "d": "11-29",
-          "s": 976
+          "s": 973
         },
         {
           "d": "11-30",
-          "s": 979
+          "s": 976
         },
         {
           "d": "12-01",
-          "s": 980
+          "s": 977
         },
         {
           "d": "12-02",
-          "s": 981
+          "s": 978
         },
         {
           "d": "12-03",
+          "s": 980
+        },
+        {
+          "d": "12-04",
+          "s": 980
+        },
+        {
+          "d": "12-05",
+          "s": 980
+        },
+        {
+          "d": "12-06",
+          "s": 981
+        },
+        {
+          "d": "12-07",
           "s": 983
+        },
+        {
+          "d": "12-08",
+          "s": 988
+        },
+        {
+          "d": "12-09",
+          "s": 995
+        },
+        {
+          "d": "12-10",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 79.53,
+      "breakdown": {
+        "vel": 55,
+        "acc": 58,
+        "health": 69,
+        "fresh": 86,
+        "signal": 100
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 66.28,
+      "explanation": "torrentplayer 是 Rust 开源项目，主打「Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.」；处于增长早期，本周涨速 2.3 star/天；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "RoboDojo-Benchmark",
+      "name": "RoboDojo",
+      "full_name": "RoboDojo-Benchmark/RoboDojo",
+      "description": "Official repository for RoboDojo",
+      "stars": 999,
+      "forks": 154,
+      "open_issues": 56,
+      "created_at": "2026-07-07T21:02:32+00:00",
+      "pushed_at": "2026-12-04T09:52:03+00:00",
+      "updated_at": "2026-12-10T15:44:11+00:00",
+      "topics": [
+        "benchmark",
+        "manipulation",
+        "robotics"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://robodojo-benchmark.com",
+      "html_url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 983,
+      "star_series": [
+        {
+          "d": "11-11",
+          "s": 943
+        },
+        {
+          "d": "11-12",
+          "s": 943
+        },
+        {
+          "d": "11-13",
+          "s": 943
+        },
+        {
+          "d": "11-14",
+          "s": 943
+        },
+        {
+          "d": "11-15",
+          "s": 943
+        },
+        {
+          "d": "11-16",
+          "s": 943
+        },
+        {
+          "d": "11-17",
+          "s": 943
+        },
+        {
+          "d": "11-18",
+          "s": 943
+        },
+        {
+          "d": "11-19",
+          "s": 943
+        },
+        {
+          "d": "11-20",
+          "s": 943
+        },
+        {
+          "d": "11-21",
+          "s": 943
+        },
+        {
+          "d": "11-22",
+          "s": 947
+        },
+        {
+          "d": "11-23",
+          "s": 951
+        },
+        {
+          "d": "11-24",
+          "s": 951
+        },
+        {
+          "d": "11-25",
+          "s": 958
+        },
+        {
+          "d": "11-26",
+          "s": 960
+        },
+        {
+          "d": "11-27",
+          "s": 962
+        },
+        {
+          "d": "11-28",
+          "s": 962
+        },
+        {
+          "d": "11-29",
+          "s": 965
+        },
+        {
+          "d": "11-30",
+          "s": 967
+        },
+        {
+          "d": "12-01",
+          "s": 973
+        },
+        {
+          "d": "12-02",
+          "s": 977
+        },
+        {
+          "d": "12-03",
+          "s": 980
         },
         {
           "d": "12-04",
@@ -809,40 +794,44 @@
         },
         {
           "d": "12-05",
-          "s": 983
-        },
-        {
-          "d": "12-06",
-          "s": 984
-        },
-        {
-          "d": "12-07",
           "s": 986
         },
         {
+          "d": "12-06",
+          "s": 987
+        },
+        {
+          "d": "12-07",
+          "s": 992
+        },
+        {
           "d": "12-08",
-          "s": 991
+          "s": 992
         },
         {
           "d": "12-09",
-          "s": 996
+          "s": 993
+        },
+        {
+          "d": "12-10",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 58.13,
+      "score": 71.88,
       "breakdown": {
-        "vel": 32,
-        "acc": 45,
-        "health": 69,
-        "fresh": 86,
-        "signal": 100
+        "vel": 55,
+        "acc": 44,
+        "health": 87,
+        "fresh": 57,
+        "signal": 85
       },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 52.85,
-      "explanation": "torrentplayer 是 Rust 开源项目，主打「Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.」；处于中早期增长；项目元数据完整、开发活跃。"
+      "base_score": 59.9,
+      "explanation": "RoboDojo 是 Python 开源项目，主打「Official repository for RoboDojo」；处于增长早期，本周涨速 2.3 star/天；社区健康（fork/star 比 15.4%，56 个 open issue）、项目元数据完整。"
     }
   }
 ]
