@@ -1,452 +1,644 @@
 [
   {
     "repo": {
-      "owner": "Johnson-Durui",
-      "name": "Companion-Space",
-      "full_name": "Johnson-Durui/Companion-Space",
-      "description": "Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。",
+      "owner": "NVlabs",
+      "name": "nanolize",
+      "full_name": "NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
       "stars": 1000,
-      "forks": 111,
-      "open_issues": 0,
-      "created_at": "2026-08-18T13:35:32+00:00",
-      "pushed_at": "2026-12-11T04:12:48+00:00",
-      "updated_at": "2026-12-10T02:05:36+00:00",
+      "forks": 60,
+      "open_issues": 16,
+      "created_at": "2026-12-04T16:03:58+00:00",
+      "pushed_at": "2026-12-11T21:28:39+00:00",
+      "updated_at": "2026-12-12T21:20:42+00:00",
       "topics": [
-        "ai-companion",
-        "ai-tutor",
-        "anime-avatar",
-        "fastapi",
-        "fsrs",
-        "local-first",
-        "rag",
-        "react",
-        "self-hosted",
-        "video-avatar",
-        "voice-ai"
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
       ],
       "language": "Python",
       "license": "Apache-2.0",
-      "homepage": "https://johnson-durui.github.io/Companion-Space/",
-      "html_url": "https://github.com/Johnson-Durui/Companion-Space",
+      "homepage": "https://nvlabs.github.io/nanolize/",
+      "html_url": "https://github.com/NVlabs/nanolize",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 949,
+      "stars_7d_ago": 759,
       "star_series": [
         {
-          "d": "11-12",
-          "s": 720
-        },
-        {
           "d": "11-13",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-14",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-15",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-16",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-17",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-18",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-19",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-20",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-21",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-22",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-23",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-24",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-25",
-          "s": 720
+          "s": 759
         },
         {
           "d": "11-26",
-          "s": 742
+          "s": 759
         },
         {
           "d": "11-27",
-          "s": 792
+          "s": 759
         },
         {
           "d": "11-28",
-          "s": 837
+          "s": 759
         },
         {
           "d": "11-29",
-          "s": 872
+          "s": 759
         },
         {
           "d": "11-30",
-          "s": 915
+          "s": 759
         },
         {
           "d": "12-01",
-          "s": 919
+          "s": 759
         },
         {
           "d": "12-02",
-          "s": 928
+          "s": 759
         },
         {
           "d": "12-03",
-          "s": 932
+          "s": 759
         },
         {
           "d": "12-04",
-          "s": 939
+          "s": 759
         },
         {
           "d": "12-05",
-          "s": 949
+          "s": 759
         },
         {
           "d": "12-06",
-          "s": 951
+          "s": 759
         },
         {
           "d": "12-07",
-          "s": 984
+          "s": 759
         },
         {
           "d": "12-08",
-          "s": 998
+          "s": 759
         },
         {
           "d": "12-09",
-          "s": 1000
+          "s": 759
         },
         {
           "d": "12-10",
-          "s": 1000
+          "s": 858
         },
         {
           "d": "12-11",
+          "s": 959
+        },
+        {
+          "d": "12-12",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 80.09,
+      "score": 100.0,
       "breakdown": {
-        "vel": 73,
-        "acc": 37,
-        "health": 97,
-        "fresh": 68,
+        "vel": 100,
+        "acc": 99,
+        "health": 76,
+        "fresh": 98,
         "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 66.74,
-      "explanation": "Companion-Space 是 Python 开源项目，主打「Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。」；处于增长早期，本周涨速 7.3 star/天；社区健康（fork/star 比 11.1%，0 个 open issue）、项目元数据完整。"
+      "base_score": 94.14,
+      "explanation": "nanolize 是 Python 开源项目，主打「Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD」；处于增长早期，本周涨速 34 star/天，涨速在加快；社区健康（fork/star 比 6.0%，16 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "aishadiaodeqishui",
-      "name": "agy-monitor",
-      "full_name": "aishadiaodeqishui/agy-monitor",
-      "description": "All-in-one Antigravity Console: Live Quota/Context HUD, 81% Token Handoff Saver, Wallpapers, 12 Input Styles & AI Desktop Pet | Antigravity 全能控制台",
-      "stars": 200,
-      "forks": 12,
-      "open_issues": 0,
-      "created_at": "2026-11-20T02:16:52+00:00",
-      "pushed_at": "2026-12-11T06:29:49+00:00",
-      "updated_at": "2026-12-11T20:23:34+00:00",
+      "owner": "3441293738",
+      "name": "creatorhub",
+      "full_name": "3441293738/creatorhub",
+      "description": "本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio",
+      "stars": 4992,
+      "forks": 1023,
+      "open_issues": 11,
+      "created_at": "2026-07-03T08:43:10+00:00",
+      "pushed_at": "2026-12-12T21:28:32+00:00",
+      "updated_at": "2026-12-12T21:28:09+00:00",
       "topics": [
-        "ai-coding",
-        "antigravity",
-        "antigravity-plugin",
-        "claude-code",
-        "desktop-pet",
-        "gemini",
-        "statusline",
-        "telemetry",
-        "token-tracker",
-        "vibe-coding"
+        "ai-agent",
+        "ai-video",
+        "bilibili",
+        "content-monitoring",
+        "douyin",
+        "facebook",
+        "instagram",
+        "kuaishou",
+        "mcp-server",
+        "rednote",
+        "self-hosted",
+        "shipinhao",
+        "social-media-automation",
+        "social-media-management",
+        "tiktok",
+        "twitter",
+        "video-downloader",
+        "web-scraping",
+        "xiaohongshu",
+        "youtube"
       ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/aishadiaodeqishui/agy-monitor",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": "https://3441293738.github.io/creatorhub/",
+      "html_url": "https://github.com/3441293738/creatorhub",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 173,
+      "stars_7d_ago": 4867,
       "star_series": [
         {
-          "d": "11-12",
-          "s": 130
-        },
-        {
           "d": "11-13",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-14",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-15",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-16",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-17",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-18",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-19",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-20",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-21",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-22",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-23",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-24",
-          "s": 130
+          "s": 4867
         },
         {
           "d": "11-25",
-          "s": 137
+          "s": 4867
         },
         {
           "d": "11-26",
-          "s": 141
+          "s": 4867
         },
         {
           "d": "11-27",
-          "s": 142
+          "s": 4867
         },
         {
           "d": "11-28",
-          "s": 143
+          "s": 4867
         },
         {
           "d": "11-29",
-          "s": 147
+          "s": 4867
         },
         {
           "d": "11-30",
-          "s": 149
+          "s": 4867
         },
         {
           "d": "12-01",
-          "s": 153
+          "s": 4867
         },
         {
           "d": "12-02",
-          "s": 155
+          "s": 4867
         },
         {
           "d": "12-03",
-          "s": 164
+          "s": 4867
         },
         {
           "d": "12-04",
-          "s": 172
+          "s": 4867
         },
         {
           "d": "12-05",
-          "s": 173
+          "s": 4867
         },
         {
           "d": "12-06",
-          "s": 180
+          "s": 4867
         },
         {
           "d": "12-07",
-          "s": 187
+          "s": 4867
         },
         {
           "d": "12-08",
-          "s": 191
+          "s": 4867
         },
         {
           "d": "12-09",
-          "s": 196
+          "s": 4877
         },
         {
           "d": "12-10",
-          "s": 197
+          "s": 4906
         },
         {
           "d": "12-11",
-          "s": 200
+          "s": 4949
+        },
+        {
+          "d": "12-12",
+          "s": 4992
         }
       ]
     },
     "score": {
-      "score": 74.95,
+      "score": 96.01,
       "breakdown": {
-        "vel": 55,
-        "acc": 48,
-        "health": 74,
-        "fresh": 94,
-        "signal": 70
+        "vel": 86,
+        "acc": 99,
+        "health": 100,
+        "fresh": 56,
+        "signal": 100
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 62.46,
-      "explanation": "agy-monitor 是 JavaScript 开源项目，主打「All-in-one Antigravity Console: Live Quota/Context HUD, 81% Token Handoff Saver, Wallpapers, 12 Input Styles & AI Desktop Pet | Antigravity 全能控制台」；处于增长早期，本周涨速 3.9 star/天；社区健康（fork/star 比 6.0%，0 个 open issue）、开发活跃。"
+      "base_score": 87.28,
+      "explanation": "creatorhub 是 Python 开源项目，主打「本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio」；处于中早期增长，本周涨速 18 star/天，涨速在加快；社区健康（fork/star 比 20.5%，11 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "leag1234",
-      "name": "elixiroffice",
-      "full_name": "leag1234/elixiroffice",
-      "description": "Open Source Office suite for users used to MS Office - multi-platform, tuned for performance ",
-      "stars": 996,
-      "forks": 41,
-      "open_issues": 75,
-      "created_at": "2026-10-11T18:56:51+00:00",
-      "pushed_at": "2026-12-09T21:59:11+00:00",
-      "updated_at": "2026-12-11T14:25:49+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "AGPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/leag1234/elixiroffice",
+      "owner": "NerverDevs",
+      "name": "nervecenter",
+      "full_name": "NerverDevs/nervecenter",
+      "description": "new-api / sub2api 中转站账号管理中心：余额、API Key、用量、倍率、模型比价 | https://nvcenter.cc",
+      "stars": 999,
+      "forks": 1,
+      "open_issues": 0,
+      "created_at": "2026-10-23T15:07:06+00:00",
+      "pushed_at": "2026-12-10T08:22:30+00:00",
+      "updated_at": "2026-12-12T07:12:06+00:00",
+      "topics": [
+        "api-key-management",
+        "api-relay",
+        "claude",
+        "dashboard",
+        "llm",
+        "new-api",
+        "openai",
+        "sub2api"
+      ],
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "homepage": "https://nvcenter.cc",
+      "html_url": "https://github.com/NerverDevs/nervecenter",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 962,
+      "stars_7d_ago": 878,
       "star_series": [
         {
-          "d": "11-12",
-          "s": 933
-        },
-        {
           "d": "11-13",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-14",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-15",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-16",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-17",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-18",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-19",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-20",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-21",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-22",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-23",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-24",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-25",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-26",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-27",
-          "s": 933
+          "s": 714
         },
         {
           "d": "11-28",
-          "s": 933
+          "s": 718
         },
         {
           "d": "11-29",
-          "s": 933
+          "s": 734
         },
         {
           "d": "11-30",
-          "s": 934
+          "s": 753
         },
         {
           "d": "12-01",
-          "s": 942
+          "s": 774
         },
         {
           "d": "12-02",
-          "s": 946
+          "s": 794
+        },
+        {
+          "d": "12-03",
+          "s": 812
+        },
+        {
+          "d": "12-04",
+          "s": 833
+        },
+        {
+          "d": "12-05",
+          "s": 856
+        },
+        {
+          "d": "12-06",
+          "s": 878
+        },
+        {
+          "d": "12-07",
+          "s": 900
+        },
+        {
+          "d": "12-08",
+          "s": 917
+        },
+        {
+          "d": "12-09",
+          "s": 940
+        },
+        {
+          "d": "12-10",
+          "s": 961
+        },
+        {
+          "d": "12-11",
+          "s": 980
+        },
+        {
+          "d": "12-12",
+          "s": 999
+        }
+      ]
+    },
+    "score": {
+      "score": 81.83,
+      "breakdown": {
+        "vel": 85,
+        "acc": 46,
+        "health": 60,
+        "fresh": 86,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 68.19,
+      "explanation": "nervecenter 是 TypeScript 开源项目，主打「new-api / sub2api 中转站账号管理中心：余额、API Key、用量、倍率、模型比价 | https://nvcenter.cc」；处于增长早期，本周涨速 17 star/天；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "rasonyang",
+      "name": "ai-native-callcenter",
+      "full_name": "rasonyang/ai-native-callcenter",
+      "description": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway). ",
+      "stars": 995,
+      "forks": 208,
+      "open_issues": 96,
+      "created_at": "2026-08-11T23:48:21+00:00",
+      "pushed_at": "2026-12-12T10:54:59+00:00",
+      "updated_at": "2026-12-12T16:58:37+00:00",
+      "topics": [
+        "ai-call-center",
+        "call-center",
+        "callcenter",
+        "contact-center",
+        "freeswitch",
+        "golang",
+        "ivr",
+        "open-source",
+        "openai-realtime",
+        "openapi",
+        "postgresql",
+        "qwen",
+        "self-hosted",
+        "sip",
+        "speech-to-speech",
+        "telephony",
+        "voice-agent",
+        "voice-ai",
+        "voip",
+        "webrtc"
+      ],
+      "language": "Go",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/rasonyang/ai-native-callcenter",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 950,
+      "star_series": [
+        {
+          "d": "11-13",
+          "s": 950
+        },
+        {
+          "d": "11-14",
+          "s": 950
+        },
+        {
+          "d": "11-15",
+          "s": 950
+        },
+        {
+          "d": "11-16",
+          "s": 950
+        },
+        {
+          "d": "11-17",
+          "s": 950
+        },
+        {
+          "d": "11-18",
+          "s": 950
+        },
+        {
+          "d": "11-19",
+          "s": 950
+        },
+        {
+          "d": "11-20",
+          "s": 950
+        },
+        {
+          "d": "11-21",
+          "s": 950
+        },
+        {
+          "d": "11-22",
+          "s": 950
+        },
+        {
+          "d": "11-23",
+          "s": 950
+        },
+        {
+          "d": "11-24",
+          "s": 950
+        },
+        {
+          "d": "11-25",
+          "s": 950
+        },
+        {
+          "d": "11-26",
+          "s": 950
+        },
+        {
+          "d": "11-27",
+          "s": 950
+        },
+        {
+          "d": "11-28",
+          "s": 950
+        },
+        {
+          "d": "11-29",
+          "s": 950
+        },
+        {
+          "d": "11-30",
+          "s": 950
+        },
+        {
+          "d": "12-01",
+          "s": 950
+        },
+        {
+          "d": "12-02",
+          "s": 950
         },
         {
           "d": "12-03",
@@ -454,52 +646,56 @@
         },
         {
           "d": "12-04",
-          "s": 957
+          "s": 950
         },
         {
           "d": "12-05",
-          "s": 962
+          "s": 950
         },
         {
           "d": "12-06",
-          "s": 965
+          "s": 950
         },
         {
           "d": "12-07",
-          "s": 976
+          "s": 950
         },
         {
           "d": "12-08",
-          "s": 981
+          "s": 958
         },
         {
           "d": "12-09",
-          "s": 988
+          "s": 967
         },
         {
           "d": "12-10",
-          "s": 995
+          "s": 980
         },
         {
           "d": "12-11",
-          "s": 996
+          "s": 985
+        },
+        {
+          "d": "12-12",
+          "s": 995
         }
       ]
     },
     "score": {
-      "score": 72.13,
+      "score": 80.44,
       "breakdown": {
-        "vel": 61,
-        "acc": 54,
-        "health": 54,
-        "fresh": 83,
-        "signal": 55
+        "vel": 59,
+        "acc": 99,
+        "health": 76,
+        "fresh": 67,
+        "signal": 70
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 60.11,
-      "explanation": "elixiroffice 是 JavaScript 开源项目，主打「Open Source Office suite for users used to MS Office - multi-platform, tuned for performance」；处于增长早期，本周涨速 4.9 star/天；开发活跃。"
+      "base_score": 73.12,
+      "explanation": "ai-native-callcenter 是 Go 开源项目，主打「Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).」；处于中早期增长，本周涨速 6.4 star/天，涨速在加快；社区健康（fork/star 比 20.9%，96 个 open issue）。"
     }
   },
   {
@@ -513,7 +709,7 @@
       "open_issues": 14,
       "created_at": "2026-10-20T19:44:10+00:00",
       "pushed_at": "2026-12-11T04:31:54+00:00",
-      "updated_at": "2026-12-11T19:59:52+00:00",
+      "updated_at": "2026-12-12T20:40:56+00:00",
       "topics": [
         "audio-player",
         "bittorrent",
@@ -535,12 +731,8 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 978,
+      "stars_7d_ago": 976,
       "star_series": [
-        {
-          "d": "11-12",
-          "s": 960
-        },
         {
           "d": "11-13",
           "s": 960
@@ -595,244 +787,88 @@
         },
         {
           "d": "11-26",
-          "s": 962
+          "s": 960
         },
         {
           "d": "11-27",
-          "s": 966
+          "s": 963
         },
         {
           "d": "11-28",
-          "s": 967
+          "s": 964
         },
         {
           "d": "11-29",
-          "s": 971
+          "s": 968
         },
         {
           "d": "11-30",
-          "s": 974
+          "s": 971
         },
         {
           "d": "12-01",
-          "s": 975
+          "s": 972
         },
         {
           "d": "12-02",
-          "s": 976
+          "s": 973
         },
         {
           "d": "12-03",
-          "s": 978
+          "s": 975
         },
         {
           "d": "12-04",
-          "s": 978
+          "s": 975
         },
         {
           "d": "12-05",
-          "s": 978
+          "s": 975
         },
         {
           "d": "12-06",
-          "s": 979
+          "s": 976
         },
         {
           "d": "12-07",
-          "s": 981
+          "s": 978
         },
         {
           "d": "12-08",
-          "s": 986
+          "s": 983
         },
         {
           "d": "12-09",
-          "s": 993
+          "s": 990
         },
         {
           "d": "12-10",
-          "s": 994
+          "s": 991
         },
         {
           "d": "12-11",
+          "s": 994
+        },
+        {
+          "d": "12-12",
           "s": 997
         }
       ]
     },
     "score": {
-      "score": 71.49,
+      "score": 72.79,
       "breakdown": {
-        "vel": 46,
-        "acc": 67,
+        "vel": 41,
+        "acc": 84,
         "health": 69,
-        "fresh": 86,
+        "fresh": 85,
         "signal": 100
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 64.99,
-      "explanation": "torrentplayer 是 Rust 开源项目，主打「Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.」；处于中早期增长，本周涨速 2.7 star/天；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "hadc188",
-      "name": "reader",
-      "full_name": "hadc188/reader",
-      "description": "「阅读3.0」（Legado）的桌面版，支持 Windows、macOS 和 Linux，使用 Rust、Tauri v2 与 Vue 3 构建。",
-      "stars": 200,
-      "forks": 39,
-      "open_issues": 1,
-      "created_at": "2026-08-07T13:29:51+00:00",
-      "pushed_at": "2026-12-11T10:39:03+00:00",
-      "updated_at": "2026-12-11T14:33:46+00:00",
-      "topics": [],
-      "language": "Rust",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/hadc188/reader",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 187,
-      "star_series": [
-        {
-          "d": "11-12",
-          "s": 174
-        },
-        {
-          "d": "11-13",
-          "s": 174
-        },
-        {
-          "d": "11-14",
-          "s": 174
-        },
-        {
-          "d": "11-15",
-          "s": 174
-        },
-        {
-          "d": "11-16",
-          "s": 174
-        },
-        {
-          "d": "11-17",
-          "s": 174
-        },
-        {
-          "d": "11-18",
-          "s": 174
-        },
-        {
-          "d": "11-19",
-          "s": 174
-        },
-        {
-          "d": "11-20",
-          "s": 174
-        },
-        {
-          "d": "11-21",
-          "s": 174
-        },
-        {
-          "d": "11-22",
-          "s": 174
-        },
-        {
-          "d": "11-23",
-          "s": 174
-        },
-        {
-          "d": "11-24",
-          "s": 174
-        },
-        {
-          "d": "11-25",
-          "s": 174
-        },
-        {
-          "d": "11-26",
-          "s": 174
-        },
-        {
-          "d": "11-27",
-          "s": 174
-        },
-        {
-          "d": "11-28",
-          "s": 174
-        },
-        {
-          "d": "11-29",
-          "s": 175
-        },
-        {
-          "d": "11-30",
-          "s": 179
-        },
-        {
-          "d": "12-01",
-          "s": 179
-        },
-        {
-          "d": "12-02",
-          "s": 181
-        },
-        {
-          "d": "12-03",
-          "s": 183
-        },
-        {
-          "d": "12-04",
-          "s": 184
-        },
-        {
-          "d": "12-05",
-          "s": 187
-        },
-        {
-          "d": "12-06",
-          "s": 190
-        },
-        {
-          "d": "12-07",
-          "s": 190
-        },
-        {
-          "d": "12-08",
-          "s": 192
-        },
-        {
-          "d": "12-09",
-          "s": 194
-        },
-        {
-          "d": "12-10",
-          "s": 198
-        },
-        {
-          "d": "12-11",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 65.95,
-      "breakdown": {
-        "vel": 36,
-        "acc": 50,
-        "health": 100,
-        "fresh": 65,
-        "signal": 55
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 54.96,
-      "explanation": "reader 是 Rust 开源项目，主打「「阅读3.0」（Legado）的桌面版，支持 Windows、macOS 和 Linux，使用 Rust、Tauri v2 与 Vue 3 构建。」；处于增长早期；社区健康（fork/star 比 19.5%，1 个 open issue）。"
+      "base_score": 66.17,
+      "explanation": "torrentplayer 是 Rust 开源项目，主打「Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.」；处于中早期增长，本周涨速 3.0 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   }
 ]
