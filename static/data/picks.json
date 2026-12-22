@@ -1,359 +1,503 @@
 [
   {
     "repo": {
-      "owner": "rustyardorg",
-      "name": "rustyard",
-      "full_name": "rustyardorg/rustyard",
-      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "stars": 997,
-      "forks": 82,
-      "open_issues": 25,
-      "created_at": "2026-12-14T13:17:13+00:00",
-      "pushed_at": "2026-12-21T13:59:45+00:00",
-      "updated_at": "2026-12-21T14:10:41+00:00",
+      "owner": "margrop",
+      "name": "wrong-notebook",
+      "full_name": "margrop/wrong-notebook",
+      "description": "小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook",
+      "stars": 996,
+      "forks": 211,
+      "open_issues": 5,
+      "created_at": "2026-10-18T08:38:51+00:00",
+      "pushed_at": "2026-12-21T13:15:53+00:00",
+      "updated_at": "2026-12-22T13:21:24+00:00",
       "topics": [
-        "ai-agents",
-        "app-store",
-        "cli",
-        "cross-platform",
-        "desktop-app",
-        "developer-tools",
-        "iced",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openapi",
-        "package-manager",
-        "registry",
-        "rest-api",
-        "rust",
-        "rust-alternatives",
-        "rust-apps",
-        "windows"
+        "ai",
+        "education",
+        "llm",
+        "mistake-notebook",
+        "nextjs",
+        "prisma",
+        "self-hosted",
+        "typescript",
+        "wrong-notebook"
       ],
-      "language": "Rust",
+      "language": "TypeScript",
       "license": "MIT",
-      "homepage": "https://rustyard.store/",
-      "html_url": "https://github.com/rustyardorg/rustyard",
+      "homepage": "https://www.ponynote.com",
+      "html_url": "https://github.com/margrop/wrong-notebook",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 933,
+      "stars_7d_ago": 808,
       "star_series": [
         {
-          "d": "11-22",
-          "s": 933
-        },
-        {
           "d": "11-23",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-24",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-25",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-26",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-27",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-28",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-29",
-          "s": 933
+          "s": 808
         },
         {
           "d": "11-30",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-01",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-02",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-03",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-04",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-05",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-06",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-07",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-08",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-09",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-10",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-11",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-12",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-13",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-14",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-15",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-16",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-17",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-18",
-          "s": 933
+          "s": 808
         },
         {
           "d": "12-19",
-          "s": 933
+          "s": 809
         },
         {
           "d": "12-20",
-          "s": 933
+          "s": 817
         },
         {
           "d": "12-21",
+          "s": 914
+        },
+        {
+          "d": "12-22",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 100.0,
+      "breakdown": {
+        "vel": 100,
+        "acc": 99,
+        "health": 99,
+        "fresh": 82,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 95.26,
+      "explanation": "wrong-notebook 是 TypeScript 开源项目，主打「小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook」；处于增长早期，本周涨速 27 star/天，涨速在加快；社区健康（fork/star 比 21.2%，5 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "datadog-labs",
+      "name": "ephyra",
+      "full_name": "datadog-labs/ephyra",
+      "description": "A property-based testing library for the LLM era",
+      "stars": 997,
+      "forks": 27,
+      "open_issues": 55,
+      "created_at": "2026-10-16T14:08:25+00:00",
+      "pushed_at": "2026-12-17T01:05:54+00:00",
+      "updated_at": "2026-12-22T09:02:46+00:00",
+      "topics": [
+        "rust"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/datadog-labs/ephyra",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 930,
+      "star_series": [
+        {
+          "d": "11-23",
+          "s": 795
+        },
+        {
+          "d": "11-24",
+          "s": 795
+        },
+        {
+          "d": "11-25",
+          "s": 795
+        },
+        {
+          "d": "11-26",
+          "s": 795
+        },
+        {
+          "d": "11-27",
+          "s": 795
+        },
+        {
+          "d": "11-28",
+          "s": 795
+        },
+        {
+          "d": "11-29",
+          "s": 795
+        },
+        {
+          "d": "11-30",
+          "s": 795
+        },
+        {
+          "d": "12-01",
+          "s": 795
+        },
+        {
+          "d": "12-02",
+          "s": 795
+        },
+        {
+          "d": "12-03",
+          "s": 795
+        },
+        {
+          "d": "12-04",
+          "s": 795
+        },
+        {
+          "d": "12-05",
+          "s": 795
+        },
+        {
+          "d": "12-06",
+          "s": 795
+        },
+        {
+          "d": "12-07",
+          "s": 816
+        },
+        {
+          "d": "12-08",
+          "s": 851
+        },
+        {
+          "d": "12-09",
+          "s": 868
+        },
+        {
+          "d": "12-10",
+          "s": 881
+        },
+        {
+          "d": "12-11",
+          "s": 893
+        },
+        {
+          "d": "12-12",
+          "s": 903
+        },
+        {
+          "d": "12-13",
+          "s": 906
+        },
+        {
+          "d": "12-14",
+          "s": 914
+        },
+        {
+          "d": "12-15",
+          "s": 924
+        },
+        {
+          "d": "12-16",
+          "s": 930
+        },
+        {
+          "d": "12-17",
+          "s": 948
+        },
+        {
+          "d": "12-18",
+          "s": 961
+        },
+        {
+          "d": "12-19",
+          "s": 965
+        },
+        {
+          "d": "12-20",
+          "s": 969
+        },
+        {
+          "d": "12-21",
+          "s": 996
+        },
+        {
+          "d": "12-22",
           "s": 997
         }
       ]
     },
     "score": {
-      "score": 94.38,
+      "score": 77.73,
       "breakdown": {
-        "vel": 74,
-        "acc": 99,
-        "health": 82,
-        "fresh": 98,
-        "signal": 85
+        "vel": 75,
+        "acc": 52,
+        "health": 55,
+        "fresh": 82,
+        "signal": 70
       },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 85.8,
-      "explanation": "rustyard 是 Rust 开源项目，主打「Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.」；处于中早期增长，本周涨速 9.1 star/天，涨速在加快；社区健康（fork/star 比 8.2%，25 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 64.77,
+      "explanation": "ephyra 是 Rust 开源项目，主打「A property-based testing library for the LLM era」；处于增长早期，本周涨速 9.6 star/天；开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "yyexee",
-      "name": "stocks-agent",
-      "full_name": "yyexee/stocks-agent",
-      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
-      "stars": 200,
-      "forks": 6,
-      "open_issues": 1,
-      "created_at": "2026-12-15T06:09:53+00:00",
-      "pushed_at": "2026-12-18T15:35:08+00:00",
-      "updated_at": "2026-12-19T23:48:15+00:00",
+      "owner": "MuLiuSaMa",
+      "name": "NexBox",
+      "full_name": "MuLiuSaMa/NexBox",
+      "description": "NexBox 是一款专为现代玩家打造的游戏工具箱，集成了硬件监控、系统优化、游戏辅助等多种实用功能，帮助你获得更流畅的游戏体验。 其核心功能有：硬件监控 系统优化 辅助准心 监控悬浮框 显示器滤镜 DLSS模型修改 第三方工具",
+      "stars": 997,
+      "forks": 27,
+      "open_issues": 0,
+      "created_at": "2026-05-05T00:52:32+00:00",
+      "pushed_at": "2026-12-20T02:24:09+00:00",
+      "updated_at": "2026-12-22T09:47:11+00:00",
       "topics": [
-        "ai-agents",
-        "dow-jones",
-        "finance",
-        "hang-seng-index",
-        "investing",
-        "llm",
-        "nasdaq",
-        "sp500",
-        "stock-analysis",
-        "stock-market",
-        "stocks",
-        "stocks-agent",
-        "trading",
-        "trading-agents",
-        "us-stocks"
+        "muliu",
+        "nexbox",
+        "react",
+        "rust",
+        "tauri",
+        "tauri-rust",
+        "tauri-v2",
+        "typescript"
       ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/yyexee/stocks-agent",
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "homepage": "https://nexbox.cn",
+      "html_url": "https://github.com/MuLiuSaMa/NexBox",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 7,
+      "stars_7d_ago": 947,
       "star_series": [
         {
-          "d": "11-22",
-          "s": 0
-        },
-        {
           "d": "11-23",
-          "s": 0
+          "s": 852
         },
         {
           "d": "11-24",
-          "s": 0
+          "s": 854
         },
         {
           "d": "11-25",
-          "s": 0
+          "s": 855
         },
         {
           "d": "11-26",
-          "s": 0
+          "s": 863
         },
         {
           "d": "11-27",
-          "s": 0
+          "s": 869
         },
         {
           "d": "11-28",
-          "s": 0
+          "s": 874
         },
         {
           "d": "11-29",
-          "s": 0
+          "s": 881
         },
         {
           "d": "11-30",
-          "s": 0
+          "s": 885
         },
         {
           "d": "12-01",
-          "s": 0
+          "s": 886
         },
         {
           "d": "12-02",
-          "s": 0
+          "s": 888
         },
         {
           "d": "12-03",
-          "s": 0
+          "s": 889
         },
         {
           "d": "12-04",
-          "s": 0
+          "s": 889
         },
         {
           "d": "12-05",
-          "s": 0
+          "s": 898
         },
         {
           "d": "12-06",
-          "s": 0
+          "s": 905
         },
         {
           "d": "12-07",
-          "s": 0
+          "s": 908
         },
         {
           "d": "12-08",
-          "s": 0
+          "s": 913
         },
         {
           "d": "12-09",
-          "s": 0
+          "s": 915
         },
         {
           "d": "12-10",
-          "s": 0
+          "s": 917
         },
         {
           "d": "12-11",
-          "s": 0
+          "s": 921
         },
         {
           "d": "12-12",
-          "s": 0
+          "s": 923
         },
         {
           "d": "12-13",
-          "s": 0
+          "s": 929
         },
         {
           "d": "12-14",
-          "s": 0
+          "s": 932
         },
         {
           "d": "12-15",
-          "s": 7
+          "s": 939
         },
         {
           "d": "12-16",
-          "s": 7
+          "s": 947
         },
         {
           "d": "12-17",
-          "s": 7
+          "s": 954
         },
         {
           "d": "12-18",
-          "s": 102
+          "s": 965
         },
         {
           "d": "12-19",
-          "s": 200
+          "s": 973
         },
         {
           "d": "12-20",
-          "s": 200
+          "s": 984
         },
         {
           "d": "12-21",
-          "s": 200
+          "s": 990
+        },
+        {
+          "d": "12-22",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 61.78,
+      "score": 74.44,
       "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 65,
-        "fresh": 98,
-        "signal": 70
+        "vel": 67,
+        "acc": 64,
+        "health": 67,
+        "fresh": 37,
+        "signal": 85
       },
-      "stage": "saturated",
-      "stage_multiplier": 0.7,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 88.25,
-      "explanation": "stocks-agent 是 Python 开源项目，主打「stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.」；增长已饱和，本周涨速 28 star/天，涨速在加快；开发活跃。"
+      "base_score": 62.03,
+      "explanation": "NexBox 是 Rust 开源项目，主打「NexBox 是一款专为现代玩家打造的游戏工具箱，集成了硬件监控、系统优化、游戏辅助等多种实用功能，帮助你获得更流畅的游戏体验。 其核心功能有：硬件监控 系统优化 辅助准心 监控悬浮框 显示器滤镜 DLSS模型修改 第三方工具」；处于增长早期，本周涨速 7.1 star/天；项目元数据完整。"
     }
   },
   {
@@ -362,12 +506,12 @@
       "name": "quiver-launcher",
       "full_name": "QuiverLauncher/quiver-launcher",
       "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-      "stars": 4972,
+      "stars": 4978,
       "forks": 160,
-      "open_issues": 48,
+      "open_issues": 49,
       "created_at": "2026-06-18T10:53:02+00:00",
-      "pushed_at": "2026-12-21T12:47:31+00:00",
-      "updated_at": "2026-12-21T10:40:48+00:00",
+      "pushed_at": "2026-12-22T12:21:07+00:00",
+      "updated_at": "2026-12-22T06:41:48+00:00",
       "topics": [],
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -376,476 +520,304 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4960,
+      "stars_7d_ago": 4947,
       "star_series": [
         {
-          "d": "11-22",
-          "s": 4960
-        },
-        {
           "d": "11-23",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-24",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-25",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-26",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-27",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-28",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-29",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "11-30",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-01",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-02",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-03",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-04",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-05",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-06",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-07",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-08",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-09",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-10",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-11",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-12",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-13",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-14",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-15",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-16",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-17",
-          "s": 4960
+          "s": 4947
         },
         {
           "d": "12-18",
-          "s": 4960
+          "s": 4950
         },
         {
           "d": "12-19",
-          "s": 4961
+          "s": 4960
         },
         {
           "d": "12-20",
-          "s": 4967
+          "s": 4966
         },
         {
           "d": "12-21",
-          "s": 4972
+          "s": 4974
+        },
+        {
+          "d": "12-22",
+          "s": 4978
         }
       ]
     },
     "score": {
-      "score": 54.81,
+      "score": 73.36,
       "breakdown": {
-        "vel": 32,
-        "acc": 85,
+        "vel": 54,
+        "acc": 99,
         "health": 69,
         "fresh": 49,
         "signal": 70
       },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 54.81,
-      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中后期增长，涨速在加快。"
+      "base_score": 66.69,
+      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.4 star/天，涨速在加快。"
     }
   },
   {
     "repo": {
-      "owner": "zhouchentao666",
-      "name": "Fluent-Install",
-      "full_name": "zhouchentao666/Fluent-Install",
-      "description": "一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall",
-      "stars": 1000,
-      "forks": 79,
-      "open_issues": 4,
-      "created_at": "2026-03-08T12:03:33+00:00",
-      "pushed_at": "2026-12-20T09:26:03+00:00",
-      "updated_at": "2026-12-21T10:24:15+00:00",
+      "owner": "SupraGSX",
+      "name": "Forceware-382.69",
+      "full_name": "SupraGSX/Forceware-382.69",
+      "description": "Custom NVIDIA 368.81-based XP 32-bit driver with Maxwell/Pascal desktop additions, OpenGL and compute fixes, improved DisplayPort/HDMI scaling, and restored Control Panel features.",
+      "stars": 200,
+      "forks": 11,
+      "open_issues": 6,
+      "created_at": "2026-09-27T13:30:55+00:00",
+      "pushed_at": "2026-12-16T10:35:42+00:00",
+      "updated_at": "2026-12-22T09:41:45+00:00",
       "topics": [],
-      "language": "JavaScript",
+      "language": "Python",
       "license": "GPL-3.0",
-      "homepage": "https://zhouchentao666.github.io/Fluent-Install/",
-      "html_url": "https://github.com/zhouchentao666/Fluent-Install",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 989,
-      "star_series": [
-        {
-          "d": "11-22",
-          "s": 953
-        },
-        {
-          "d": "11-23",
-          "s": 956
-        },
-        {
-          "d": "11-24",
-          "s": 958
-        },
-        {
-          "d": "11-25",
-          "s": 958
-        },
-        {
-          "d": "11-26",
-          "s": 959
-        },
-        {
-          "d": "11-27",
-          "s": 961
-        },
-        {
-          "d": "11-28",
-          "s": 963
-        },
-        {
-          "d": "11-29",
-          "s": 965
-        },
-        {
-          "d": "11-30",
-          "s": 966
-        },
-        {
-          "d": "12-01",
-          "s": 966
-        },
-        {
-          "d": "12-02",
-          "s": 966
-        },
-        {
-          "d": "12-03",
-          "s": 967
-        },
-        {
-          "d": "12-04",
-          "s": 969
-        },
-        {
-          "d": "12-05",
-          "s": 972
-        },
-        {
-          "d": "12-06",
-          "s": 974
-        },
-        {
-          "d": "12-07",
-          "s": 974
-        },
-        {
-          "d": "12-08",
-          "s": 975
-        },
-        {
-          "d": "12-09",
-          "s": 976
-        },
-        {
-          "d": "12-10",
-          "s": 978
-        },
-        {
-          "d": "12-11",
-          "s": 980
-        },
-        {
-          "d": "12-12",
-          "s": 981
-        },
-        {
-          "d": "12-13",
-          "s": 985
-        },
-        {
-          "d": "12-14",
-          "s": 986
-        },
-        {
-          "d": "12-15",
-          "s": 989
-        },
-        {
-          "d": "12-16",
-          "s": 991
-        },
-        {
-          "d": "12-17",
-          "s": 992
-        },
-        {
-          "d": "12-18",
-          "s": 995
-        },
-        {
-          "d": "12-19",
-          "s": 996
-        },
-        {
-          "d": "12-20",
-          "s": 998
-        },
-        {
-          "d": "12-21",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 51.73,
-      "breakdown": {
-        "vel": 30,
-        "acc": 45,
-        "health": 85,
-        "fresh": 21,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 43.1,
-      "explanation": "Fluent-Install 是 JavaScript 开源项目，主打「一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall」；处于增长早期；社区健康（fork/star 比 7.9%，4 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "bpwhelan",
-      "name": "GameSentenceMiner",
-      "full_name": "bpwhelan/GameSentenceMiner",
-      "description": "An immersion toolkit for learning Languages through games and other visual media.",
-      "stars": 996,
-      "forks": 63,
-      "open_issues": 16,
-      "created_at": "2024-08-26T05:02:29+00:00",
-      "pushed_at": "2026-12-20T00:10:05+00:00",
-      "updated_at": "2026-12-21T09:49:14+00:00",
-      "topics": [
-        "ai",
-        "anki",
-        "chinese",
-        "gaming",
-        "immersion",
-        "japanese",
-        "korean",
-        "language-learning",
-        "ocr",
-        "sentence-mining",
-        "translation"
-      ],
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "homepage": "https://docs.gamesentenceminer.com",
-      "html_url": "https://github.com/bpwhelan/GameSentenceMiner",
+      "homepage": null,
+      "html_url": "https://github.com/SupraGSX/Forceware-382.69",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 957,
+      "stars_7d_ago": 194,
       "star_series": [
         {
-          "d": "11-22",
-          "s": 926
-        },
-        {
           "d": "11-23",
-          "s": 926
+          "s": 185
         },
         {
           "d": "11-24",
-          "s": 926
+          "s": 186
         },
         {
           "d": "11-25",
-          "s": 926
+          "s": 186
         },
         {
           "d": "11-26",
-          "s": 926
+          "s": 186
         },
         {
           "d": "11-27",
-          "s": 926
+          "s": 186
         },
         {
           "d": "11-28",
-          "s": 928
+          "s": 186
         },
         {
           "d": "11-29",
-          "s": 931
+          "s": 186
         },
         {
           "d": "11-30",
-          "s": 932
+          "s": 186
         },
         {
           "d": "12-01",
-          "s": 935
+          "s": 186
         },
         {
           "d": "12-02",
-          "s": 936
+          "s": 187
         },
         {
           "d": "12-03",
-          "s": 937
+          "s": 187
         },
         {
           "d": "12-04",
-          "s": 937
+          "s": 189
         },
         {
           "d": "12-05",
-          "s": 938
+          "s": 189
         },
         {
           "d": "12-06",
-          "s": 939
+          "s": 189
         },
         {
           "d": "12-07",
-          "s": 941
+          "s": 189
         },
         {
           "d": "12-08",
-          "s": 941
+          "s": 189
         },
         {
           "d": "12-09",
-          "s": 942
+          "s": 190
         },
         {
           "d": "12-10",
-          "s": 945
+          "s": 191
         },
         {
           "d": "12-11",
-          "s": 945
+          "s": 191
         },
         {
           "d": "12-12",
-          "s": 947
+          "s": 192
         },
         {
           "d": "12-13",
-          "s": 948
+          "s": 193
         },
         {
           "d": "12-14",
-          "s": 954
+          "s": 193
         },
         {
           "d": "12-15",
-          "s": 957
+          "s": 193
         },
         {
           "d": "12-16",
-          "s": 960
+          "s": 194
         },
         {
           "d": "12-17",
-          "s": 980
+          "s": 195
         },
         {
           "d": "12-18",
-          "s": 987
+          "s": 197
         },
         {
           "d": "12-19",
-          "s": 991
+          "s": 197
         },
         {
           "d": "12-20",
-          "s": 995
+          "s": 197
         },
         {
           "d": "12-21",
-          "s": 996
+          "s": 199
+        },
+        {
+          "d": "12-22",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 45.73,
+      "score": 54.01,
       "breakdown": {
-        "vel": 60,
-        "acc": 81,
-        "health": 77,
-        "fresh": 0,
-        "signal": 100
+        "vel": 20,
+        "acc": 57,
+        "health": 68,
+        "fresh": 77,
+        "signal": 55
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 38.11,
-      "explanation": "GameSentenceMiner 是 Rust 开源项目，主打「An immersion toolkit for learning Languages through games and other visual media.」；处于增长早期，本周涨速 5.6 star/天，涨速在加快；社区健康（fork/star 比 6.3%，16 个 open issue）、项目元数据完整。"
+      "base_score": 45.01,
+      "explanation": "Forceware-382.69 是 Python 开源项目，主打「Custom NVIDIA 368.81-based XP 32-bit driver with Maxwell/Pascal desktop additions, OpenGL and compute fixes, improved DisplayPort/HDMI scaling, and restored Control Panel features.」；处于增长早期；开发活跃。"
     }
   }
 ]
