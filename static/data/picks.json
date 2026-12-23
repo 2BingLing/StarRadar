@@ -1,155 +1,152 @@
 [
   {
     "repo": {
-      "owner": "margrop",
-      "name": "wrong-notebook",
-      "full_name": "margrop/wrong-notebook",
-      "description": "小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook",
-      "stars": 996,
-      "forks": 211,
-      "open_issues": 5,
-      "created_at": "2026-10-18T08:38:51+00:00",
-      "pushed_at": "2026-12-21T13:15:53+00:00",
-      "updated_at": "2026-12-22T13:21:24+00:00",
+      "owner": "NVIDIA",
+      "name": "AutoFA",
+      "full_name": "NVIDIA/AutoFA",
+      "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.",
+      "stars": 1000,
+      "forks": 98,
+      "open_issues": 30,
+      "created_at": "2026-11-17T11:50:56+00:00",
+      "pushed_at": "2026-12-21T18:52:04+00:00",
+      "updated_at": "2026-12-23T12:20:57+00:00",
       "topics": [
-        "ai",
-        "education",
-        "llm",
-        "mistake-notebook",
-        "nextjs",
-        "prisma",
-        "self-hosted",
-        "typescript",
-        "wrong-notebook"
+        "agent-traces",
+        "ai-agents",
+        "evaluation",
+        "failure-analysis",
+        "llm-evaluation",
+        "python"
       ],
-      "language": "TypeScript",
-      "license": "MIT",
-      "homepage": "https://www.ponynote.com",
-      "html_url": "https://github.com/margrop/wrong-notebook",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": null,
+      "html_url": "https://github.com/NVIDIA/AutoFA",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 808,
+      "stars_7d_ago": 803,
       "star_series": [
         {
-          "d": "11-23",
-          "s": 808
-        },
-        {
           "d": "11-24",
-          "s": 808
+          "s": 803
         },
         {
           "d": "11-25",
-          "s": 808
+          "s": 803
         },
         {
           "d": "11-26",
-          "s": 808
+          "s": 803
         },
         {
           "d": "11-27",
-          "s": 808
+          "s": 803
         },
         {
           "d": "11-28",
-          "s": 808
+          "s": 803
         },
         {
           "d": "11-29",
-          "s": 808
+          "s": 803
         },
         {
           "d": "11-30",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-01",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-02",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-03",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-04",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-05",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-06",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-07",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-08",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-09",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-10",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-11",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-12",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-13",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-14",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-15",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-16",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-17",
-          "s": 808
+          "s": 803
         },
         {
           "d": "12-18",
-          "s": 808
+          "s": 862
         },
         {
           "d": "12-19",
-          "s": 809
+          "s": 921
         },
         {
           "d": "12-20",
-          "s": 817
+          "s": 946
         },
         {
           "d": "12-21",
-          "s": 914
+          "s": 967
         },
         {
           "d": "12-22",
-          "s": 996
+          "s": 984
+        },
+        {
+          "d": "12-23",
+          "s": 1000
         }
       ]
     },
@@ -158,346 +155,15 @@
       "breakdown": {
         "vel": 100,
         "acc": 99,
-        "health": 99,
-        "fresh": 82,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 95.26,
-      "explanation": "wrong-notebook 是 TypeScript 开源项目，主打「小马错题本 (PonyNote)：拍照识题、解答、知识点标签、举一反三、组卷打印与掌握度跟踪，可自托管 / AI-powered self-hosted wrong-question notebook」；处于增长早期，本周涨速 27 star/天，涨速在加快；社区健康（fork/star 比 21.2%，5 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "datadog-labs",
-      "name": "ephyra",
-      "full_name": "datadog-labs/ephyra",
-      "description": "A property-based testing library for the LLM era",
-      "stars": 997,
-      "forks": 27,
-      "open_issues": 55,
-      "created_at": "2026-10-16T14:08:25+00:00",
-      "pushed_at": "2026-12-17T01:05:54+00:00",
-      "updated_at": "2026-12-22T09:02:46+00:00",
-      "topics": [
-        "rust"
-      ],
-      "language": "Rust",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/datadog-labs/ephyra",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 930,
-      "star_series": [
-        {
-          "d": "11-23",
-          "s": 795
-        },
-        {
-          "d": "11-24",
-          "s": 795
-        },
-        {
-          "d": "11-25",
-          "s": 795
-        },
-        {
-          "d": "11-26",
-          "s": 795
-        },
-        {
-          "d": "11-27",
-          "s": 795
-        },
-        {
-          "d": "11-28",
-          "s": 795
-        },
-        {
-          "d": "11-29",
-          "s": 795
-        },
-        {
-          "d": "11-30",
-          "s": 795
-        },
-        {
-          "d": "12-01",
-          "s": 795
-        },
-        {
-          "d": "12-02",
-          "s": 795
-        },
-        {
-          "d": "12-03",
-          "s": 795
-        },
-        {
-          "d": "12-04",
-          "s": 795
-        },
-        {
-          "d": "12-05",
-          "s": 795
-        },
-        {
-          "d": "12-06",
-          "s": 795
-        },
-        {
-          "d": "12-07",
-          "s": 816
-        },
-        {
-          "d": "12-08",
-          "s": 851
-        },
-        {
-          "d": "12-09",
-          "s": 868
-        },
-        {
-          "d": "12-10",
-          "s": 881
-        },
-        {
-          "d": "12-11",
-          "s": 893
-        },
-        {
-          "d": "12-12",
-          "s": 903
-        },
-        {
-          "d": "12-13",
-          "s": 906
-        },
-        {
-          "d": "12-14",
-          "s": 914
-        },
-        {
-          "d": "12-15",
-          "s": 924
-        },
-        {
-          "d": "12-16",
-          "s": 930
-        },
-        {
-          "d": "12-17",
-          "s": 948
-        },
-        {
-          "d": "12-18",
-          "s": 961
-        },
-        {
-          "d": "12-19",
-          "s": 965
-        },
-        {
-          "d": "12-20",
-          "s": 969
-        },
-        {
-          "d": "12-21",
-          "s": 996
-        },
-        {
-          "d": "12-22",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 77.73,
-      "breakdown": {
-        "vel": 75,
-        "acc": 52,
-        "health": 55,
-        "fresh": 82,
+        "health": 86,
+        "fresh": 90,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 64.77,
-      "explanation": "ephyra 是 Rust 开源项目，主打「A property-based testing library for the LLM era」；处于增长早期，本周涨速 9.6 star/天；开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "MuLiuSaMa",
-      "name": "NexBox",
-      "full_name": "MuLiuSaMa/NexBox",
-      "description": "NexBox 是一款专为现代玩家打造的游戏工具箱，集成了硬件监控、系统优化、游戏辅助等多种实用功能，帮助你获得更流畅的游戏体验。 其核心功能有：硬件监控 系统优化 辅助准心 监控悬浮框 显示器滤镜 DLSS模型修改 第三方工具",
-      "stars": 997,
-      "forks": 27,
-      "open_issues": 0,
-      "created_at": "2026-05-05T00:52:32+00:00",
-      "pushed_at": "2026-12-20T02:24:09+00:00",
-      "updated_at": "2026-12-22T09:47:11+00:00",
-      "topics": [
-        "muliu",
-        "nexbox",
-        "react",
-        "rust",
-        "tauri",
-        "tauri-rust",
-        "tauri-v2",
-        "typescript"
-      ],
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "homepage": "https://nexbox.cn",
-      "html_url": "https://github.com/MuLiuSaMa/NexBox",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 947,
-      "star_series": [
-        {
-          "d": "11-23",
-          "s": 852
-        },
-        {
-          "d": "11-24",
-          "s": 854
-        },
-        {
-          "d": "11-25",
-          "s": 855
-        },
-        {
-          "d": "11-26",
-          "s": 863
-        },
-        {
-          "d": "11-27",
-          "s": 869
-        },
-        {
-          "d": "11-28",
-          "s": 874
-        },
-        {
-          "d": "11-29",
-          "s": 881
-        },
-        {
-          "d": "11-30",
-          "s": 885
-        },
-        {
-          "d": "12-01",
-          "s": 886
-        },
-        {
-          "d": "12-02",
-          "s": 888
-        },
-        {
-          "d": "12-03",
-          "s": 889
-        },
-        {
-          "d": "12-04",
-          "s": 889
-        },
-        {
-          "d": "12-05",
-          "s": 898
-        },
-        {
-          "d": "12-06",
-          "s": 905
-        },
-        {
-          "d": "12-07",
-          "s": 908
-        },
-        {
-          "d": "12-08",
-          "s": 913
-        },
-        {
-          "d": "12-09",
-          "s": 915
-        },
-        {
-          "d": "12-10",
-          "s": 917
-        },
-        {
-          "d": "12-11",
-          "s": 921
-        },
-        {
-          "d": "12-12",
-          "s": 923
-        },
-        {
-          "d": "12-13",
-          "s": 929
-        },
-        {
-          "d": "12-14",
-          "s": 932
-        },
-        {
-          "d": "12-15",
-          "s": 939
-        },
-        {
-          "d": "12-16",
-          "s": 947
-        },
-        {
-          "d": "12-17",
-          "s": 954
-        },
-        {
-          "d": "12-18",
-          "s": 965
-        },
-        {
-          "d": "12-19",
-          "s": 973
-        },
-        {
-          "d": "12-20",
-          "s": 984
-        },
-        {
-          "d": "12-21",
-          "s": 990
-        },
-        {
-          "d": "12-22",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 74.44,
-      "breakdown": {
-        "vel": 67,
-        "acc": 64,
-        "health": 67,
-        "fresh": 37,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 62.03,
-      "explanation": "NexBox 是 Rust 开源项目，主打「NexBox 是一款专为现代玩家打造的游戏工具箱，集成了硬件监控、系统优化、游戏辅助等多种实用功能，帮助你获得更流畅的游戏体验。 其核心功能有：硬件监控 系统优化 辅助准心 监控悬浮框 显示器滤镜 DLSS模型修改 第三方工具」；处于增长早期，本周涨速 7.1 star/天；项目元数据完整。"
+      "base_score": 92.06,
+      "explanation": "AutoFA 是 Python 开源项目，主打「Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.」；处于增长早期，本周涨速 28 star/天，涨速在加快；社区健康（fork/star 比 9.8%，30 个 open issue）、开发活跃。"
     }
   },
   {
@@ -506,12 +172,12 @@
       "name": "quiver-launcher",
       "full_name": "QuiverLauncher/quiver-launcher",
       "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-      "stars": 4978,
+      "stars": 4981,
       "forks": 160,
-      "open_issues": 49,
+      "open_issues": 50,
       "created_at": "2026-06-18T10:53:02+00:00",
-      "pushed_at": "2026-12-22T12:21:07+00:00",
-      "updated_at": "2026-12-22T06:41:48+00:00",
+      "pushed_at": "2026-12-23T03:45:10+00:00",
+      "updated_at": "2026-12-23T09:26:25+00:00",
       "topics": [],
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -520,179 +186,533 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4947,
+      "stars_7d_ago": 4948,
       "star_series": [
         {
-          "d": "11-23",
-          "s": 4947
-        },
-        {
           "d": "11-24",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "11-25",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "11-26",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "11-27",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "11-28",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "11-29",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "11-30",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-01",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-02",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-03",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-04",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-05",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-06",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-07",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-08",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-09",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-10",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-11",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-12",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-13",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-14",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-15",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-16",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-17",
-          "s": 4947
+          "s": 4948
         },
         {
           "d": "12-18",
-          "s": 4950
+          "s": 4948
         },
         {
           "d": "12-19",
-          "s": 4960
+          "s": 4958
         },
         {
           "d": "12-20",
-          "s": 4966
+          "s": 4964
         },
         {
           "d": "12-21",
-          "s": 4974
+          "s": 4972
         },
         {
           "d": "12-22",
           "s": 4978
+        },
+        {
+          "d": "12-23",
+          "s": 4981
         }
       ]
     },
     "score": {
-      "score": 73.36,
+      "score": 72.38,
       "breakdown": {
-        "vel": 54,
+        "vel": 52,
         "acc": 99,
         "health": 69,
-        "fresh": 49,
+        "fresh": 48,
         "signal": 70
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 66.69,
-      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.4 star/天，涨速在加快。"
+      "base_score": 65.8,
+      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.7 star/天，涨速在加快。"
     }
   },
   {
     "repo": {
-      "owner": "SupraGSX",
-      "name": "Forceware-382.69",
-      "full_name": "SupraGSX/Forceware-382.69",
-      "description": "Custom NVIDIA 368.81-based XP 32-bit driver with Maxwell/Pascal desktop additions, OpenGL and compute fixes, improved DisplayPort/HDMI scaling, and restored Control Panel features.",
+      "owner": "yyexee",
+      "name": "stocks-agent",
+      "full_name": "yyexee/stocks-agent",
+      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
       "stars": 200,
-      "forks": 11,
-      "open_issues": 6,
-      "created_at": "2026-09-27T13:30:55+00:00",
-      "pushed_at": "2026-12-16T10:35:42+00:00",
-      "updated_at": "2026-12-22T09:41:45+00:00",
-      "topics": [],
+      "forks": 6,
+      "open_issues": 1,
+      "created_at": "2026-12-15T06:09:53+00:00",
+      "pushed_at": "2026-12-18T15:35:08+00:00",
+      "updated_at": "2026-12-23T03:06:28+00:00",
+      "topics": [
+        "ai-agents",
+        "dow-jones",
+        "finance",
+        "hang-seng-index",
+        "investing",
+        "llm",
+        "nasdaq",
+        "sp500",
+        "stock-analysis",
+        "stock-market",
+        "stocks",
+        "stocks-agent",
+        "trading",
+        "trading-agents",
+        "us-stocks"
+      ],
       "language": "Python",
-      "license": "GPL-3.0",
+      "license": "MIT",
       "homepage": null,
-      "html_url": "https://github.com/SupraGSX/Forceware-382.69",
+      "html_url": "https://github.com/yyexee/stocks-agent",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 194,
+      "stars_7d_ago": 6,
       "star_series": [
         {
-          "d": "11-23",
-          "s": 185
-        },
-        {
           "d": "11-24",
-          "s": 186
+          "s": 0
         },
         {
           "d": "11-25",
-          "s": 186
+          "s": 0
+        },
+        {
+          "d": "11-26",
+          "s": 0
+        },
+        {
+          "d": "11-27",
+          "s": 0
+        },
+        {
+          "d": "11-28",
+          "s": 0
+        },
+        {
+          "d": "11-29",
+          "s": 0
+        },
+        {
+          "d": "11-30",
+          "s": 0
+        },
+        {
+          "d": "12-01",
+          "s": 0
+        },
+        {
+          "d": "12-02",
+          "s": 0
+        },
+        {
+          "d": "12-03",
+          "s": 0
+        },
+        {
+          "d": "12-04",
+          "s": 0
+        },
+        {
+          "d": "12-05",
+          "s": 0
+        },
+        {
+          "d": "12-06",
+          "s": 0
+        },
+        {
+          "d": "12-07",
+          "s": 0
+        },
+        {
+          "d": "12-08",
+          "s": 0
+        },
+        {
+          "d": "12-09",
+          "s": 0
+        },
+        {
+          "d": "12-10",
+          "s": 0
+        },
+        {
+          "d": "12-11",
+          "s": 0
+        },
+        {
+          "d": "12-12",
+          "s": 0
+        },
+        {
+          "d": "12-13",
+          "s": 0
+        },
+        {
+          "d": "12-14",
+          "s": 0
+        },
+        {
+          "d": "12-15",
+          "s": 6
+        },
+        {
+          "d": "12-16",
+          "s": 6
+        },
+        {
+          "d": "12-17",
+          "s": 6
+        },
+        {
+          "d": "12-18",
+          "s": 101
+        },
+        {
+          "d": "12-19",
+          "s": 199
+        },
+        {
+          "d": "12-20",
+          "s": 199
+        },
+        {
+          "d": "12-21",
+          "s": 199
+        },
+        {
+          "d": "12-22",
+          "s": 199
+        },
+        {
+          "d": "12-23",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 61.67,
+      "breakdown": {
+        "vel": 100,
+        "acc": 99,
+        "health": 65,
+        "fresh": 98,
+        "signal": 70
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 88.09,
+      "explanation": "stocks-agent 是 Python 开源项目，主打「stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.」；增长已饱和，本周涨速 28 star/天，涨速在加快；开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "TheDeathDragon",
+      "name": "LiveTranslate",
+      "full_name": "TheDeathDragon/LiveTranslate",
+      "description": "Real-time audio translation, captures system audio + mic, runs ASR (Whisper/SenseVoice),   translates via LLM API with streaming display. Perfect for VTubers, livestreamers, and watching foreign content. Windows 实时音频翻译，ASR 语音识别后 LLM 流式翻译显示，适合 VTuber、主播和外语视频观看。",
+      "stars": 996,
+      "forks": 82,
+      "open_issues": 4,
+      "created_at": "2026-03-15T11:10:24+00:00",
+      "pushed_at": "2026-12-17T16:16:59+00:00",
+      "updated_at": "2026-12-23T07:45:55+00:00",
+      "topics": [
+        "asr",
+        "funasr",
+        "live-translation",
+        "real-time-translation",
+        "speech-recognition",
+        "subtitle-overlay",
+        "voice-recognition",
+        "vtuber",
+        "vtuber-software",
+        "vuter-subtitle"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/TheDeathDragon/LiveTranslate",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 975,
+      "star_series": [
+        {
+          "d": "11-24",
+          "s": 946
+        },
+        {
+          "d": "11-25",
+          "s": 946
+        },
+        {
+          "d": "11-26",
+          "s": 946
+        },
+        {
+          "d": "11-27",
+          "s": 946
+        },
+        {
+          "d": "11-28",
+          "s": 946
+        },
+        {
+          "d": "11-29",
+          "s": 946
+        },
+        {
+          "d": "11-30",
+          "s": 946
+        },
+        {
+          "d": "12-01",
+          "s": 946
+        },
+        {
+          "d": "12-02",
+          "s": 946
+        },
+        {
+          "d": "12-03",
+          "s": 946
+        },
+        {
+          "d": "12-04",
+          "s": 946
+        },
+        {
+          "d": "12-05",
+          "s": 946
+        },
+        {
+          "d": "12-06",
+          "s": 946
+        },
+        {
+          "d": "12-07",
+          "s": 946
+        },
+        {
+          "d": "12-08",
+          "s": 946
+        },
+        {
+          "d": "12-09",
+          "s": 946
+        },
+        {
+          "d": "12-10",
+          "s": 946
+        },
+        {
+          "d": "12-11",
+          "s": 949
+        },
+        {
+          "d": "12-12",
+          "s": 949
+        },
+        {
+          "d": "12-13",
+          "s": 951
+        },
+        {
+          "d": "12-14",
+          "s": 953
+        },
+        {
+          "d": "12-15",
+          "s": 962
+        },
+        {
+          "d": "12-16",
+          "s": 972
+        },
+        {
+          "d": "12-17",
+          "s": 975
+        },
+        {
+          "d": "12-18",
+          "s": 980
+        },
+        {
+          "d": "12-19",
+          "s": 982
+        },
+        {
+          "d": "12-20",
+          "s": 988
+        },
+        {
+          "d": "12-21",
+          "s": 991
+        },
+        {
+          "d": "12-22",
+          "s": 994
+        },
+        {
+          "d": "12-23",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 55.91,
+      "breakdown": {
+        "vel": 41,
+        "acc": 43,
+        "health": 86,
+        "fresh": 22,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 46.59,
+      "explanation": "LiveTranslate 是 Python 开源项目，主打「Real-time audio translation, captures system audio + mic, runs ASR (Whisper/SenseVoice),   translates via LLM API with streaming display. Perfect for VTubers, livestreamers, and watching foreign content. Windows 实时音频翻译，ASR 语音识别后 LLM 流式翻译显示，适合 VTuber、主播和外语视频观看。」；处于增长早期，本周涨速 3.0 star/天；社区健康（fork/star 比 8.2%，4 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "yihui-dev",
+      "name": "how-profitable-startups-grow",
+      "full_name": "yihui-dev/how-profitable-startups-grow",
+      "description": "How profitable startups grow: 740+ real startups by verified revenue band, growth trend, founder, and how each acquires customers. Updated weekly.",
+      "stars": 200,
+      "forks": 16,
+      "open_issues": 0,
+      "created_at": "2026-11-03T16:04:45+00:00",
+      "pushed_at": "2026-12-21T06:37:20+00:00",
+      "updated_at": "2026-12-22T19:43:31+00:00",
+      "topics": [
+        "awesome-list",
+        "build-in-public",
+        "entrepreneurship",
+        "growth-hacking",
+        "indie-hackers",
+        "marketing",
+        "micro-saas",
+        "mrr",
+        "saas",
+        "startups"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "homepage": "https://bizpeel.com",
+      "html_url": "https://github.com/yihui-dev/how-profitable-startups-grow",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 197,
+      "star_series": [
+        {
+          "d": "11-24",
+          "s": 185
+        },
+        {
+          "d": "11-25",
+          "s": 185
         },
         {
           "d": "11-26",
@@ -712,31 +732,31 @@
         },
         {
           "d": "11-30",
-          "s": 186
+          "s": 187
         },
         {
           "d": "12-01",
-          "s": 186
+          "s": 187
         },
         {
           "d": "12-02",
-          "s": 187
+          "s": 188
         },
         {
           "d": "12-03",
-          "s": 187
+          "s": 188
         },
         {
           "d": "12-04",
-          "s": 189
+          "s": 188
         },
         {
           "d": "12-05",
-          "s": 189
+          "s": 188
         },
         {
           "d": "12-06",
-          "s": 189
+          "s": 188
         },
         {
           "d": "12-07",
@@ -748,11 +768,11 @@
         },
         {
           "d": "12-09",
-          "s": 190
+          "s": 189
         },
         {
           "d": "12-10",
-          "s": 191
+          "s": 190
         },
         {
           "d": "12-11",
@@ -760,27 +780,27 @@
         },
         {
           "d": "12-12",
-          "s": 192
+          "s": 193
         },
         {
           "d": "12-13",
-          "s": 193
+          "s": 195
         },
         {
           "d": "12-14",
-          "s": 193
+          "s": 196
         },
         {
           "d": "12-15",
-          "s": 193
+          "s": 196
         },
         {
           "d": "12-16",
-          "s": 194
+          "s": 197
         },
         {
           "d": "12-17",
-          "s": 195
+          "s": 197
         },
         {
           "d": "12-18",
@@ -792,7 +812,7 @@
         },
         {
           "d": "12-20",
-          "s": 197
+          "s": 198
         },
         {
           "d": "12-21",
@@ -801,23 +821,27 @@
         {
           "d": "12-22",
           "s": 200
+        },
+        {
+          "d": "12-23",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 54.01,
+      "score": 44.21,
       "breakdown": {
-        "vel": 20,
-        "acc": 57,
-        "health": 68,
-        "fresh": 77,
-        "signal": 55
+        "vel": 11,
+        "acc": 36,
+        "health": 80,
+        "fresh": 87,
+        "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 45.01,
-      "explanation": "Forceware-382.69 是 Python 开源项目，主打「Custom NVIDIA 368.81-based XP 32-bit driver with Maxwell/Pascal desktop additions, OpenGL and compute fixes, improved DisplayPort/HDMI scaling, and restored Control Panel features.」；处于增长早期；开发活跃。"
+      "base_score": 36.84,
+      "explanation": "how-profitable-startups-grow 是 JavaScript 开源项目，主打「How profitable startups grow: 740+ real startups by verified revenue band, growth trend, founder, and how each acquires customers. Updated weekly.」；处于增长早期；社区健康（fork/star 比 8.0%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   }
 ]
