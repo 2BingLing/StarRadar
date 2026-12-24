@@ -1,152 +1,155 @@
 [
   {
     "repo": {
-      "owner": "NVIDIA",
-      "name": "AutoFA",
-      "full_name": "NVIDIA/AutoFA",
-      "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.",
-      "stars": 1000,
-      "forks": 98,
-      "open_issues": 30,
-      "created_at": "2026-11-17T11:50:56+00:00",
-      "pushed_at": "2026-12-21T18:52:04+00:00",
-      "updated_at": "2026-12-23T12:20:57+00:00",
+      "owner": "Tencent-Hunyuan",
+      "name": "MovieRoll",
+      "full_name": "Tencent-Hunyuan/MovieRoll",
+      "description": "MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)",
+      "stars": 996,
+      "forks": 72,
+      "open_issues": 49,
+      "created_at": "2026-11-11T07:35:36+00:00",
+      "pushed_at": "2026-12-20T02:27:20+00:00",
+      "updated_at": "2026-12-24T12:04:33+00:00",
       "topics": [
-        "agent-traces",
-        "ai-agents",
-        "evaluation",
-        "failure-analysis",
-        "llm-evaluation",
-        "python"
+        "autoregressive-video-generation",
+        "diffusion-models",
+        "hunyuan",
+        "image-to-video",
+        "long-video-generation",
+        "streaming-video",
+        "streaming-video-generation",
+        "text-to-video",
+        "video-generation"
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/NVIDIA/AutoFA",
+      "homepage": "https://tencent-hunyuan.github.io/MovieRoll/",
+      "html_url": "https://github.com/Tencent-Hunyuan/MovieRoll",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 803,
+      "stars_7d_ago": 863,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 803
-        },
-        {
           "d": "11-25",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-26",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-27",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-28",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-29",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-30",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-01",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-02",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-03",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-04",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-05",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-06",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-07",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-08",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-09",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-10",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-11",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-12",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-13",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-14",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-15",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-16",
-          "s": 803
+          "s": 820
         },
         {
           "d": "12-17",
-          "s": 803
+          "s": 840
         },
         {
           "d": "12-18",
-          "s": 862
+          "s": 863
         },
         {
           "d": "12-19",
-          "s": 921
+          "s": 881
         },
         {
           "d": "12-20",
-          "s": 946
+          "s": 910
         },
         {
           "d": "12-21",
-          "s": 967
+          "s": 939
         },
         {
           "d": "12-22",
-          "s": 984
+          "s": 961
         },
         {
           "d": "12-23",
-          "s": 1000
+          "s": 988
+        },
+        {
+          "d": "12-24",
+          "s": 996
         }
       ]
     },
@@ -154,16 +157,361 @@
       "score": 100.0,
       "breakdown": {
         "vel": 100,
-        "acc": 99,
-        "health": 86,
-        "fresh": 90,
-        "signal": 70
+        "acc": 85,
+        "health": 72,
+        "fresh": 88,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 92.06,
-      "explanation": "AutoFA 是 Python 开源项目，主打「Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.」；处于增长早期，本周涨速 28 star/天，涨速在加快；社区健康（fork/star 比 9.8%，30 个 open issue）、开发活跃。"
+      "base_score": 88.15,
+      "explanation": "MovieRoll 是 Python 开源项目，主打「MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)」；处于增长早期，本周涨速 19 star/天，涨速在加快；社区健康（fork/star 比 7.2%，49 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "NousResearch",
+      "name": "hermes-official-plugins",
+      "full_name": "NousResearch/hermes-official-plugins",
+      "description": "☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog.",
+      "stars": 997,
+      "forks": 351,
+      "open_issues": 178,
+      "created_at": "2026-10-10T20:51:25+00:00",
+      "pushed_at": "2026-12-23T00:15:28+00:00",
+      "updated_at": "2026-12-24T10:16:43+00:00",
+      "topics": [
+        "agent-plugins",
+        "ai-agents",
+        "claude",
+        "hermes",
+        "hermes-agent",
+        "home-assistant",
+        "llm",
+        "model-provider",
+        "nous-research",
+        "plugins",
+        "spotify"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://hermes-agent.nousresearch.com/docs/plugins",
+      "html_url": "https://github.com/NousResearch/hermes-official-plugins",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 964,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 964
+        },
+        {
+          "d": "11-26",
+          "s": 964
+        },
+        {
+          "d": "11-27",
+          "s": 964
+        },
+        {
+          "d": "11-28",
+          "s": 964
+        },
+        {
+          "d": "11-29",
+          "s": 964
+        },
+        {
+          "d": "11-30",
+          "s": 964
+        },
+        {
+          "d": "12-01",
+          "s": 964
+        },
+        {
+          "d": "12-02",
+          "s": 964
+        },
+        {
+          "d": "12-03",
+          "s": 964
+        },
+        {
+          "d": "12-04",
+          "s": 964
+        },
+        {
+          "d": "12-05",
+          "s": 964
+        },
+        {
+          "d": "12-06",
+          "s": 964
+        },
+        {
+          "d": "12-07",
+          "s": 964
+        },
+        {
+          "d": "12-08",
+          "s": 964
+        },
+        {
+          "d": "12-09",
+          "s": 964
+        },
+        {
+          "d": "12-10",
+          "s": 964
+        },
+        {
+          "d": "12-11",
+          "s": 964
+        },
+        {
+          "d": "12-12",
+          "s": 964
+        },
+        {
+          "d": "12-13",
+          "s": 964
+        },
+        {
+          "d": "12-14",
+          "s": 964
+        },
+        {
+          "d": "12-15",
+          "s": 964
+        },
+        {
+          "d": "12-16",
+          "s": 964
+        },
+        {
+          "d": "12-17",
+          "s": 964
+        },
+        {
+          "d": "12-18",
+          "s": 964
+        },
+        {
+          "d": "12-19",
+          "s": 971
+        },
+        {
+          "d": "12-20",
+          "s": 975
+        },
+        {
+          "d": "12-21",
+          "s": 979
+        },
+        {
+          "d": "12-22",
+          "s": 988
+        },
+        {
+          "d": "12-23",
+          "s": 995
+        },
+        {
+          "d": "12-24",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 83.48,
+      "breakdown": {
+        "vel": 60,
+        "acc": 99,
+        "health": 65,
+        "fresh": 80,
+        "signal": 100
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 75.89,
+      "explanation": "hermes-official-plugins 是 Python 开源项目，主打「☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog.」；处于中早期增长，本周涨速 4.7 star/天，涨速在加快；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "lambda-symbolics",
+      "name": "autolith",
+      "full_name": "lambda-symbolics/autolith",
+      "description": "Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent",
+      "stars": 997,
+      "forks": 83,
+      "open_issues": 27,
+      "created_at": "2026-07-11T13:02:55+00:00",
+      "pushed_at": "2026-12-24T12:22:33+00:00",
+      "updated_at": "2026-12-24T09:11:02+00:00",
+      "topics": [
+        "agent",
+        "bsd",
+        "coding-agent",
+        "common-lisp",
+        "lisp",
+        "llm",
+        "mcp",
+        "nix",
+        "rlm",
+        "self-modifying",
+        "symbolic-ai",
+        "terminal"
+      ],
+      "language": "Common Lisp",
+      "license": "ISC",
+      "homepage": "https://autolith.org",
+      "html_url": "https://github.com/lambda-symbolics/autolith",
+      "default_branch": "master",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 960,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 952
+        },
+        {
+          "d": "11-26",
+          "s": 952
+        },
+        {
+          "d": "11-27",
+          "s": 952
+        },
+        {
+          "d": "11-28",
+          "s": 952
+        },
+        {
+          "d": "11-29",
+          "s": 952
+        },
+        {
+          "d": "11-30",
+          "s": 952
+        },
+        {
+          "d": "12-01",
+          "s": 952
+        },
+        {
+          "d": "12-02",
+          "s": 952
+        },
+        {
+          "d": "12-03",
+          "s": 952
+        },
+        {
+          "d": "12-04",
+          "s": 952
+        },
+        {
+          "d": "12-05",
+          "s": 952
+        },
+        {
+          "d": "12-06",
+          "s": 952
+        },
+        {
+          "d": "12-07",
+          "s": 952
+        },
+        {
+          "d": "12-08",
+          "s": 952
+        },
+        {
+          "d": "12-09",
+          "s": 952
+        },
+        {
+          "d": "12-10",
+          "s": 952
+        },
+        {
+          "d": "12-11",
+          "s": 952
+        },
+        {
+          "d": "12-12",
+          "s": 952
+        },
+        {
+          "d": "12-13",
+          "s": 952
+        },
+        {
+          "d": "12-14",
+          "s": 952
+        },
+        {
+          "d": "12-15",
+          "s": 952
+        },
+        {
+          "d": "12-16",
+          "s": 952
+        },
+        {
+          "d": "12-17",
+          "s": 952
+        },
+        {
+          "d": "12-18",
+          "s": 960
+        },
+        {
+          "d": "12-19",
+          "s": 965
+        },
+        {
+          "d": "12-20",
+          "s": 973
+        },
+        {
+          "d": "12-21",
+          "s": 979
+        },
+        {
+          "d": "12-22",
+          "s": 985
+        },
+        {
+          "d": "12-23",
+          "s": 995
+        },
+        {
+          "d": "12-24",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 82.01,
+      "breakdown": {
+        "vel": 63,
+        "acc": 97,
+        "health": 81,
+        "fresh": 55,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 74.56,
+      "explanation": "autolith 是 Common Lisp 开源项目，主打「Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent」；处于中早期增长，本周涨速 5.3 star/天，涨速在加快；社区健康（fork/star 比 8.3%，27 个 open issue）、项目元数据完整。"
     }
   },
   {
@@ -172,12 +520,12 @@
       "name": "quiver-launcher",
       "full_name": "QuiverLauncher/quiver-launcher",
       "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-      "stars": 4981,
+      "stars": 4986,
       "forks": 160,
-      "open_issues": 50,
+      "open_issues": 49,
       "created_at": "2026-06-18T10:53:02+00:00",
-      "pushed_at": "2026-12-23T03:45:10+00:00",
-      "updated_at": "2026-12-23T09:26:25+00:00",
+      "pushed_at": "2026-12-24T09:45:53+00:00",
+      "updated_at": "2026-12-24T12:29:34+00:00",
       "topics": [],
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -186,134 +534,134 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4948,
+      "stars_7d_ago": 4955,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 4948
-        },
-        {
           "d": "11-25",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-26",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-27",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-28",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-29",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-30",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-01",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-02",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-03",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-04",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-05",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-06",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-07",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-08",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-09",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-10",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-11",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-12",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-13",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-14",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-15",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-16",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-17",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-18",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-19",
-          "s": 4958
+          "s": 4955
         },
         {
           "d": "12-20",
-          "s": 4964
+          "s": 4961
         },
         {
           "d": "12-21",
-          "s": 4972
+          "s": 4969
         },
         {
           "d": "12-22",
-          "s": 4978
+          "s": 4975
         },
         {
           "d": "12-23",
-          "s": 4981
+          "s": 4982
+        },
+        {
+          "d": "12-24",
+          "s": 4986
         }
       ]
     },
     "score": {
-      "score": 72.38,
+      "score": 74.74,
       "breakdown": {
-        "vel": 52,
+        "vel": 58,
         "acc": 99,
         "health": 69,
         "fresh": 48,
@@ -322,234 +670,54 @@
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 65.8,
-      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.7 star/天，涨速在加快。"
+      "base_score": 67.94,
+      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.4 star/天，涨速在加快。"
     }
   },
   {
     "repo": {
-      "owner": "yyexee",
-      "name": "stocks-agent",
-      "full_name": "yyexee/stocks-agent",
-      "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
-      "stars": 200,
-      "forks": 6,
-      "open_issues": 1,
-      "created_at": "2026-12-15T06:09:53+00:00",
-      "pushed_at": "2026-12-18T15:35:08+00:00",
-      "updated_at": "2026-12-23T03:06:28+00:00",
+      "owner": "xinyitang3",
+      "name": "cfnb",
+      "full_name": "xinyitang3/cfnb",
+      "description": "这是一个全自动的 Cloudflare CDN 节点优选工具。它通过 TCP 延迟筛选 + 反代验证（含延迟/抖动采集） + 真实带宽测速 多重机制，从多个公开数据源中聚合节点，自动识别并解析任意格式（标准代码、中文名、emoji国旗、JSON等），筛选出当前网络环境下速度最快、延迟最低、抖动最小的 Cloudflare IP，并支持自动更新至 Cloudflare DNS 以及同步至 GitHub 仓库，同时支持微信实时通知。",
+      "stars": 999,
+      "forks": 359,
+      "open_issues": 0,
+      "created_at": "2026-04-19T06:34:41+00:00",
+      "pushed_at": "2026-12-21T01:44:13+00:00",
+      "updated_at": "2026-12-24T11:53:53+00:00",
       "topics": [
-        "ai-agents",
-        "dow-jones",
-        "finance",
-        "hang-seng-index",
-        "investing",
-        "llm",
-        "nasdaq",
-        "sp500",
-        "stock-analysis",
-        "stock-market",
-        "stocks",
-        "stocks-agent",
-        "trading",
-        "trading-agents",
-        "us-stocks"
+        "automation",
+        "bandwidth-test",
+        "cloudflare",
+        "cloudflare-cdn",
+        "cross-platform",
+        "ip-scanner",
+        "network-optimization",
+        "proxy",
+        "python",
+        "wxpusher"
       ],
       "language": "Python",
       "license": "MIT",
       "homepage": null,
-      "html_url": "https://github.com/yyexee/stocks-agent",
+      "html_url": "https://github.com/xinyitang3/cfnb",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 6,
+      "stars_7d_ago": 980,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 0
-        },
-        {
           "d": "11-25",
-          "s": 0
+          "s": 944
         },
         {
           "d": "11-26",
-          "s": 0
+          "s": 944
         },
         {
           "d": "11-27",
-          "s": 0
-        },
-        {
-          "d": "11-28",
-          "s": 0
-        },
-        {
-          "d": "11-29",
-          "s": 0
-        },
-        {
-          "d": "11-30",
-          "s": 0
-        },
-        {
-          "d": "12-01",
-          "s": 0
-        },
-        {
-          "d": "12-02",
-          "s": 0
-        },
-        {
-          "d": "12-03",
-          "s": 0
-        },
-        {
-          "d": "12-04",
-          "s": 0
-        },
-        {
-          "d": "12-05",
-          "s": 0
-        },
-        {
-          "d": "12-06",
-          "s": 0
-        },
-        {
-          "d": "12-07",
-          "s": 0
-        },
-        {
-          "d": "12-08",
-          "s": 0
-        },
-        {
-          "d": "12-09",
-          "s": 0
-        },
-        {
-          "d": "12-10",
-          "s": 0
-        },
-        {
-          "d": "12-11",
-          "s": 0
-        },
-        {
-          "d": "12-12",
-          "s": 0
-        },
-        {
-          "d": "12-13",
-          "s": 0
-        },
-        {
-          "d": "12-14",
-          "s": 0
-        },
-        {
-          "d": "12-15",
-          "s": 6
-        },
-        {
-          "d": "12-16",
-          "s": 6
-        },
-        {
-          "d": "12-17",
-          "s": 6
-        },
-        {
-          "d": "12-18",
-          "s": 101
-        },
-        {
-          "d": "12-19",
-          "s": 199
-        },
-        {
-          "d": "12-20",
-          "s": 199
-        },
-        {
-          "d": "12-21",
-          "s": 199
-        },
-        {
-          "d": "12-22",
-          "s": 199
-        },
-        {
-          "d": "12-23",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 61.67,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 65,
-        "fresh": 98,
-        "signal": 70
-      },
-      "stage": "saturated",
-      "stage_multiplier": 0.7,
-      "confidence": 1.0,
-      "base_score": 88.09,
-      "explanation": "stocks-agent 是 Python 开源项目，主打「stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.」；增长已饱和，本周涨速 28 star/天，涨速在加快；开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "TheDeathDragon",
-      "name": "LiveTranslate",
-      "full_name": "TheDeathDragon/LiveTranslate",
-      "description": "Real-time audio translation, captures system audio + mic, runs ASR (Whisper/SenseVoice),   translates via LLM API with streaming display. Perfect for VTubers, livestreamers, and watching foreign content. Windows 实时音频翻译，ASR 语音识别后 LLM 流式翻译显示，适合 VTuber、主播和外语视频观看。",
-      "stars": 996,
-      "forks": 82,
-      "open_issues": 4,
-      "created_at": "2026-03-15T11:10:24+00:00",
-      "pushed_at": "2026-12-17T16:16:59+00:00",
-      "updated_at": "2026-12-23T07:45:55+00:00",
-      "topics": [
-        "asr",
-        "funasr",
-        "live-translation",
-        "real-time-translation",
-        "speech-recognition",
-        "subtitle-overlay",
-        "voice-recognition",
-        "vtuber",
-        "vtuber-software",
-        "vuter-subtitle"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/TheDeathDragon/LiveTranslate",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 975,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 946
-        },
-        {
-          "d": "11-25",
-          "s": 946
-        },
-        {
-          "d": "11-26",
-          "s": 946
-        },
-        {
-          "d": "11-27",
-          "s": 946
+          "s": 945
         },
         {
           "d": "11-28",
@@ -557,79 +725,79 @@
         },
         {
           "d": "11-29",
-          "s": 946
+          "s": 947
         },
         {
           "d": "11-30",
-          "s": 946
+          "s": 950
         },
         {
           "d": "12-01",
-          "s": 946
+          "s": 952
         },
         {
           "d": "12-02",
-          "s": 946
-        },
-        {
-          "d": "12-03",
-          "s": 946
-        },
-        {
-          "d": "12-04",
-          "s": 946
-        },
-        {
-          "d": "12-05",
-          "s": 946
-        },
-        {
-          "d": "12-06",
-          "s": 946
-        },
-        {
-          "d": "12-07",
-          "s": 946
-        },
-        {
-          "d": "12-08",
-          "s": 946
-        },
-        {
-          "d": "12-09",
-          "s": 946
-        },
-        {
-          "d": "12-10",
-          "s": 946
-        },
-        {
-          "d": "12-11",
-          "s": 949
-        },
-        {
-          "d": "12-12",
-          "s": 949
-        },
-        {
-          "d": "12-13",
-          "s": 951
-        },
-        {
-          "d": "12-14",
           "s": 953
         },
         {
-          "d": "12-15",
+          "d": "12-03",
+          "s": 955
+        },
+        {
+          "d": "12-04",
+          "s": 956
+        },
+        {
+          "d": "12-05",
+          "s": 957
+        },
+        {
+          "d": "12-06",
+          "s": 959
+        },
+        {
+          "d": "12-07",
           "s": 962
         },
         {
+          "d": "12-08",
+          "s": 967
+        },
+        {
+          "d": "12-09",
+          "s": 970
+        },
+        {
+          "d": "12-10",
+          "s": 971
+        },
+        {
+          "d": "12-11",
+          "s": 973
+        },
+        {
+          "d": "12-12",
+          "s": 973
+        },
+        {
+          "d": "12-13",
+          "s": 974
+        },
+        {
+          "d": "12-14",
+          "s": 975
+        },
+        {
+          "d": "12-15",
+          "s": 975
+        },
+        {
           "d": "12-16",
-          "s": 972
+          "s": 975
         },
         {
           "d": "12-17",
-          "s": 975
+          "s": 979
         },
         {
           "d": "12-18",
@@ -637,211 +805,44 @@
         },
         {
           "d": "12-19",
-          "s": 982
+          "s": 981
         },
         {
           "d": "12-20",
-          "s": 988
+          "s": 984
         },
         {
           "d": "12-21",
-          "s": 991
+          "s": 988
         },
         {
           "d": "12-22",
-          "s": 994
+          "s": 991
         },
         {
           "d": "12-23",
-          "s": 996
+          "s": 994
+        },
+        {
+          "d": "12-24",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 55.91,
+      "score": 72.76,
       "breakdown": {
-        "vel": 41,
-        "acc": 43,
-        "health": 86,
-        "fresh": 22,
+        "vel": 45,
+        "acc": 85,
+        "health": 94,
+        "fresh": 32,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 46.59,
-      "explanation": "LiveTranslate 是 Python 开源项目，主打「Real-time audio translation, captures system audio + mic, runs ASR (Whisper/SenseVoice),   translates via LLM API with streaming display. Perfect for VTubers, livestreamers, and watching foreign content. Windows 实时音频翻译，ASR 语音识别后 LLM 流式翻译显示，适合 VTuber、主播和外语视频观看。」；处于增长早期，本周涨速 3.0 star/天；社区健康（fork/star 比 8.2%，4 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "yihui-dev",
-      "name": "how-profitable-startups-grow",
-      "full_name": "yihui-dev/how-profitable-startups-grow",
-      "description": "How profitable startups grow: 740+ real startups by verified revenue band, growth trend, founder, and how each acquires customers. Updated weekly.",
-      "stars": 200,
-      "forks": 16,
-      "open_issues": 0,
-      "created_at": "2026-11-03T16:04:45+00:00",
-      "pushed_at": "2026-12-21T06:37:20+00:00",
-      "updated_at": "2026-12-22T19:43:31+00:00",
-      "topics": [
-        "awesome-list",
-        "build-in-public",
-        "entrepreneurship",
-        "growth-hacking",
-        "indie-hackers",
-        "marketing",
-        "micro-saas",
-        "mrr",
-        "saas",
-        "startups"
-      ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "homepage": "https://bizpeel.com",
-      "html_url": "https://github.com/yihui-dev/how-profitable-startups-grow",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 197,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 185
-        },
-        {
-          "d": "11-25",
-          "s": 185
-        },
-        {
-          "d": "11-26",
-          "s": 186
-        },
-        {
-          "d": "11-27",
-          "s": 186
-        },
-        {
-          "d": "11-28",
-          "s": 186
-        },
-        {
-          "d": "11-29",
-          "s": 186
-        },
-        {
-          "d": "11-30",
-          "s": 187
-        },
-        {
-          "d": "12-01",
-          "s": 187
-        },
-        {
-          "d": "12-02",
-          "s": 188
-        },
-        {
-          "d": "12-03",
-          "s": 188
-        },
-        {
-          "d": "12-04",
-          "s": 188
-        },
-        {
-          "d": "12-05",
-          "s": 188
-        },
-        {
-          "d": "12-06",
-          "s": 188
-        },
-        {
-          "d": "12-07",
-          "s": 189
-        },
-        {
-          "d": "12-08",
-          "s": 189
-        },
-        {
-          "d": "12-09",
-          "s": 189
-        },
-        {
-          "d": "12-10",
-          "s": 190
-        },
-        {
-          "d": "12-11",
-          "s": 191
-        },
-        {
-          "d": "12-12",
-          "s": 193
-        },
-        {
-          "d": "12-13",
-          "s": 195
-        },
-        {
-          "d": "12-14",
-          "s": 196
-        },
-        {
-          "d": "12-15",
-          "s": 196
-        },
-        {
-          "d": "12-16",
-          "s": 197
-        },
-        {
-          "d": "12-17",
-          "s": 197
-        },
-        {
-          "d": "12-18",
-          "s": 197
-        },
-        {
-          "d": "12-19",
-          "s": 197
-        },
-        {
-          "d": "12-20",
-          "s": 198
-        },
-        {
-          "d": "12-21",
-          "s": 199
-        },
-        {
-          "d": "12-22",
-          "s": 200
-        },
-        {
-          "d": "12-23",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 44.21,
-      "breakdown": {
-        "vel": 11,
-        "acc": 36,
-        "health": 80,
-        "fresh": 87,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 36.84,
-      "explanation": "how-profitable-startups-grow 是 JavaScript 开源项目，主打「How profitable startups grow: 740+ real startups by verified revenue band, growth trend, founder, and how each acquires customers. Updated weekly.」；处于增长早期；社区健康（fork/star 比 8.0%，0 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 60.63,
+      "explanation": "cfnb 是 Python 开源项目，主打「这是一个全自动的 Cloudflare CDN 节点优选工具。它通过 TCP 延迟筛选 + 反代验证（含延迟/抖动采集） + 真实带宽测速 多重机制，从多个公开数据源中聚合节点，自动识别并解析任意格式（标准代码、中文名、emoji国旗、JSON等），筛选出当前网络环境下速度最快、延迟最低、抖动最小的 Cloudflare IP，并支持自动更新至 Cloudflare DNS 以及同步至 GitHub 仓库，同时支持微信实时通知。」；处于增长早期，本周涨速 2.7 star/天，涨速在加快；社区健康（fork/star 比 35.9%，0 个 open issue）。"
     }
   }
 ]

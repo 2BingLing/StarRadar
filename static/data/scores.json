@@ -1,152 +1,155 @@
 [
   {
     "repo": {
-      "owner": "NVIDIA",
-      "name": "AutoFA",
-      "full_name": "NVIDIA/AutoFA",
-      "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.",
-      "stars": 1000,
-      "forks": 98,
-      "open_issues": 30,
-      "created_at": "2026-11-17T11:50:56+00:00",
-      "pushed_at": "2026-12-21T18:52:04+00:00",
-      "updated_at": "2026-12-23T12:20:57+00:00",
+      "owner": "Tencent-Hunyuan",
+      "name": "MovieRoll",
+      "full_name": "Tencent-Hunyuan/MovieRoll",
+      "description": "MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)",
+      "stars": 996,
+      "forks": 72,
+      "open_issues": 49,
+      "created_at": "2026-11-11T07:35:36+00:00",
+      "pushed_at": "2026-12-20T02:27:20+00:00",
+      "updated_at": "2026-12-24T12:04:33+00:00",
       "topics": [
-        "agent-traces",
-        "ai-agents",
-        "evaluation",
-        "failure-analysis",
-        "llm-evaluation",
-        "python"
+        "autoregressive-video-generation",
+        "diffusion-models",
+        "hunyuan",
+        "image-to-video",
+        "long-video-generation",
+        "streaming-video",
+        "streaming-video-generation",
+        "text-to-video",
+        "video-generation"
       ],
       "language": "Python",
       "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/NVIDIA/AutoFA",
+      "homepage": "https://tencent-hunyuan.github.io/MovieRoll/",
+      "html_url": "https://github.com/Tencent-Hunyuan/MovieRoll",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 803,
+      "stars_7d_ago": 863,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 803
-        },
-        {
           "d": "11-25",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-26",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-27",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-28",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-29",
-          "s": 803
+          "s": 814
         },
         {
           "d": "11-30",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-01",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-02",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-03",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-04",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-05",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-06",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-07",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-08",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-09",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-10",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-11",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-12",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-13",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-14",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-15",
-          "s": 803
+          "s": 814
         },
         {
           "d": "12-16",
-          "s": 803
+          "s": 820
         },
         {
           "d": "12-17",
-          "s": 803
+          "s": 840
         },
         {
           "d": "12-18",
-          "s": 862
+          "s": 863
         },
         {
           "d": "12-19",
-          "s": 921
+          "s": 881
         },
         {
           "d": "12-20",
-          "s": 946
+          "s": 910
         },
         {
           "d": "12-21",
-          "s": 967
+          "s": 939
         },
         {
           "d": "12-22",
-          "s": 984
+          "s": 961
         },
         {
           "d": "12-23",
-          "s": 1000
+          "s": 988
+        },
+        {
+          "d": "12-24",
+          "s": 996
         }
       ]
     },
@@ -154,517 +157,361 @@
       "score": 100.0,
       "breakdown": {
         "vel": 100,
-        "acc": 99,
-        "health": 86,
-        "fresh": 90,
-        "signal": 70
+        "acc": 85,
+        "health": 72,
+        "fresh": 88,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 92.06,
-      "explanation": "AutoFA 是 Python 开源项目，主打「Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.」；处于增长早期，本周涨速 28 star/天，涨速在加快；社区健康（fork/star 比 9.8%，30 个 open issue）、开发活跃。"
+      "base_score": 88.15,
+      "explanation": "MovieRoll 是 Python 开源项目，主打「MovieRoll: A Systematic Framework for Long-Form Video Generation with Single- and Multi-Event Control (T2V & I2V)」；处于增长早期，本周涨速 19 star/天，涨速在加快；社区健康（fork/star 比 7.2%，49 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "luoyangdekai",
-      "name": "chatgpt-plus-pro-Recharge-China",
-      "full_name": "luoyangdekai/chatgpt-plus-pro-Recharge-China",
-      "description": "2026年12月  |  ChatGPT/Codex充值/代充  |  Plus 134， Pro100 650， Pro 200 1140元，支付宝/微信开通，1分钟极速到账，官方订阅・账单可查 | 附 Grok/Gemini/Claude充值/代充                                                                               GPT代充/ChatGPT Plus充值/ ChatGPT Pro充值教程｜GPT Plus代充、GPT Pro代充、Codex代充订阅教程 ｜ ChatGPT充值 / GPT代充 / Codex充值/GPT订阅开通/Codex订阅开通 /Codex代充/GPT PLUS 充值/GPT开通",
-      "stars": 996,
-      "forks": 52,
-      "open_issues": 0,
-      "created_at": "2026-10-14T21:38:26+00:00",
-      "pushed_at": "2026-12-17T08:47:19+00:00",
-      "updated_at": "2026-12-23T12:51:30+00:00",
+      "owner": "NousResearch",
+      "name": "hermes-official-plugins",
+      "full_name": "NousResearch/hermes-official-plugins",
+      "description": "☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog.",
+      "stars": 997,
+      "forks": 351,
+      "open_issues": 178,
+      "created_at": "2026-10-10T20:51:25+00:00",
+      "pushed_at": "2026-12-23T00:15:28+00:00",
+      "updated_at": "2026-12-24T10:16:43+00:00",
       "topics": [
-        "ai-subscription",
-        "ai-subscription-china",
-        "chatgpt",
-        "chatgpt-guide",
-        "chatgpt-plus",
-        "chatgpt-plus-bulk",
-        "chatgpt-plus-daichong",
-        "chatgpt-plus-free",
-        "chatgpt-plus-guide",
-        "chatgpt-plus-inventory",
-        "chatgpt-plus-ios",
-        "chatgpt-plus-pay",
-        "chatgpt-plus-recharge",
-        "chatgpt-plus-tutorial",
-        "chatgpt-pro",
-        "chatgpt-subscription",
-        "gpt-pro-review",
-        "openai-tutorial"
+        "agent-plugins",
+        "ai-agents",
+        "claude",
+        "hermes",
+        "hermes-agent",
+        "home-assistant",
+        "llm",
+        "model-provider",
+        "nous-research",
+        "plugins",
+        "spotify"
       ],
-      "language": null,
-      "license": null,
-      "homepage": "https://wzyp.cn/shop/3F5YOW2H",
-      "html_url": "https://github.com/luoyangdekai/chatgpt-plus-pro-Recharge-China",
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://hermes-agent.nousresearch.com/docs/plugins",
+      "html_url": "https://github.com/NousResearch/hermes-official-plugins",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 822,
+      "stars_7d_ago": 964,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 705
-        },
-        {
           "d": "11-25",
-          "s": 705
+          "s": 964
         },
         {
           "d": "11-26",
-          "s": 705
+          "s": 964
         },
         {
           "d": "11-27",
-          "s": 705
+          "s": 964
         },
         {
           "d": "11-28",
-          "s": 705
+          "s": 964
         },
         {
           "d": "11-29",
-          "s": 705
+          "s": 964
         },
         {
           "d": "11-30",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-01",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-02",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-03",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-04",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-05",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-06",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-07",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-08",
-          "s": 705
+          "s": 964
         },
         {
           "d": "12-09",
-          "s": 707
+          "s": 964
         },
         {
           "d": "12-10",
-          "s": 712
+          "s": 964
         },
         {
           "d": "12-11",
-          "s": 723
+          "s": 964
         },
         {
           "d": "12-12",
-          "s": 730
+          "s": 964
         },
         {
           "d": "12-13",
-          "s": 743
+          "s": 964
         },
         {
           "d": "12-14",
-          "s": 761
+          "s": 964
         },
         {
           "d": "12-15",
-          "s": 777
+          "s": 964
         },
         {
           "d": "12-16",
-          "s": 794
+          "s": 964
         },
         {
           "d": "12-17",
-          "s": 822
+          "s": 964
         },
         {
           "d": "12-18",
-          "s": 837
+          "s": 964
         },
         {
           "d": "12-19",
-          "s": 862
+          "s": 971
         },
         {
           "d": "12-20",
-          "s": 898
+          "s": 975
         },
         {
           "d": "12-21",
-          "s": 934
-        },
-        {
-          "d": "12-22",
-          "s": 973
-        },
-        {
-          "d": "12-23",
-          "s": 996
-        }
-      ]
-    },
-    "score": {
-      "score": 93.4,
-      "breakdown": {
-        "vel": 97,
-        "acc": 64,
-        "health": 76,
-        "fresh": 81,
-        "signal": 65
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 77.83,
-      "explanation": "chatgpt-plus-pro-Recharge-China 是 未知语言 开源项目，主打「2026年12月  |  ChatGPT/Codex充值/代充  |  Plus 134， Pro100 650， Pro 200 1140元，支付宝/微信开通，1分钟极速到账，官方订阅・账单可查 | 附 Grok/Gemini/Claude充值/代充                                                                               GPT代充/ChatGPT Plus充值/ ChatGPT Pro充值教程｜GPT Plus代充、GPT Pro代充、Codex代充订阅教程 ｜ ChatGPT充值 / GPT代充 / Codex充值/GPT订阅开通/Codex订阅开通 /Codex代充/GPT PLUS 充值/GPT开通」；处于增长早期，本周涨速 25 star/天；社区健康（fork/star 比 5.2%，0 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "huladabang",
-      "name": "luci-theme-maofan",
-      "full_name": "huladabang/luci-theme-maofan",
-      "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-      "stars": 995,
-      "forks": 117,
-      "open_issues": 38,
-      "created_at": "2026-12-02T13:34:33+00:00",
-      "pushed_at": "2026-12-21T11:54:25+00:00",
-      "updated_at": "2026-12-23T12:54:45+00:00",
-      "topics": [],
-      "language": "ucode",
-      "license": "Apache-2.0",
-      "homepage": "https://mao.fan",
-      "html_url": "https://github.com/huladabang/luci-theme-maofan",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 903,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 830
-        },
-        {
-          "d": "11-25",
-          "s": 830
-        },
-        {
-          "d": "11-26",
-          "s": 830
-        },
-        {
-          "d": "11-27",
-          "s": 830
-        },
-        {
-          "d": "11-28",
-          "s": 830
-        },
-        {
-          "d": "11-29",
-          "s": 830
-        },
-        {
-          "d": "11-30",
-          "s": 830
-        },
-        {
-          "d": "12-01",
-          "s": 830
-        },
-        {
-          "d": "12-02",
-          "s": 830
-        },
-        {
-          "d": "12-03",
-          "s": 830
-        },
-        {
-          "d": "12-04",
-          "s": 830
-        },
-        {
-          "d": "12-05",
-          "s": 830
-        },
-        {
-          "d": "12-06",
-          "s": 830
-        },
-        {
-          "d": "12-07",
-          "s": 830
-        },
-        {
-          "d": "12-08",
-          "s": 830
-        },
-        {
-          "d": "12-09",
-          "s": 830
-        },
-        {
-          "d": "12-10",
-          "s": 830
-        },
-        {
-          "d": "12-11",
-          "s": 830
-        },
-        {
-          "d": "12-12",
-          "s": 832
-        },
-        {
-          "d": "12-13",
-          "s": 853
-        },
-        {
-          "d": "12-14",
-          "s": 873
-        },
-        {
-          "d": "12-15",
-          "s": 887
-        },
-        {
-          "d": "12-16",
-          "s": 898
-        },
-        {
-          "d": "12-17",
-          "s": 903
-        },
-        {
-          "d": "12-18",
-          "s": 913
-        },
-        {
-          "d": "12-19",
-          "s": 925
-        },
-        {
-          "d": "12-20",
-          "s": 935
-        },
-        {
-          "d": "12-21",
-          "s": 954
-        },
-        {
-          "d": "12-22",
           "s": 979
+        },
+        {
+          "d": "12-22",
+          "s": 988
         },
         {
           "d": "12-23",
           "s": 995
+        },
+        {
+          "d": "12-24",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 90.96,
+      "score": 83.48,
       "breakdown": {
-        "vel": 79,
-        "acc": 56,
-        "health": 91,
-        "fresh": 95,
-        "signal": 70
+        "vel": 60,
+        "acc": 99,
+        "health": 65,
+        "fresh": 80,
+        "signal": 100
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 75.8,
-      "explanation": "luci-theme-maofan 是 ucode 开源项目，主打「MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘」；处于增长早期，本周涨速 13 star/天；社区健康（fork/star 比 11.8%，38 个 open issue）、开发活跃。"
+      "base_score": 75.89,
+      "explanation": "hermes-official-plugins 是 Python 开源项目，主打「☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog.」；处于中早期增长，本周涨速 4.7 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "Simon3Sarkis",
-      "name": "super-odyssey-pc-recomp",
-      "full_name": "Simon3Sarkis/super-odyssey-pc-recomp",
-      "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
-      "stars": 999,
-      "forks": 60,
-      "open_issues": 70,
-      "created_at": "2026-11-12T01:49:10+00:00",
-      "pushed_at": "2026-12-22T00:07:09+00:00",
-      "updated_at": "2026-12-23T11:15:52+00:00",
+      "owner": "lambda-symbolics",
+      "name": "autolith",
+      "full_name": "lambda-symbolics/autolith",
+      "description": "Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent",
+      "stars": 997,
+      "forks": 83,
+      "open_issues": 27,
+      "created_at": "2026-07-11T13:02:55+00:00",
+      "pushed_at": "2026-12-24T12:22:33+00:00",
+      "updated_at": "2026-12-24T09:11:02+00:00",
       "topics": [
-        "recomp"
+        "agent",
+        "bsd",
+        "coding-agent",
+        "common-lisp",
+        "lisp",
+        "llm",
+        "mcp",
+        "nix",
+        "rlm",
+        "self-modifying",
+        "symbolic-ai",
+        "terminal"
       ],
-      "language": "C",
-      "license": "NOASSERTION",
-      "homepage": "https://buymeacoffee.com/cfkxws1i6i ",
-      "html_url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp",
-      "default_branch": "main",
+      "language": "Common Lisp",
+      "license": "ISC",
+      "homepage": "https://autolith.org",
+      "html_url": "https://github.com/lambda-symbolics/autolith",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 975,
+      "stars_7d_ago": 960,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 975
-        },
-        {
           "d": "11-25",
-          "s": 975
+          "s": 952
         },
         {
           "d": "11-26",
-          "s": 975
+          "s": 952
         },
         {
           "d": "11-27",
-          "s": 975
+          "s": 952
         },
         {
           "d": "11-28",
-          "s": 975
+          "s": 952
         },
         {
           "d": "11-29",
-          "s": 975
+          "s": 952
         },
         {
           "d": "11-30",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-01",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-02",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-03",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-04",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-05",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-06",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-07",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-08",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-09",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-10",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-11",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-12",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-13",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-14",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-15",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-16",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-17",
-          "s": 975
+          "s": 952
         },
         {
           "d": "12-18",
-          "s": 975
+          "s": 960
         },
         {
           "d": "12-19",
-          "s": 975
+          "s": 965
         },
         {
           "d": "12-20",
-          "s": 977
+          "s": 973
         },
         {
           "d": "12-21",
-          "s": 981
+          "s": 979
         },
         {
           "d": "12-22",
-          "s": 992
+          "s": 985
         },
         {
           "d": "12-23",
-          "s": 999
+          "s": 995
+        },
+        {
+          "d": "12-24",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 75.08,
+      "score": 82.01,
       "breakdown": {
-        "vel": 44,
+        "vel": 63,
         "acc": 97,
-        "health": 62,
-        "fresh": 89,
+        "health": 81,
+        "fresh": 55,
         "signal": 85
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 68.26,
-      "explanation": "super-odyssey-pc-recomp 是 C 开源项目，主打「A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.」；处于中早期增长，本周涨速 3.4 star/天，涨速在加快；项目元数据完整、开发活跃。"
+      "base_score": 74.56,
+      "explanation": "autolith 是 Common Lisp 开源项目，主打「Autolith is a human-maximalist self-modifiable general purpose Lisp AI agent」；处于中早期增长，本周涨速 5.3 star/天，涨速在加快；社区健康（fork/star 比 8.3%，27 个 open issue）、项目元数据完整。"
     }
   },
   {
@@ -673,12 +520,12 @@
       "name": "quiver-launcher",
       "full_name": "QuiverLauncher/quiver-launcher",
       "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-      "stars": 4981,
+      "stars": 4986,
       "forks": 160,
-      "open_issues": 50,
+      "open_issues": 49,
       "created_at": "2026-06-18T10:53:02+00:00",
-      "pushed_at": "2026-12-23T03:45:10+00:00",
-      "updated_at": "2026-12-23T09:26:25+00:00",
+      "pushed_at": "2026-12-24T09:45:53+00:00",
+      "updated_at": "2026-12-24T12:29:34+00:00",
       "topics": [],
       "language": "TypeScript",
       "license": "NOASSERTION",
@@ -687,134 +534,134 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4948,
+      "stars_7d_ago": 4955,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 4948
-        },
-        {
           "d": "11-25",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-26",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-27",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-28",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-29",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "11-30",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-01",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-02",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-03",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-04",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-05",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-06",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-07",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-08",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-09",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-10",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-11",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-12",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-13",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-14",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-15",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-16",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-17",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-18",
-          "s": 4948
+          "s": 4955
         },
         {
           "d": "12-19",
-          "s": 4958
+          "s": 4955
         },
         {
           "d": "12-20",
-          "s": 4964
+          "s": 4961
         },
         {
           "d": "12-21",
-          "s": 4972
+          "s": 4969
         },
         {
           "d": "12-22",
-          "s": 4978
+          "s": 4975
         },
         {
           "d": "12-23",
-          "s": 4981
+          "s": 4982
+        },
+        {
+          "d": "12-24",
+          "s": 4986
         }
       ]
     },
     "score": {
-      "score": 72.38,
+      "score": 74.74,
       "breakdown": {
-        "vel": 52,
+        "vel": 58,
         "acc": 99,
         "health": 69,
         "fresh": 48,
@@ -823,183 +670,675 @@
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 65.8,
-      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.7 star/天，涨速在加快。"
+      "base_score": 67.94,
+      "explanation": "quiver-launcher 是 TypeScript 开源项目，主打「A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.」；处于中早期增长，本周涨速 4.4 star/天，涨速在加快。"
     }
   },
   {
     "repo": {
-      "owner": "zeeekh35k",
-      "name": "stock-signals",
-      "full_name": "zeeekh35k/stock-signals",
-      "description": "stock signals — swing-trade signal automation for US stocks: webhooks, dashboards and AI agents.",
-      "stars": 200,
-      "forks": 6,
-      "open_issues": 0,
-      "created_at": "2026-12-15T06:09:59+00:00",
-      "pushed_at": "2026-12-18T15:35:03+00:00",
-      "updated_at": "2026-12-21T17:52:28+00:00",
+      "owner": "ACDevkit",
+      "name": "Kerosene",
+      "full_name": "ACDevkit/Kerosene",
+      "description": "Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook",
+      "stars": 997,
+      "forks": 134,
+      "open_issues": 172,
+      "created_at": "2026-12-03T21:40:03+00:00",
+      "pushed_at": "2026-12-24T06:32:29+00:00",
+      "updated_at": "2026-12-24T13:01:39+00:00",
       "topics": [
-        "dow-jones",
-        "finance",
-        "hang-seng-index",
-        "investing",
-        "nasdaq",
-        "sp500",
-        "stock-market",
-        "stock-signals",
-        "stocks",
-        "swing-trading",
-        "trading",
-        "trading-signals",
-        "us-stocks",
-        "webhook"
+        "asi",
+        "cpp",
+        "gta-vi",
+        "mod-menu",
+        "modding",
+        "trainer",
+        "vicehook"
       ],
-      "language": "HTML",
+      "language": "C++",
       "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/zeeekh35k/stock-signals",
+      "homepage": "https://kerosene.gg",
+      "html_url": "https://github.com/ACDevkit/Kerosene",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 7,
+      "stars_7d_ago": 982,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 0
-        },
-        {
           "d": "11-25",
-          "s": 0
+          "s": 982
         },
         {
           "d": "11-26",
-          "s": 0
+          "s": 982
         },
         {
           "d": "11-27",
-          "s": 0
+          "s": 982
         },
         {
           "d": "11-28",
-          "s": 0
+          "s": 982
         },
         {
           "d": "11-29",
-          "s": 0
+          "s": 982
         },
         {
           "d": "11-30",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-01",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-02",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-03",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-04",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-05",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-06",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-07",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-08",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-09",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-10",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-11",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-12",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-13",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-14",
-          "s": 0
+          "s": 982
         },
         {
           "d": "12-15",
-          "s": 6
+          "s": 982
         },
         {
           "d": "12-16",
-          "s": 7
+          "s": 982
         },
         {
           "d": "12-17",
-          "s": 7
+          "s": 982
         },
         {
           "d": "12-18",
-          "s": 102
+          "s": 982
         },
         {
           "d": "12-19",
-          "s": 200
+          "s": 982
         },
         {
           "d": "12-20",
-          "s": 200
+          "s": 982
         },
         {
           "d": "12-21",
-          "s": 200
+          "s": 982
         },
         {
           "d": "12-22",
-          "s": 200
+          "s": 982
         },
         {
           "d": "12-23",
-          "s": 200
+          "s": 982
+        },
+        {
+          "d": "12-24",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 61.69,
+      "score": 73.45,
       "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 66,
-        "fresh": 98,
+        "vel": 39,
+        "acc": 89,
+        "health": 70,
+        "fresh": 95,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 66.78,
+      "explanation": "Kerosene 是 C++ 开源项目，主打「Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook」；处于中早期增长，涨速在加快；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "xinyitang3",
+      "name": "cfnb",
+      "full_name": "xinyitang3/cfnb",
+      "description": "这是一个全自动的 Cloudflare CDN 节点优选工具。它通过 TCP 延迟筛选 + 反代验证（含延迟/抖动采集） + 真实带宽测速 多重机制，从多个公开数据源中聚合节点，自动识别并解析任意格式（标准代码、中文名、emoji国旗、JSON等），筛选出当前网络环境下速度最快、延迟最低、抖动最小的 Cloudflare IP，并支持自动更新至 Cloudflare DNS 以及同步至 GitHub 仓库，同时支持微信实时通知。",
+      "stars": 999,
+      "forks": 359,
+      "open_issues": 0,
+      "created_at": "2026-04-19T06:34:41+00:00",
+      "pushed_at": "2026-12-21T01:44:13+00:00",
+      "updated_at": "2026-12-24T11:53:53+00:00",
+      "topics": [
+        "automation",
+        "bandwidth-test",
+        "cloudflare",
+        "cloudflare-cdn",
+        "cross-platform",
+        "ip-scanner",
+        "network-optimization",
+        "proxy",
+        "python",
+        "wxpusher"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/xinyitang3/cfnb",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 980,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 944
+        },
+        {
+          "d": "11-26",
+          "s": 944
+        },
+        {
+          "d": "11-27",
+          "s": 945
+        },
+        {
+          "d": "11-28",
+          "s": 946
+        },
+        {
+          "d": "11-29",
+          "s": 947
+        },
+        {
+          "d": "11-30",
+          "s": 950
+        },
+        {
+          "d": "12-01",
+          "s": 952
+        },
+        {
+          "d": "12-02",
+          "s": 953
+        },
+        {
+          "d": "12-03",
+          "s": 955
+        },
+        {
+          "d": "12-04",
+          "s": 956
+        },
+        {
+          "d": "12-05",
+          "s": 957
+        },
+        {
+          "d": "12-06",
+          "s": 959
+        },
+        {
+          "d": "12-07",
+          "s": 962
+        },
+        {
+          "d": "12-08",
+          "s": 967
+        },
+        {
+          "d": "12-09",
+          "s": 970
+        },
+        {
+          "d": "12-10",
+          "s": 971
+        },
+        {
+          "d": "12-11",
+          "s": 973
+        },
+        {
+          "d": "12-12",
+          "s": 973
+        },
+        {
+          "d": "12-13",
+          "s": 974
+        },
+        {
+          "d": "12-14",
+          "s": 975
+        },
+        {
+          "d": "12-15",
+          "s": 975
+        },
+        {
+          "d": "12-16",
+          "s": 975
+        },
+        {
+          "d": "12-17",
+          "s": 979
+        },
+        {
+          "d": "12-18",
+          "s": 980
+        },
+        {
+          "d": "12-19",
+          "s": 981
+        },
+        {
+          "d": "12-20",
+          "s": 984
+        },
+        {
+          "d": "12-21",
+          "s": 988
+        },
+        {
+          "d": "12-22",
+          "s": 991
+        },
+        {
+          "d": "12-23",
+          "s": 994
+        },
+        {
+          "d": "12-24",
+          "s": 999
+        }
+      ]
+    },
+    "score": {
+      "score": 72.76,
+      "breakdown": {
+        "vel": 45,
+        "acc": 85,
+        "health": 94,
+        "fresh": 32,
         "signal": 70
       },
-      "stage": "saturated",
-      "stage_multiplier": 0.7,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 88.13,
-      "explanation": "stock-signals 是 HTML 开源项目，主打「stock signals — swing-trade signal automation for US stocks: webhooks, dashboards and AI agents.」；增长已饱和，本周涨速 28 star/天，涨速在加快；开发活跃。"
+      "base_score": 60.63,
+      "explanation": "cfnb 是 Python 开源项目，主打「这是一个全自动的 Cloudflare CDN 节点优选工具。它通过 TCP 延迟筛选 + 反代验证（含延迟/抖动采集） + 真实带宽测速 多重机制，从多个公开数据源中聚合节点，自动识别并解析任意格式（标准代码、中文名、emoji国旗、JSON等），筛选出当前网络环境下速度最快、延迟最低、抖动最小的 Cloudflare IP，并支持自动更新至 Cloudflare DNS 以及同步至 GitHub 仓库，同时支持微信实时通知。」；处于增长早期，本周涨速 2.7 star/天，涨速在加快；社区健康（fork/star 比 35.9%，0 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Cotton059",
+      "name": "Light-Help",
+      "full_name": "Cotton059/Light-Help",
+      "description": "Help the audience perform some complex operations.",
+      "stars": 997,
+      "forks": 312,
+      "open_issues": 1,
+      "created_at": "2026-03-28T10:53:21+00:00",
+      "pushed_at": "2026-12-19T09:31:10+00:00",
+      "updated_at": "2026-12-24T04:23:31+00:00",
+      "topics": [],
+      "language": "PowerShell",
+      "license": "GPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/Cotton059/Light-Help",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 978,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 912
+        },
+        {
+          "d": "11-26",
+          "s": 912
+        },
+        {
+          "d": "11-27",
+          "s": 912
+        },
+        {
+          "d": "11-28",
+          "s": 912
+        },
+        {
+          "d": "11-29",
+          "s": 912
+        },
+        {
+          "d": "11-30",
+          "s": 912
+        },
+        {
+          "d": "12-01",
+          "s": 912
+        },
+        {
+          "d": "12-02",
+          "s": 912
+        },
+        {
+          "d": "12-03",
+          "s": 922
+        },
+        {
+          "d": "12-04",
+          "s": 928
+        },
+        {
+          "d": "12-05",
+          "s": 931
+        },
+        {
+          "d": "12-06",
+          "s": 938
+        },
+        {
+          "d": "12-07",
+          "s": 946
+        },
+        {
+          "d": "12-08",
+          "s": 950
+        },
+        {
+          "d": "12-09",
+          "s": 956
+        },
+        {
+          "d": "12-10",
+          "s": 958
+        },
+        {
+          "d": "12-11",
+          "s": 961
+        },
+        {
+          "d": "12-12",
+          "s": 962
+        },
+        {
+          "d": "12-13",
+          "s": 964
+        },
+        {
+          "d": "12-14",
+          "s": 967
+        },
+        {
+          "d": "12-15",
+          "s": 969
+        },
+        {
+          "d": "12-16",
+          "s": 972
+        },
+        {
+          "d": "12-17",
+          "s": 976
+        },
+        {
+          "d": "12-18",
+          "s": 978
+        },
+        {
+          "d": "12-19",
+          "s": 981
+        },
+        {
+          "d": "12-20",
+          "s": 982
+        },
+        {
+          "d": "12-21",
+          "s": 991
+        },
+        {
+          "d": "12-22",
+          "s": 993
+        },
+        {
+          "d": "12-23",
+          "s": 995
+        },
+        {
+          "d": "12-24",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 56.8,
+      "breakdown": {
+        "vel": 45,
+        "acc": 53,
+        "health": 100,
+        "fresh": 26,
+        "signal": 55
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 51.63,
+      "explanation": "Light-Help 是 PowerShell 开源项目，主打「Help the audience perform some complex operations.」；处于中早期增长，本周涨速 2.7 star/天；社区健康（fork/star 比 31.3%，1 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Lampese",
+      "name": "codex-switcher",
+      "full_name": "Lampese/codex-switcher",
+      "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
+      "stars": 996,
+      "forks": 172,
+      "open_issues": 67,
+      "created_at": "2026-01-14T02:44:13+00:00",
+      "pushed_at": "2026-12-24T13:03:34+00:00",
+      "updated_at": "2026-12-24T03:45:33+00:00",
+      "topics": [
+        "agent",
+        "codex",
+        "openai",
+        "openai-codex",
+        "tauri",
+        "vibe",
+        "vibe-coding"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/Lampese/codex-switcher",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 970,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 936
+        },
+        {
+          "d": "11-26",
+          "s": 937
+        },
+        {
+          "d": "11-27",
+          "s": 940
+        },
+        {
+          "d": "11-28",
+          "s": 940
+        },
+        {
+          "d": "11-29",
+          "s": 941
+        },
+        {
+          "d": "11-30",
+          "s": 941
+        },
+        {
+          "d": "12-01",
+          "s": 942
+        },
+        {
+          "d": "12-02",
+          "s": 943
+        },
+        {
+          "d": "12-03",
+          "s": 945
+        },
+        {
+          "d": "12-04",
+          "s": 947
+        },
+        {
+          "d": "12-05",
+          "s": 947
+        },
+        {
+          "d": "12-06",
+          "s": 947
+        },
+        {
+          "d": "12-07",
+          "s": 948
+        },
+        {
+          "d": "12-08",
+          "s": 949
+        },
+        {
+          "d": "12-09",
+          "s": 952
+        },
+        {
+          "d": "12-10",
+          "s": 952
+        },
+        {
+          "d": "12-11",
+          "s": 953
+        },
+        {
+          "d": "12-12",
+          "s": 956
+        },
+        {
+          "d": "12-13",
+          "s": 958
+        },
+        {
+          "d": "12-14",
+          "s": 961
+        },
+        {
+          "d": "12-15",
+          "s": 966
+        },
+        {
+          "d": "12-16",
+          "s": 967
+        },
+        {
+          "d": "12-17",
+          "s": 969
+        },
+        {
+          "d": "12-18",
+          "s": 970
+        },
+        {
+          "d": "12-19",
+          "s": 974
+        },
+        {
+          "d": "12-20",
+          "s": 979
+        },
+        {
+          "d": "12-21",
+          "s": 983
+        },
+        {
+          "d": "12-22",
+          "s": 988
+        },
+        {
+          "d": "12-23",
+          "s": 994
+        },
+        {
+          "d": "12-24",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 54.51,
+      "breakdown": {
+        "vel": 53,
+        "acc": 63,
+        "health": 84,
+        "fresh": 6,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 45.42,
+      "explanation": "codex-switcher 是 Rust 开源项目，主打「A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts」；处于增长早期，本周涨速 3.7 star/天；社区健康（fork/star 比 17.3%，67 个 open issue）。"
     }
   },
   {
@@ -1038,12 +1377,8 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 6,
+      "stars_7d_ago": 101,
       "star_series": [
-        {
-          "d": "11-24",
-          "s": 0
-        },
         {
           "d": "11-25",
           "s": 0
@@ -1159,14 +1494,18 @@
         {
           "d": "12-23",
           "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 61.67,
+      "score": 50.74,
       "breakdown": {
-        "vel": 100,
-        "acc": 99,
+        "vel": 93,
+        "acc": 50,
         "health": 65,
         "fresh": 98,
         "signal": 70
@@ -1174,179 +1513,179 @@
       "stage": "saturated",
       "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 88.09,
-      "explanation": "stocks-agent 是 Python 开源项目，主打「stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.」；增长已饱和，本周涨速 28 star/天，涨速在加快；开发活跃。"
+      "base_score": 72.48,
+      "explanation": "stocks-agent 是 Python 开源项目，主打「stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.」；增长已饱和，本周涨速 14 star/天；开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "TheDeathDragon",
-      "name": "LiveTranslate",
-      "full_name": "TheDeathDragon/LiveTranslate",
-      "description": "Real-time audio translation, captures system audio + mic, runs ASR (Whisper/SenseVoice),   translates via LLM API with streaming display. Perfect for VTubers, livestreamers, and watching foreign content. Windows 实时音频翻译，ASR 语音识别后 LLM 流式翻译显示，适合 VTuber、主播和外语视频观看。",
-      "stars": 996,
-      "forks": 82,
-      "open_issues": 4,
-      "created_at": "2026-03-15T11:10:24+00:00",
-      "pushed_at": "2026-12-17T16:16:59+00:00",
-      "updated_at": "2026-12-23T07:45:55+00:00",
+      "owner": "alikon-art",
+      "name": "DeterminFlow",
+      "full_name": "alikon-art/DeterminFlow",
+      "description": "A production-oriented AI workflow runtime for building, validating, recovering, and shipping complex AI workflows as dependable services. 面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。",
+      "stars": 1000,
+      "forks": 154,
+      "open_issues": 19,
+      "created_at": "2026-08-02T07:40:51+00:00",
+      "pushed_at": "2026-12-24T12:04:49+00:00",
+      "updated_at": "2026-12-23T13:32:19+00:00",
       "topics": [
-        "asr",
-        "funasr",
-        "live-translation",
-        "real-time-translation",
-        "speech-recognition",
-        "subtitle-overlay",
-        "voice-recognition",
-        "vtuber",
-        "vtuber-software",
-        "vuter-subtitle"
+        "agent-orchestration",
+        "ai-agents",
+        "ai-workflow",
+        "fastapi",
+        "llm",
+        "multi-agent",
+        "python",
+        "workflow-automation",
+        "workflow-engine",
+        "workflow-runtime"
       ],
       "language": "Python",
-      "license": "MIT",
+      "license": "NOASSERTION",
       "homepage": null,
-      "html_url": "https://github.com/TheDeathDragon/LiveTranslate",
+      "html_url": "https://github.com/alikon-art/DeterminFlow",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 975,
+      "stars_7d_ago": 995,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 946
-        },
-        {
           "d": "11-25",
-          "s": 946
-        },
-        {
-          "d": "11-26",
-          "s": 946
-        },
-        {
-          "d": "11-27",
-          "s": 946
-        },
-        {
-          "d": "11-28",
-          "s": 946
-        },
-        {
-          "d": "11-29",
-          "s": 946
-        },
-        {
-          "d": "11-30",
-          "s": 946
-        },
-        {
-          "d": "12-01",
-          "s": 946
-        },
-        {
-          "d": "12-02",
-          "s": 946
-        },
-        {
-          "d": "12-03",
-          "s": 946
-        },
-        {
-          "d": "12-04",
-          "s": 946
-        },
-        {
-          "d": "12-05",
-          "s": 946
-        },
-        {
-          "d": "12-06",
-          "s": 946
-        },
-        {
-          "d": "12-07",
-          "s": 946
-        },
-        {
-          "d": "12-08",
-          "s": 946
-        },
-        {
-          "d": "12-09",
-          "s": 946
-        },
-        {
-          "d": "12-10",
-          "s": 946
-        },
-        {
-          "d": "12-11",
-          "s": 949
-        },
-        {
-          "d": "12-12",
-          "s": 949
-        },
-        {
-          "d": "12-13",
-          "s": 951
-        },
-        {
-          "d": "12-14",
-          "s": 953
-        },
-        {
-          "d": "12-15",
-          "s": 962
-        },
-        {
-          "d": "12-16",
           "s": 972
         },
         {
-          "d": "12-17",
+          "d": "11-26",
+          "s": 972
+        },
+        {
+          "d": "11-27",
           "s": 975
         },
         {
-          "d": "12-18",
+          "d": "11-28",
+          "s": 976
+        },
+        {
+          "d": "11-29",
+          "s": 977
+        },
+        {
+          "d": "11-30",
+          "s": 977
+        },
+        {
+          "d": "12-01",
+          "s": 977
+        },
+        {
+          "d": "12-02",
+          "s": 978
+        },
+        {
+          "d": "12-03",
           "s": 980
         },
         {
-          "d": "12-19",
-          "s": 982
+          "d": "12-04",
+          "s": 981
         },
         {
-          "d": "12-20",
+          "d": "12-05",
+          "s": 983
+        },
+        {
+          "d": "12-06",
+          "s": 984
+        },
+        {
+          "d": "12-07",
+          "s": 984
+        },
+        {
+          "d": "12-08",
+          "s": 984
+        },
+        {
+          "d": "12-09",
+          "s": 984
+        },
+        {
+          "d": "12-10",
+          "s": 986
+        },
+        {
+          "d": "12-11",
+          "s": 987
+        },
+        {
+          "d": "12-12",
           "s": 988
         },
         {
-          "d": "12-21",
+          "d": "12-13",
+          "s": 990
+        },
+        {
+          "d": "12-14",
           "s": 991
         },
         {
-          "d": "12-22",
+          "d": "12-15",
           "s": 994
         },
         {
-          "d": "12-23",
+          "d": "12-16",
+          "s": 994
+        },
+        {
+          "d": "12-17",
+          "s": 994
+        },
+        {
+          "d": "12-18",
+          "s": 995
+        },
+        {
+          "d": "12-19",
           "s": 996
+        },
+        {
+          "d": "12-20",
+          "s": 998
+        },
+        {
+          "d": "12-21",
+          "s": 998
+        },
+        {
+          "d": "12-22",
+          "s": 999
+        },
+        {
+          "d": "12-23",
+          "s": 1000
+        },
+        {
+          "d": "12-24",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 55.91,
+      "score": 47.24,
       "breakdown": {
-        "vel": 41,
-        "acc": 43,
-        "health": 86,
-        "fresh": 22,
+        "vel": 18,
+        "acc": 41,
+        "health": 96,
+        "fresh": 61,
         "signal": 70
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 46.59,
-      "explanation": "LiveTranslate 是 Python 开源项目，主打「Real-time audio translation, captures system audio + mic, runs ASR (Whisper/SenseVoice),   translates via LLM API with streaming display. Perfect for VTubers, livestreamers, and watching foreign content. Windows 实时音频翻译，ASR 语音识别后 LLM 流式翻译显示，适合 VTuber、主播和外语视频观看。」；处于增长早期，本周涨速 3.0 star/天；社区健康（fork/star 比 8.2%，4 个 open issue）。"
+      "base_score": 42.94,
+      "explanation": "DeterminFlow 是 Python 开源项目，主打「A production-oriented AI workflow runtime for building, validating, recovering, and shipping complex AI workflows as dependable services. 面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。」；处于中早期增长；社区健康（fork/star 比 15.4%，19 个 open issue）。"
     }
   },
   {
@@ -1382,10 +1721,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 197,
       "star_series": [
-        {
-          "d": "11-24",
-          "s": 185
-        },
         {
           "d": "11-25",
           "s": 185
@@ -1501,112 +1836,110 @@
         {
           "d": "12-23",
           "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 44.21,
+      "score": 47.03,
       "breakdown": {
-        "vel": 11,
-        "acc": 36,
+        "vel": 12,
+        "acc": 39,
         "health": 80,
-        "fresh": 87,
+        "fresh": 86,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 36.84,
+      "base_score": 39.19,
       "explanation": "how-profitable-startups-grow 是 JavaScript 开源项目，主打「How profitable startups grow: 740+ real startups by verified revenue band, growth trend, founder, and how each acquires customers. Updated weekly.」；处于增长早期；社区健康（fork/star 比 8.0%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "NextKde",
-      "name": "NextKde",
-      "full_name": "NextKde/NextKde",
-      "description": "NextKde (KOS Desktop Shell) is a modern desktop shell project.It replaces or enhances parts of Plasma's native interface, providing an integrated user interface that combines a top panel, application dock, launcher, global search, notification center, and system settings. ",
-      "stars": 999,
-      "forks": 85,
-      "open_issues": 41,
-      "created_at": "2025-11-07T07:52:14+00:00",
-      "pushed_at": "2026-12-21T01:06:41+00:00",
-      "updated_at": "2026-12-23T06:19:51+00:00",
+      "owner": "drandyhaas",
+      "name": "KiCadRoutingTools",
+      "full_name": "drandyhaas/KiCadRoutingTools",
+      "description": "A set of Python/Rust tools to aid routing and placement in KiCad",
+      "stars": 997,
+      "forks": 154,
+      "open_issues": 130,
+      "created_at": "2025-12-13T16:34:10+00:00",
+      "pushed_at": "2026-12-24T12:27:45+00:00",
+      "updated_at": "2026-12-24T04:53:50+00:00",
       "topics": [
-        "kde",
-        "kde-plasma",
-        "liquid-glass",
-        "macos",
-        "quickshell"
+        "kicad",
+        "pcb",
+        "routing"
       ],
-      "language": "QML",
-      "license": "GPL-3.0",
+      "language": "Python",
+      "license": "MIT",
       "homepage": null,
-      "html_url": "https://github.com/NextKde/NextKde",
+      "html_url": "https://github.com/drandyhaas/KiCadRoutingTools",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 985,
+      "stars_7d_ago": 971,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 928
-        },
-        {
           "d": "11-25",
-          "s": 928
+          "s": 960
         },
         {
           "d": "11-26",
-          "s": 928
+          "s": 960
         },
         {
           "d": "11-27",
-          "s": 928
+          "s": 960
         },
         {
           "d": "11-28",
-          "s": 928
+          "s": 960
         },
         {
           "d": "11-29",
-          "s": 928
+          "s": 960
         },
         {
           "d": "11-30",
-          "s": 928
+          "s": 960
         },
         {
           "d": "12-01",
-          "s": 928
+          "s": 960
         },
         {
           "d": "12-02",
-          "s": 928
+          "s": 960
         },
         {
           "d": "12-03",
-          "s": 933
+          "s": 960
         },
         {
           "d": "12-04",
-          "s": 935
+          "s": 960
         },
         {
           "d": "12-05",
-          "s": 940
+          "s": 960
         },
         {
           "d": "12-06",
-          "s": 947
+          "s": 960
         },
         {
           "d": "12-07",
-          "s": 950
+          "s": 960
         },
         {
           "d": "12-08",
-          "s": 953
+          "s": 960
         },
         {
           "d": "12-09",
@@ -1614,76 +1947,593 @@
         },
         {
           "d": "12-10",
-          "s": 964
+          "s": 960
         },
         {
           "d": "12-11",
-          "s": 969
+          "s": 960
         },
         {
           "d": "12-12",
-          "s": 972
+          "s": 960
         },
         {
           "d": "12-13",
-          "s": 974
+          "s": 960
         },
         {
           "d": "12-14",
-          "s": 978
+          "s": 964
         },
         {
           "d": "12-15",
-          "s": 981
+          "s": 966
         },
         {
           "d": "12-16",
-          "s": 983
+          "s": 968
         },
         {
           "d": "12-17",
-          "s": 985
+          "s": 969
         },
         {
           "d": "12-18",
-          "s": 989
+          "s": 971
         },
         {
           "d": "12-19",
-          "s": 990
+          "s": 973
         },
         {
           "d": "12-20",
-          "s": 994
+          "s": 978
         },
         {
           "d": "12-21",
-          "s": 997
+          "s": 983
         },
         {
           "d": "12-22",
-          "s": 997
+          "s": 989
         },
         {
           "d": "12-23",
+          "s": 995
+        },
+        {
+          "d": "12-24",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 38.1,
+      "breakdown": {
+        "vel": 53,
+        "acc": 80,
+        "health": 70,
+        "fresh": 0,
+        "signal": 70
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 34.63,
+      "explanation": "KiCadRoutingTools 是 Python 开源项目，主打「A set of Python/Rust tools to aid routing and placement in KiCad」；处于中早期增长，本周涨速 3.7 star/天，涨速在加快。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "securo-finance",
+      "name": "securo",
+      "full_name": "securo-finance/securo",
+      "description": "a simple finance platform to help people and companies achieve their financial goals",
+      "stars": 4975,
+      "forks": 734,
+      "open_issues": 262,
+      "created_at": "2026-03-08T19:58:11+00:00",
+      "pushed_at": "2026-12-23T23:17:24+00:00",
+      "updated_at": "2026-12-24T04:59:53+00:00",
+      "topics": [
+        "expense-tracker",
+        "finance-management",
+        "python"
+      ],
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "homepage": "https://usesecuro.com/",
+      "html_url": "https://github.com/securo-finance/securo",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4972,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 4972
+        },
+        {
+          "d": "11-26",
+          "s": 4972
+        },
+        {
+          "d": "11-27",
+          "s": 4972
+        },
+        {
+          "d": "11-28",
+          "s": 4972
+        },
+        {
+          "d": "11-29",
+          "s": 4972
+        },
+        {
+          "d": "11-30",
+          "s": 4972
+        },
+        {
+          "d": "12-01",
+          "s": 4972
+        },
+        {
+          "d": "12-02",
+          "s": 4972
+        },
+        {
+          "d": "12-03",
+          "s": 4972
+        },
+        {
+          "d": "12-04",
+          "s": 4972
+        },
+        {
+          "d": "12-05",
+          "s": 4972
+        },
+        {
+          "d": "12-06",
+          "s": 4972
+        },
+        {
+          "d": "12-07",
+          "s": 4972
+        },
+        {
+          "d": "12-08",
+          "s": 4972
+        },
+        {
+          "d": "12-09",
+          "s": 4972
+        },
+        {
+          "d": "12-10",
+          "s": 4972
+        },
+        {
+          "d": "12-11",
+          "s": 4972
+        },
+        {
+          "d": "12-12",
+          "s": 4972
+        },
+        {
+          "d": "12-13",
+          "s": 4972
+        },
+        {
+          "d": "12-14",
+          "s": 4972
+        },
+        {
+          "d": "12-15",
+          "s": 4972
+        },
+        {
+          "d": "12-16",
+          "s": 4972
+        },
+        {
+          "d": "12-17",
+          "s": 4972
+        },
+        {
+          "d": "12-18",
+          "s": 4972
+        },
+        {
+          "d": "12-19",
+          "s": 4972
+        },
+        {
+          "d": "12-20",
+          "s": 4972
+        },
+        {
+          "d": "12-21",
+          "s": 4972
+        },
+        {
+          "d": "12-22",
+          "s": 4972
+        },
+        {
+          "d": "12-23",
+          "s": 4974
+        },
+        {
+          "d": "12-24",
+          "s": 4975
+        }
+      ]
+    },
+    "score": {
+      "score": 35.72,
+      "breakdown": {
+        "vel": 12,
+        "acc": 61,
+        "health": 86,
+        "fresh": 21,
+        "signal": 85
+      },
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 1.0,
+      "base_score": 35.72,
+      "explanation": "securo 是 Python 开源项目，主打「a simple finance platform to help people and companies achieve their financial goals」；处于中后期增长；社区健康（fork/star 比 14.8%，262 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "unbrowse-ai",
+      "name": "unbrowse",
+      "full_name": "unbrowse-ai/unbrowse",
+      "description": "Give your AI agent direct access to the entire internet. Search, read, and act on X, Reddit, Amazon, YouTube, LinkedIn, and any site, even logged in. One local app and CLI, zero API fees.",
+      "stars": 999,
+      "forks": 95,
+      "open_issues": 5,
+      "created_at": "2026-01-27T15:30:07+00:00",
+      "pushed_at": "2026-12-24T13:12:06+00:00",
+      "updated_at": "2026-12-23T17:06:13+00:00",
+      "topics": [
+        "agents",
+        "antibot",
+        "antibot-bypass",
+        "antibot-detection",
+        "antibot-solver",
+        "browser-use",
+        "claude-code-plugin",
+        "cloakbrowser",
+        "codex-plugin",
+        "gemini-cli-extension",
+        "grok-bot",
+        "har",
+        "mcp-server",
+        "model-context-protocol",
+        "muse",
+        "openclaw",
+        "openclaw-skill",
+        "openclaw-skills",
+        "reverse-engineering",
+        "skills"
+      ],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "homepage": "https://unbrowse.ai",
+      "html_url": "https://github.com/unbrowse-ai/unbrowse",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 996,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 996
+        },
+        {
+          "d": "11-26",
+          "s": 996
+        },
+        {
+          "d": "11-27",
+          "s": 996
+        },
+        {
+          "d": "11-28",
+          "s": 996
+        },
+        {
+          "d": "11-29",
+          "s": 996
+        },
+        {
+          "d": "11-30",
+          "s": 996
+        },
+        {
+          "d": "12-01",
+          "s": 996
+        },
+        {
+          "d": "12-02",
+          "s": 996
+        },
+        {
+          "d": "12-03",
+          "s": 996
+        },
+        {
+          "d": "12-04",
+          "s": 996
+        },
+        {
+          "d": "12-05",
+          "s": 996
+        },
+        {
+          "d": "12-06",
+          "s": 996
+        },
+        {
+          "d": "12-07",
+          "s": 996
+        },
+        {
+          "d": "12-08",
+          "s": 996
+        },
+        {
+          "d": "12-09",
+          "s": 996
+        },
+        {
+          "d": "12-10",
+          "s": 996
+        },
+        {
+          "d": "12-11",
+          "s": 996
+        },
+        {
+          "d": "12-12",
+          "s": 996
+        },
+        {
+          "d": "12-13",
+          "s": 996
+        },
+        {
+          "d": "12-14",
+          "s": 996
+        },
+        {
+          "d": "12-15",
+          "s": 996
+        },
+        {
+          "d": "12-16",
+          "s": 996
+        },
+        {
+          "d": "12-17",
+          "s": 996
+        },
+        {
+          "d": "12-18",
+          "s": 996
+        },
+        {
+          "d": "12-19",
+          "s": 996
+        },
+        {
+          "d": "12-20",
+          "s": 996
+        },
+        {
+          "d": "12-21",
+          "s": 996
+        },
+        {
+          "d": "12-22",
+          "s": 996
+        },
+        {
+          "d": "12-23",
+          "s": 999
+        },
+        {
+          "d": "12-24",
           "s": 999
         }
       ]
     },
     "score": {
-      "score": 31.17,
+      "score": 32.36,
       "breakdown": {
-        "vel": 33,
-        "acc": 42,
-        "health": 79,
-        "fresh": 0,
-        "signal": 70
+        "vel": 12,
+        "acc": 61,
+        "health": 91,
+        "fresh": 10,
+        "signal": 85
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
       "confidence": 1.0,
-      "base_score": 25.98,
-      "explanation": "NextKde 是 QML 开源项目，主打「NextKde (KOS Desktop Shell) is a modern desktop shell project.It replaces or enhances parts of Plasma's native interface, providing an integrated user interface that combines a top panel, application dock, launcher, global search, notification center, and system settings.」；处于增长早期；社区健康（fork/star 比 8.5%，41 个 open issue）。"
+      "base_score": 32.36,
+      "explanation": "unbrowse 是 Rust 开源项目，主打「Give your AI agent direct access to the entire internet. Search, read, and act on X, Reddit, Amazon, YouTube, LinkedIn, and any site, even logged in. One local app and CLI, zero API fees.」；处于中后期增长；社区健康（fork/star 比 9.5%，5 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "splify2",
+      "name": "splify2",
+      "full_name": "splify2/splify2",
+      "description": "Панель для OpenWrt: нужные сервисы — через туннель на всех устройствах сети, остальное — напрямую",
+      "stars": 200,
+      "forks": 5,
+      "open_issues": 10,
+      "created_at": "2026-08-02T01:46:50+00:00",
+      "pushed_at": "2026-12-19T12:01:23+00:00",
+      "updated_at": "2026-12-24T08:04:00+00:00",
+      "topics": [
+        "luci",
+        "nftables",
+        "openwrt",
+        "split-tunneling",
+        "vless",
+        "vpn",
+        "wireguard"
+      ],
+      "language": "Shell",
+      "license": null,
+      "homepage": "https://splify2.github.io/#splify2",
+      "html_url": "https://github.com/splify2/splify2",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 198,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 185
+        },
+        {
+          "d": "11-26",
+          "s": 185
+        },
+        {
+          "d": "11-27",
+          "s": 185
+        },
+        {
+          "d": "11-28",
+          "s": 187
+        },
+        {
+          "d": "11-29",
+          "s": 188
+        },
+        {
+          "d": "11-30",
+          "s": 188
+        },
+        {
+          "d": "12-01",
+          "s": 188
+        },
+        {
+          "d": "12-02",
+          "s": 188
+        },
+        {
+          "d": "12-03",
+          "s": 188
+        },
+        {
+          "d": "12-04",
+          "s": 188
+        },
+        {
+          "d": "12-05",
+          "s": 190
+        },
+        {
+          "d": "12-06",
+          "s": 191
+        },
+        {
+          "d": "12-07",
+          "s": 191
+        },
+        {
+          "d": "12-08",
+          "s": 191
+        },
+        {
+          "d": "12-09",
+          "s": 191
+        },
+        {
+          "d": "12-10",
+          "s": 192
+        },
+        {
+          "d": "12-11",
+          "s": 194
+        },
+        {
+          "d": "12-12",
+          "s": 194
+        },
+        {
+          "d": "12-13",
+          "s": 194
+        },
+        {
+          "d": "12-14",
+          "s": 194
+        },
+        {
+          "d": "12-15",
+          "s": 197
+        },
+        {
+          "d": "12-16",
+          "s": 197
+        },
+        {
+          "d": "12-17",
+          "s": 197
+        },
+        {
+          "d": "12-18",
+          "s": 198
+        },
+        {
+          "d": "12-19",
+          "s": 198
+        },
+        {
+          "d": "12-20",
+          "s": 198
+        },
+        {
+          "d": "12-21",
+          "s": 198
+        },
+        {
+          "d": "12-22",
+          "s": 198
+        },
+        {
+          "d": "12-23",
+          "s": 199
+        },
+        {
+          "d": "12-24",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 31.8,
+      "breakdown": {
+        "vel": 9,
+        "acc": 43,
+        "health": 56,
+        "fresh": 61,
+        "signal": 80
+      },
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 1.0,
+      "base_score": 31.8,
+      "explanation": "splify2 是 Shell 开源项目，主打「Панель для OpenWrt: нужные сервисы — через туннель на всех устройствах сети, остальное — напрямую」；处于中后期增长。"
     }
   },
   {
@@ -1696,7 +2546,7 @@
       "forks": 10,
       "open_issues": 0,
       "created_at": "2026-11-02T14:23:51+00:00",
-      "pushed_at": "2026-12-19T18:24:28+00:00",
+      "pushed_at": "2026-12-23T14:02:56+00:00",
       "updated_at": "2026-12-23T11:13:54+00:00",
       "topics": [
         "hap",
@@ -1721,10 +2571,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 197,
       "star_series": [
-        {
-          "d": "11-24",
-          "s": 187
-        },
         {
           "d": "11-25",
           "s": 187
@@ -1840,14 +2686,18 @@
         {
           "d": "12-23",
           "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 28.23,
+      "score": 29.81,
       "breakdown": {
-        "vel": 11,
-        "acc": 57,
+        "vel": 12,
+        "acc": 61,
         "health": 71,
         "fresh": 86,
         "signal": 85
@@ -1855,526 +2705,8 @@
       "stage": "saturated",
       "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 40.33,
+      "base_score": 42.58,
       "explanation": "MijiaLAN 是 Swift 开源项目，主打「Local-first, cloud-free Xiaomi/Mijia LAN protocol library (miIO/MIoT), HomeKit HAP bridge, CLI & macOS menu bar app in Swift. · 米家局域网直连协议库与 Apple Home 桥接」；增长已饱和；社区健康（fork/star 比 5.0%，0 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "unbrowse-ai",
-      "name": "unbrowse",
-      "full_name": "unbrowse-ai/unbrowse",
-      "description": "Give your AI agent direct access to the entire internet. Search, read, and act on X, Reddit, Amazon, YouTube, LinkedIn, and any site, even logged in. One local app and CLI, zero API fees.",
-      "stars": 998,
-      "forks": 96,
-      "open_issues": 4,
-      "created_at": "2026-01-27T15:30:07+00:00",
-      "pushed_at": "2026-12-22T23:48:04+00:00",
-      "updated_at": "2026-12-23T09:55:26+00:00",
-      "topics": [
-        "agents",
-        "antibot",
-        "antibot-bypass",
-        "antibot-detection",
-        "antibot-solver",
-        "browser-use",
-        "claude-code-plugin",
-        "cloakbrowser",
-        "codex-plugin",
-        "gemini-cli-extension",
-        "grok-bot",
-        "har",
-        "mcp-server",
-        "model-context-protocol",
-        "muse",
-        "openclaw",
-        "openclaw-skill",
-        "openclaw-skills",
-        "reverse-engineering",
-        "skills"
-      ],
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "homepage": "https://unbrowse.ai",
-      "html_url": "https://github.com/unbrowse-ai/unbrowse",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 996,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 996
-        },
-        {
-          "d": "11-25",
-          "s": 996
-        },
-        {
-          "d": "11-26",
-          "s": 996
-        },
-        {
-          "d": "11-27",
-          "s": 996
-        },
-        {
-          "d": "11-28",
-          "s": 996
-        },
-        {
-          "d": "11-29",
-          "s": 996
-        },
-        {
-          "d": "11-30",
-          "s": 996
-        },
-        {
-          "d": "12-01",
-          "s": 996
-        },
-        {
-          "d": "12-02",
-          "s": 996
-        },
-        {
-          "d": "12-03",
-          "s": 996
-        },
-        {
-          "d": "12-04",
-          "s": 996
-        },
-        {
-          "d": "12-05",
-          "s": 996
-        },
-        {
-          "d": "12-06",
-          "s": 996
-        },
-        {
-          "d": "12-07",
-          "s": 996
-        },
-        {
-          "d": "12-08",
-          "s": 996
-        },
-        {
-          "d": "12-09",
-          "s": 996
-        },
-        {
-          "d": "12-10",
-          "s": 996
-        },
-        {
-          "d": "12-11",
-          "s": 996
-        },
-        {
-          "d": "12-12",
-          "s": 996
-        },
-        {
-          "d": "12-13",
-          "s": 996
-        },
-        {
-          "d": "12-14",
-          "s": 996
-        },
-        {
-          "d": "12-15",
-          "s": 996
-        },
-        {
-          "d": "12-16",
-          "s": 996
-        },
-        {
-          "d": "12-17",
-          "s": 996
-        },
-        {
-          "d": "12-18",
-          "s": 996
-        },
-        {
-          "d": "12-19",
-          "s": 996
-        },
-        {
-          "d": "12-20",
-          "s": 996
-        },
-        {
-          "d": "12-21",
-          "s": 996
-        },
-        {
-          "d": "12-22",
-          "s": 996
-        },
-        {
-          "d": "12-23",
-          "s": 998
-        }
-      ]
-    },
-    "score": {
-      "score": 27.92,
-      "breakdown": {
-        "vel": 7,
-        "acc": 57,
-        "health": 91,
-        "fresh": 10,
-        "signal": 85
-      },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
-      "confidence": 1.0,
-      "base_score": 27.92,
-      "explanation": "unbrowse 是 Rust 开源项目，主打「Give your AI agent direct access to the entire internet. Search, read, and act on X, Reddit, Amazon, YouTube, LinkedIn, and any site, even logged in. One local app and CLI, zero API fees.」；处于中后期增长；社区健康（fork/star 比 9.6%，4 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Skyvern-AI",
-      "name": "rustwright",
-      "full_name": "Skyvern-AI/rustwright",
-      "description": "Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)",
-      "stars": 1000,
-      "forks": 72,
-      "open_issues": 28,
-      "created_at": "2026-07-07T16:00:40+00:00",
-      "pushed_at": "2026-12-23T04:06:53+00:00",
-      "updated_at": "2026-12-23T02:41:51+00:00",
-      "topics": [
-        "browser-automation",
-        "cdp",
-        "chrome-devtools-protocol",
-        "chromium",
-        "napi-rs",
-        "nodejs",
-        "playwright",
-        "pyo3",
-        "python",
-        "rust"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/Skyvern-AI/rustwright",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 997,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 970
-        },
-        {
-          "d": "11-25",
-          "s": 970
-        },
-        {
-          "d": "11-26",
-          "s": 970
-        },
-        {
-          "d": "11-27",
-          "s": 970
-        },
-        {
-          "d": "11-28",
-          "s": 972
-        },
-        {
-          "d": "11-29",
-          "s": 973
-        },
-        {
-          "d": "11-30",
-          "s": 973
-        },
-        {
-          "d": "12-01",
-          "s": 974
-        },
-        {
-          "d": "12-02",
-          "s": 976
-        },
-        {
-          "d": "12-03",
-          "s": 979
-        },
-        {
-          "d": "12-04",
-          "s": 980
-        },
-        {
-          "d": "12-05",
-          "s": 981
-        },
-        {
-          "d": "12-06",
-          "s": 983
-        },
-        {
-          "d": "12-07",
-          "s": 984
-        },
-        {
-          "d": "12-08",
-          "s": 985
-        },
-        {
-          "d": "12-09",
-          "s": 985
-        },
-        {
-          "d": "12-10",
-          "s": 986
-        },
-        {
-          "d": "12-11",
-          "s": 987
-        },
-        {
-          "d": "12-12",
-          "s": 988
-        },
-        {
-          "d": "12-13",
-          "s": 990
-        },
-        {
-          "d": "12-14",
-          "s": 993
-        },
-        {
-          "d": "12-15",
-          "s": 994
-        },
-        {
-          "d": "12-16",
-          "s": 996
-        },
-        {
-          "d": "12-17",
-          "s": 997
-        },
-        {
-          "d": "12-18",
-          "s": 997
-        },
-        {
-          "d": "12-19",
-          "s": 997
-        },
-        {
-          "d": "12-20",
-          "s": 997
-        },
-        {
-          "d": "12-21",
-          "s": 997
-        },
-        {
-          "d": "12-22",
-          "s": 998
-        },
-        {
-          "d": "12-23",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 27.66,
-      "breakdown": {
-        "vel": 11,
-        "acc": 33,
-        "health": 77,
-        "fresh": 54,
-        "signal": 70
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 32.54,
-      "explanation": "rustwright 是 Python 开源项目，主打「Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)」；接近增长天花板；社区健康（fork/star 比 7.2%，28 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "kubernetes-sigs",
-      "name": "agent-sandbox",
-      "full_name": "kubernetes-sigs/agent-sandbox",
-      "description": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).",
-      "stars": 4989,
-      "forks": 696,
-      "open_issues": 242,
-      "created_at": "2025-08-12T04:55:05+00:00",
-      "pushed_at": "2026-12-23T00:54:03+00:00",
-      "updated_at": "2026-12-23T11:48:04+00:00",
-      "topics": [
-        "agent",
-        "ai",
-        "kubernetes",
-        "rl",
-        "sandbox"
-      ],
-      "language": "Go",
-      "license": "Apache-2.0",
-      "homepage": "https://agent-sandbox.sigs.k8s.io",
-      "html_url": "https://github.com/kubernetes-sigs/agent-sandbox",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 4982,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 4982
-        },
-        {
-          "d": "11-25",
-          "s": 4982
-        },
-        {
-          "d": "11-26",
-          "s": 4982
-        },
-        {
-          "d": "11-27",
-          "s": 4982
-        },
-        {
-          "d": "11-28",
-          "s": 4982
-        },
-        {
-          "d": "11-29",
-          "s": 4982
-        },
-        {
-          "d": "11-30",
-          "s": 4982
-        },
-        {
-          "d": "12-01",
-          "s": 4982
-        },
-        {
-          "d": "12-02",
-          "s": 4982
-        },
-        {
-          "d": "12-03",
-          "s": 4982
-        },
-        {
-          "d": "12-04",
-          "s": 4982
-        },
-        {
-          "d": "12-05",
-          "s": 4982
-        },
-        {
-          "d": "12-06",
-          "s": 4982
-        },
-        {
-          "d": "12-07",
-          "s": 4982
-        },
-        {
-          "d": "12-08",
-          "s": 4982
-        },
-        {
-          "d": "12-09",
-          "s": 4982
-        },
-        {
-          "d": "12-10",
-          "s": 4982
-        },
-        {
-          "d": "12-11",
-          "s": 4982
-        },
-        {
-          "d": "12-12",
-          "s": 4982
-        },
-        {
-          "d": "12-13",
-          "s": 4982
-        },
-        {
-          "d": "12-14",
-          "s": 4982
-        },
-        {
-          "d": "12-15",
-          "s": 4982
-        },
-        {
-          "d": "12-16",
-          "s": 4982
-        },
-        {
-          "d": "12-17",
-          "s": 4982
-        },
-        {
-          "d": "12-18",
-          "s": 4982
-        },
-        {
-          "d": "12-19",
-          "s": 4982
-        },
-        {
-          "d": "12-20",
-          "s": 4982
-        },
-        {
-          "d": "12-21",
-          "s": 4982
-        },
-        {
-          "d": "12-22",
-          "s": 4982
-        },
-        {
-          "d": "12-23",
-          "s": 4989
-        }
-      ]
-    },
-    "score": {
-      "score": 27.65,
-      "breakdown": {
-        "vel": 21,
-        "acc": 73,
-        "health": 87,
-        "fresh": 0,
-        "signal": 100
-      },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
-      "confidence": 1.0,
-      "base_score": 27.65,
-      "explanation": "agent-sandbox 是 Go 开源项目，主打「agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).」；处于中后期增长，涨速在加快；社区健康（fork/star 比 14.0%，242 个 open issue）、项目元数据完整。"
     }
   },
   {
@@ -2387,7 +2719,7 @@
       "forks": 148,
       "open_issues": 6,
       "created_at": "2025-05-16T18:59:58+00:00",
-      "pushed_at": "2026-12-22T09:28:25+00:00",
+      "pushed_at": "2026-12-24T00:39:21+00:00",
       "updated_at": "2026-12-23T11:49:13+00:00",
       "topics": [
         "investigation",
@@ -2403,10 +2735,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 990,
       "star_series": [
-        {
-          "d": "11-24",
-          "s": 969
-        },
         {
           "d": "11-25",
           "s": 969
@@ -2522,13 +2850,17 @@
         {
           "d": "12-23",
           "s": 997
+        },
+        {
+          "d": "12-24",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 26.88,
+      "score": 28.05,
       "breakdown": {
-        "vel": 21,
+        "vel": 24,
         "acc": 47,
         "health": 99,
         "fresh": 0,
@@ -2537,8 +2869,185 @@
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 24.44,
+      "base_score": 25.5,
       "explanation": "GHOST-osint-crm 是 JavaScript 开源项目，主打「GHOST - Global Human Operations & Surveillance Tracking:  Open-source investigation management platform for tracking people, connections, and intelligence data. Because Excel spreadsheets are for accountants, not investigators. Non-commercial license.」；处于中早期增长；社区健康（fork/star 比 14.8%，6 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "drawthingsai",
+      "name": "local-code-community",
+      "full_name": "drawthingsai/local-code-community",
+      "description": " Source code of Local Code, a private AI agent for Mac, iPad and iPhone. Runs DeepSeek 4.1 on device, with Python, Node.js and a shell built into the app.",
+      "stars": 200,
+      "forks": 15,
+      "open_issues": 6,
+      "created_at": "2026-10-21T18:58:08+00:00",
+      "pushed_at": "2026-12-23T23:22:38+00:00",
+      "updated_at": "2026-12-23T20:09:25+00:00",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "apple-silicon",
+        "artificial-intelligence",
+        "coding-agent",
+        "deepseek",
+        "ios",
+        "llm",
+        "llm-agent",
+        "llm-inference",
+        "local-llm",
+        "macos",
+        "metal",
+        "on-device-ai",
+        "qwen",
+        "swift"
+      ],
+      "language": "C",
+      "license": "GPL-3.0",
+      "homepage": "https://getlocalcode.app",
+      "html_url": "https://github.com/drawthingsai/local-code-community",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 197,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 178
+        },
+        {
+          "d": "11-26",
+          "s": 179
+        },
+        {
+          "d": "11-27",
+          "s": 179
+        },
+        {
+          "d": "11-28",
+          "s": 181
+        },
+        {
+          "d": "11-29",
+          "s": 182
+        },
+        {
+          "d": "11-30",
+          "s": 182
+        },
+        {
+          "d": "12-01",
+          "s": 183
+        },
+        {
+          "d": "12-02",
+          "s": 183
+        },
+        {
+          "d": "12-03",
+          "s": 183
+        },
+        {
+          "d": "12-04",
+          "s": 184
+        },
+        {
+          "d": "12-05",
+          "s": 187
+        },
+        {
+          "d": "12-06",
+          "s": 188
+        },
+        {
+          "d": "12-07",
+          "s": 191
+        },
+        {
+          "d": "12-08",
+          "s": 191
+        },
+        {
+          "d": "12-09",
+          "s": 192
+        },
+        {
+          "d": "12-10",
+          "s": 192
+        },
+        {
+          "d": "12-11",
+          "s": 192
+        },
+        {
+          "d": "12-12",
+          "s": 192
+        },
+        {
+          "d": "12-13",
+          "s": 194
+        },
+        {
+          "d": "12-14",
+          "s": 195
+        },
+        {
+          "d": "12-15",
+          "s": 195
+        },
+        {
+          "d": "12-16",
+          "s": 196
+        },
+        {
+          "d": "12-17",
+          "s": 196
+        },
+        {
+          "d": "12-18",
+          "s": 197
+        },
+        {
+          "d": "12-19",
+          "s": 197
+        },
+        {
+          "d": "12-20",
+          "s": 197
+        },
+        {
+          "d": "12-21",
+          "s": 197
+        },
+        {
+          "d": "12-22",
+          "s": 198
+        },
+        {
+          "d": "12-23",
+          "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 27.43,
+      "breakdown": {
+        "vel": 12,
+        "acc": 43,
+        "health": 74,
+        "fresh": 83,
+        "signal": 85
+      },
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
+      "confidence": 1.0,
+      "base_score": 39.18,
+      "explanation": "local-code-community 是 C 开源项目，主打「Source code of Local Code, a private AI agent for Mac, iPad and iPhone. Runs DeepSeek 4.1 on device, with Python, Node.js and a shell built into the app.」；增长已饱和；社区健康（fork/star 比 7.5%，6 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
@@ -2574,10 +3083,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 996,
       "star_series": [
-        {
-          "d": "11-24",
-          "s": 945
-        },
         {
           "d": "11-25",
           "s": 947
@@ -2693,14 +3198,18 @@
         {
           "d": "12-23",
           "s": 1000
+        },
+        {
+          "d": "12-24",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 25.17,
+      "score": 26.91,
       "breakdown": {
-        "vel": 13,
-        "acc": 35,
+        "vel": 15,
+        "acc": 39,
         "health": 96,
         "fresh": 38,
         "signal": 85
@@ -2708,8 +3217,498 @@
       "stage": "saturated",
       "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 35.96,
+      "base_score": 38.44,
       "explanation": "engineering-handbook 是 JavaScript 开源项目，主打「Open-source High-Level System Design, DSA, and AI Engineering handbooks. CC BY-SA 4.0, Free Forever.」；增长已饱和；社区健康（fork/star 比 11.1%，10 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "kubernetes-sigs",
+      "name": "agent-sandbox",
+      "full_name": "kubernetes-sigs/agent-sandbox",
+      "description": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).",
+      "stars": 4994,
+      "forks": 702,
+      "open_issues": 250,
+      "created_at": "2025-08-12T04:55:05+00:00",
+      "pushed_at": "2026-12-23T20:34:57+00:00",
+      "updated_at": "2026-12-24T13:05:05+00:00",
+      "topics": [
+        "agent",
+        "ai",
+        "kubernetes",
+        "rl",
+        "sandbox"
+      ],
+      "language": "Go",
+      "license": "Apache-2.0",
+      "homepage": "https://agent-sandbox.sigs.k8s.io",
+      "html_url": "https://github.com/kubernetes-sigs/agent-sandbox",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4989,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 4989
+        },
+        {
+          "d": "11-26",
+          "s": 4989
+        },
+        {
+          "d": "11-27",
+          "s": 4989
+        },
+        {
+          "d": "11-28",
+          "s": 4989
+        },
+        {
+          "d": "11-29",
+          "s": 4989
+        },
+        {
+          "d": "11-30",
+          "s": 4989
+        },
+        {
+          "d": "12-01",
+          "s": 4989
+        },
+        {
+          "d": "12-02",
+          "s": 4989
+        },
+        {
+          "d": "12-03",
+          "s": 4989
+        },
+        {
+          "d": "12-04",
+          "s": 4989
+        },
+        {
+          "d": "12-05",
+          "s": 4989
+        },
+        {
+          "d": "12-06",
+          "s": 4989
+        },
+        {
+          "d": "12-07",
+          "s": 4989
+        },
+        {
+          "d": "12-08",
+          "s": 4989
+        },
+        {
+          "d": "12-09",
+          "s": 4989
+        },
+        {
+          "d": "12-10",
+          "s": 4989
+        },
+        {
+          "d": "12-11",
+          "s": 4989
+        },
+        {
+          "d": "12-12",
+          "s": 4989
+        },
+        {
+          "d": "12-13",
+          "s": 4989
+        },
+        {
+          "d": "12-14",
+          "s": 4989
+        },
+        {
+          "d": "12-15",
+          "s": 4989
+        },
+        {
+          "d": "12-16",
+          "s": 4989
+        },
+        {
+          "d": "12-17",
+          "s": 4989
+        },
+        {
+          "d": "12-18",
+          "s": 4989
+        },
+        {
+          "d": "12-19",
+          "s": 4989
+        },
+        {
+          "d": "12-20",
+          "s": 4989
+        },
+        {
+          "d": "12-21",
+          "s": 4989
+        },
+        {
+          "d": "12-22",
+          "s": 4989
+        },
+        {
+          "d": "12-23",
+          "s": 4989
+        },
+        {
+          "d": "12-24",
+          "s": 4994
+        }
+      ]
+    },
+    "score": {
+      "score": 26.16,
+      "breakdown": {
+        "vel": 18,
+        "acc": 67,
+        "health": 87,
+        "fresh": 0,
+        "signal": 100
+      },
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 1.0,
+      "base_score": 26.16,
+      "explanation": "agent-sandbox 是 Go 开源项目，主打「agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL).」；处于中后期增长；社区健康（fork/star 比 14.1%，250 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "convex",
+      "name": "convex-auth",
+      "full_name": "convex/convex-auth",
+      "description": "Library for built-in auth",
+      "stars": 200,
+      "forks": 89,
+      "open_issues": 217,
+      "created_at": "2024-05-30T23:48:00+00:00",
+      "pushed_at": "2026-12-23T21:17:39+00:00",
+      "updated_at": "2026-12-21T09:19:00+00:00",
+      "topics": [],
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "homepage": "https://docs.convex.dev/auth/convex-auth",
+      "html_url": "https://github.com/convex/convex-auth",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 198,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 196
+        },
+        {
+          "d": "11-26",
+          "s": 196
+        },
+        {
+          "d": "11-27",
+          "s": 196
+        },
+        {
+          "d": "11-28",
+          "s": 196
+        },
+        {
+          "d": "11-29",
+          "s": 196
+        },
+        {
+          "d": "11-30",
+          "s": 196
+        },
+        {
+          "d": "12-01",
+          "s": 196
+        },
+        {
+          "d": "12-02",
+          "s": 196
+        },
+        {
+          "d": "12-03",
+          "s": 196
+        },
+        {
+          "d": "12-04",
+          "s": 196
+        },
+        {
+          "d": "12-05",
+          "s": 196
+        },
+        {
+          "d": "12-06",
+          "s": 196
+        },
+        {
+          "d": "12-07",
+          "s": 196
+        },
+        {
+          "d": "12-08",
+          "s": 196
+        },
+        {
+          "d": "12-09",
+          "s": 196
+        },
+        {
+          "d": "12-10",
+          "s": 196
+        },
+        {
+          "d": "12-11",
+          "s": 197
+        },
+        {
+          "d": "12-12",
+          "s": 197
+        },
+        {
+          "d": "12-13",
+          "s": 197
+        },
+        {
+          "d": "12-14",
+          "s": 197
+        },
+        {
+          "d": "12-15",
+          "s": 197
+        },
+        {
+          "d": "12-16",
+          "s": 198
+        },
+        {
+          "d": "12-17",
+          "s": 198
+        },
+        {
+          "d": "12-18",
+          "s": 198
+        },
+        {
+          "d": "12-19",
+          "s": 198
+        },
+        {
+          "d": "12-20",
+          "s": 199
+        },
+        {
+          "d": "12-21",
+          "s": 200
+        },
+        {
+          "d": "12-22",
+          "s": 200
+        },
+        {
+          "d": "12-23",
+          "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 19.44,
+      "breakdown": {
+        "vel": 9,
+        "acc": 54,
+        "health": 54,
+        "fresh": 0,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 17.67,
+      "explanation": "convex-auth 是 TypeScript 开源项目，主打「Library for built-in auth」；处于中早期增长；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "leanprover-community",
+      "name": "physlib",
+      "full_name": "leanprover-community/physlib",
+      "description": "A project to digitalise results from physics into Lean.",
+      "stars": 998,
+      "forks": 301,
+      "open_issues": 184,
+      "created_at": "2024-04-16T19:31:13+00:00",
+      "pushed_at": "2026-12-24T07:56:05+00:00",
+      "updated_at": "2026-12-23T21:18:00+00:00",
+      "topics": [
+        "lean",
+        "physics",
+        "theorem-proving"
+      ],
+      "language": "Lean",
+      "license": "Apache-2.0",
+      "homepage": "https://physlib.io",
+      "html_url": "https://github.com/leanprover-community/physlib",
+      "default_branch": "master",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 996,
+      "star_series": [
+        {
+          "d": "11-25",
+          "s": 996
+        },
+        {
+          "d": "11-26",
+          "s": 996
+        },
+        {
+          "d": "11-27",
+          "s": 996
+        },
+        {
+          "d": "11-28",
+          "s": 996
+        },
+        {
+          "d": "11-29",
+          "s": 996
+        },
+        {
+          "d": "11-30",
+          "s": 996
+        },
+        {
+          "d": "12-01",
+          "s": 996
+        },
+        {
+          "d": "12-02",
+          "s": 996
+        },
+        {
+          "d": "12-03",
+          "s": 996
+        },
+        {
+          "d": "12-04",
+          "s": 996
+        },
+        {
+          "d": "12-05",
+          "s": 996
+        },
+        {
+          "d": "12-06",
+          "s": 996
+        },
+        {
+          "d": "12-07",
+          "s": 996
+        },
+        {
+          "d": "12-08",
+          "s": 996
+        },
+        {
+          "d": "12-09",
+          "s": 996
+        },
+        {
+          "d": "12-10",
+          "s": 996
+        },
+        {
+          "d": "12-11",
+          "s": 996
+        },
+        {
+          "d": "12-12",
+          "s": 996
+        },
+        {
+          "d": "12-13",
+          "s": 996
+        },
+        {
+          "d": "12-14",
+          "s": 996
+        },
+        {
+          "d": "12-15",
+          "s": 996
+        },
+        {
+          "d": "12-16",
+          "s": 996
+        },
+        {
+          "d": "12-17",
+          "s": 996
+        },
+        {
+          "d": "12-18",
+          "s": 996
+        },
+        {
+          "d": "12-19",
+          "s": 996
+        },
+        {
+          "d": "12-20",
+          "s": 996
+        },
+        {
+          "d": "12-21",
+          "s": 996
+        },
+        {
+          "d": "12-22",
+          "s": 996
+        },
+        {
+          "d": "12-23",
+          "s": 998
+        },
+        {
+          "d": "12-24",
+          "s": 998
+        }
+      ]
+    },
+    "score": {
+      "score": 19.25,
+      "breakdown": {
+        "vel": 9,
+        "acc": 57,
+        "health": 70,
+        "fresh": 0,
+        "signal": 100
+      },
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 1.0,
+      "base_score": 19.25,
+      "explanation": "physlib 是 Lean 开源项目，主打「A project to digitalise results from physics into Lean.」；处于中后期增长；项目元数据完整。"
     }
   },
   {
@@ -2722,7 +3721,7 @@
       "forks": 27,
       "open_issues": 3,
       "created_at": "2026-06-30T02:49:58+00:00",
-      "pushed_at": "2026-12-23T09:23:55+00:00",
+      "pushed_at": "2026-12-24T09:05:25+00:00",
       "updated_at": "2026-12-21T18:34:02+00:00",
       "topics": [
         "2027",
@@ -2756,10 +3755,6 @@
       "stars_7d_ago": 997,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 978
-        },
-        {
           "d": "11-25",
           "s": 978
         },
@@ -2874,695 +3869,27 @@
         {
           "d": "12-23",
           "s": 998
+        },
+        {
+          "d": "12-24",
+          "s": 998
         }
       ]
     },
     "score": {
-      "score": 21.85,
+      "score": 19.06,
       "breakdown": {
-        "vel": 4,
-        "acc": 36,
+        "vel": 5,
+        "acc": 39,
         "health": 67,
         "fresh": 52,
         "signal": 100
       },
-      "stage": "late",
-      "stage_multiplier": 0.85,
+      "stage": "saturated",
+      "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 25.7,
-      "explanation": "Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships 是 Python 开源项目，主打「Tech internships & CS jobs tracker - 180 open software engineering internships from 4,300 employer job boards, auto-updated every 30 min with visa-sponsorship and H-1B sponsor data.」；接近增长天花板；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "convex",
-      "name": "convex-auth",
-      "full_name": "convex/convex-auth",
-      "description": "Library for built-in auth",
-      "stars": 200,
-      "forks": 89,
-      "open_issues": 219,
-      "created_at": "2024-05-30T23:48:00+00:00",
-      "pushed_at": "2026-12-20T09:35:22+00:00",
-      "updated_at": "2026-12-21T09:19:00+00:00",
-      "topics": [],
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "homepage": "https://docs.convex.dev/auth/convex-auth",
-      "html_url": "https://github.com/convex/convex-auth",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 198,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 197
-        },
-        {
-          "d": "11-25",
-          "s": 197
-        },
-        {
-          "d": "11-26",
-          "s": 197
-        },
-        {
-          "d": "11-27",
-          "s": 197
-        },
-        {
-          "d": "11-28",
-          "s": 197
-        },
-        {
-          "d": "11-29",
-          "s": 197
-        },
-        {
-          "d": "11-30",
-          "s": 197
-        },
-        {
-          "d": "12-01",
-          "s": 197
-        },
-        {
-          "d": "12-02",
-          "s": 197
-        },
-        {
-          "d": "12-03",
-          "s": 197
-        },
-        {
-          "d": "12-04",
-          "s": 197
-        },
-        {
-          "d": "12-05",
-          "s": 197
-        },
-        {
-          "d": "12-06",
-          "s": 197
-        },
-        {
-          "d": "12-07",
-          "s": 197
-        },
-        {
-          "d": "12-08",
-          "s": 197
-        },
-        {
-          "d": "12-09",
-          "s": 197
-        },
-        {
-          "d": "12-10",
-          "s": 197
-        },
-        {
-          "d": "12-11",
-          "s": 197
-        },
-        {
-          "d": "12-12",
-          "s": 197
-        },
-        {
-          "d": "12-13",
-          "s": 197
-        },
-        {
-          "d": "12-14",
-          "s": 197
-        },
-        {
-          "d": "12-15",
-          "s": 197
-        },
-        {
-          "d": "12-16",
-          "s": 198
-        },
-        {
-          "d": "12-17",
-          "s": 198
-        },
-        {
-          "d": "12-18",
-          "s": 198
-        },
-        {
-          "d": "12-19",
-          "s": 198
-        },
-        {
-          "d": "12-20",
-          "s": 199
-        },
-        {
-          "d": "12-21",
-          "s": 200
-        },
-        {
-          "d": "12-22",
-          "s": 200
-        },
-        {
-          "d": "12-23",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 18.67,
-      "breakdown": {
-        "vel": 7,
-        "acc": 54,
-        "health": 54,
-        "fresh": 0,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 16.98,
-      "explanation": "convex-auth 是 TypeScript 开源项目，主打「Library for built-in auth」；处于中早期增长；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "AndroidIDE-CN",
-      "name": "AIDE-Plus",
-      "full_name": "AndroidIDE-CN/AIDE-Plus",
-      "description": "AIDE+：在 Android 手机和平板上编写、构建、调试应用的 IDE | An Android IDE that runs on your phone: Java, Kotlin, C/C++, Gradle",
-      "stars": 200,
-      "forks": 7,
-      "open_issues": 1,
-      "created_at": "2025-08-02T18:05:50+00:00",
-      "pushed_at": "2026-12-21T13:33:54+00:00",
-      "updated_at": "2026-12-22T04:24:19+00:00",
-      "topics": [
-        "aide",
-        "android",
-        "android-ide",
-        "gradle",
-        "ide",
-        "java",
-        "jetpack-compose",
-        "kotlin",
-        "ndk",
-        "termux"
-      ],
-      "language": null,
-      "license": null,
-      "homepage": "https://aide.eu.org/",
-      "html_url": "https://github.com/AndroidIDE-CN/AIDE-Plus",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 195,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 176
-        },
-        {
-          "d": "11-25",
-          "s": 178
-        },
-        {
-          "d": "11-26",
-          "s": 178
-        },
-        {
-          "d": "11-27",
-          "s": 178
-        },
-        {
-          "d": "11-28",
-          "s": 178
-        },
-        {
-          "d": "11-29",
-          "s": 178
-        },
-        {
-          "d": "11-30",
-          "s": 179
-        },
-        {
-          "d": "12-01",
-          "s": 182
-        },
-        {
-          "d": "12-02",
-          "s": 182
-        },
-        {
-          "d": "12-03",
-          "s": 184
-        },
-        {
-          "d": "12-04",
-          "s": 186
-        },
-        {
-          "d": "12-05",
-          "s": 186
-        },
-        {
-          "d": "12-06",
-          "s": 188
-        },
-        {
-          "d": "12-07",
-          "s": 188
-        },
-        {
-          "d": "12-08",
-          "s": 189
-        },
-        {
-          "d": "12-09",
-          "s": 190
-        },
-        {
-          "d": "12-10",
-          "s": 191
-        },
-        {
-          "d": "12-11",
-          "s": 192
-        },
-        {
-          "d": "12-12",
-          "s": 193
-        },
-        {
-          "d": "12-13",
-          "s": 194
-        },
-        {
-          "d": "12-14",
-          "s": 194
-        },
-        {
-          "d": "12-15",
-          "s": 195
-        },
-        {
-          "d": "12-16",
-          "s": 195
-        },
-        {
-          "d": "12-17",
-          "s": 195
-        },
-        {
-          "d": "12-18",
-          "s": 195
-        },
-        {
-          "d": "12-19",
-          "s": 197
-        },
-        {
-          "d": "12-20",
-          "s": 198
-        },
-        {
-          "d": "12-21",
-          "s": 199
-        },
-        {
-          "d": "12-22",
-          "s": 200
-        },
-        {
-          "d": "12-23",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 18.24,
-      "breakdown": {
-        "vel": 16,
-        "acc": 54,
-        "health": 67,
-        "fresh": 0,
-        "signal": 65
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 21.45,
-      "explanation": "AIDE-Plus 是 未知语言 开源项目，主打「AIDE+：在 Android 手机和平板上编写、构建、调试应用的 IDE | An Android IDE that runs on your phone: Java, Kotlin, C/C++, Gradle」；接近增长天花板。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Rheosoph",
-      "name": "flow-like",
-      "full_name": "Rheosoph/flow-like",
-      "description": "Flow-Like: Strongly Typed Enterprise Scale Workflows. Built for scalability, speed, seamless AI integration and rich customization.",
-      "stars": 995,
-      "forks": 81,
-      "open_issues": 104,
-      "created_at": "2025-02-16T19:50:25+00:00",
-      "pushed_at": "2026-12-22T09:01:29+00:00",
-      "updated_at": "2026-12-21T04:45:51+00:00",
-      "topics": [
-        "agents",
-        "ai",
-        "apis",
-        "automation",
-        "data-flow",
-        "development",
-        "llm",
-        "low-code",
-        "mcp",
-        "mcp-client",
-        "n8n-alternative",
-        "no-code",
-        "retool-alternative",
-        "rust",
-        "self-hosted",
-        "temporal-alternative",
-        "typescript",
-        "visual-scripting",
-        "workflow",
-        "workflow-automation"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "homepage": "https://flow-like.com",
-      "html_url": "https://github.com/Rheosoph/flow-like",
-      "default_branch": "dev",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 993,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 983
-        },
-        {
-          "d": "11-25",
-          "s": 983
-        },
-        {
-          "d": "11-26",
-          "s": 983
-        },
-        {
-          "d": "11-27",
-          "s": 984
-        },
-        {
-          "d": "11-28",
-          "s": 984
-        },
-        {
-          "d": "11-29",
-          "s": 984
-        },
-        {
-          "d": "11-30",
-          "s": 986
-        },
-        {
-          "d": "12-01",
-          "s": 986
-        },
-        {
-          "d": "12-02",
-          "s": 986
-        },
-        {
-          "d": "12-03",
-          "s": 987
-        },
-        {
-          "d": "12-04",
-          "s": 987
-        },
-        {
-          "d": "12-05",
-          "s": 987
-        },
-        {
-          "d": "12-06",
-          "s": 987
-        },
-        {
-          "d": "12-07",
-          "s": 988
-        },
-        {
-          "d": "12-08",
-          "s": 988
-        },
-        {
-          "d": "12-09",
-          "s": 989
-        },
-        {
-          "d": "12-10",
-          "s": 989
-        },
-        {
-          "d": "12-11",
-          "s": 991
-        },
-        {
-          "d": "12-12",
-          "s": 991
-        },
-        {
-          "d": "12-13",
-          "s": 991
-        },
-        {
-          "d": "12-14",
-          "s": 991
-        },
-        {
-          "d": "12-15",
-          "s": 991
-        },
-        {
-          "d": "12-16",
-          "s": 991
-        },
-        {
-          "d": "12-17",
-          "s": 993
-        },
-        {
-          "d": "12-18",
-          "s": 994
-        },
-        {
-          "d": "12-19",
-          "s": 994
-        },
-        {
-          "d": "12-20",
-          "s": 994
-        },
-        {
-          "d": "12-21",
-          "s": 995
-        },
-        {
-          "d": "12-22",
-          "s": 995
-        },
-        {
-          "d": "12-23",
-          "s": 995
-        }
-      ]
-    },
-    "score": {
-      "score": 18.01,
-      "breakdown": {
-        "vel": 7,
-        "acc": 43,
-        "health": 60,
-        "fresh": 0,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 16.37,
-      "explanation": "flow-like 是 Rust 开源项目，主打「Flow-Like: Strongly Typed Enterprise Scale Workflows. Built for scalability, speed, seamless AI integration and rich customization.」；处于中早期增长；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "element-hq",
-      "name": "dendrite",
-      "full_name": "element-hq/dendrite",
-      "description": "Dendrite is a second-generation Matrix homeserver written in Go! ",
-      "stars": 996,
-      "forks": 107,
-      "open_issues": 277,
-      "created_at": "2024-10-17T15:16:03+00:00",
-      "pushed_at": "2026-12-18T12:22:22+00:00",
-      "updated_at": "2026-12-21T22:06:46+00:00",
-      "topics": [],
-      "language": "Go",
-      "license": "AGPL-3.0",
-      "homepage": "https://element-hq.github.io/dendrite/",
-      "html_url": "https://github.com/element-hq/dendrite",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 995,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 992
-        },
-        {
-          "d": "11-25",
-          "s": 992
-        },
-        {
-          "d": "11-26",
-          "s": 992
-        },
-        {
-          "d": "11-27",
-          "s": 993
-        },
-        {
-          "d": "11-28",
-          "s": 993
-        },
-        {
-          "d": "11-29",
-          "s": 993
-        },
-        {
-          "d": "11-30",
-          "s": 993
-        },
-        {
-          "d": "12-01",
-          "s": 993
-        },
-        {
-          "d": "12-02",
-          "s": 994
-        },
-        {
-          "d": "12-03",
-          "s": 994
-        },
-        {
-          "d": "12-04",
-          "s": 994
-        },
-        {
-          "d": "12-05",
-          "s": 995
-        },
-        {
-          "d": "12-06",
-          "s": 995
-        },
-        {
-          "d": "12-07",
-          "s": 995
-        },
-        {
-          "d": "12-08",
-          "s": 995
-        },
-        {
-          "d": "12-09",
-          "s": 995
-        },
-        {
-          "d": "12-10",
-          "s": 995
-        },
-        {
-          "d": "12-11",
-          "s": 995
-        },
-        {
-          "d": "12-12",
-          "s": 995
-        },
-        {
-          "d": "12-13",
-          "s": 995
-        },
-        {
-          "d": "12-14",
-          "s": 995
-        },
-        {
-          "d": "12-15",
-          "s": 995
-        },
-        {
-          "d": "12-16",
-          "s": 995
-        },
-        {
-          "d": "12-17",
-          "s": 995
-        },
-        {
-          "d": "12-18",
-          "s": 995
-        },
-        {
-          "d": "12-19",
-          "s": 995
-        },
-        {
-          "d": "12-20",
-          "s": 996
-        },
-        {
-          "d": "12-21",
-          "s": 996
-        },
-        {
-          "d": "12-22",
-          "s": 996
-        },
-        {
-          "d": "12-23",
-          "s": 996
-        }
-      ]
-    },
-    "score": {
-      "score": 16.39,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 66,
-        "fresh": 0,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 14.9,
-      "explanation": "dendrite 是 Go 开源项目，主打「Dendrite is a second-generation Matrix homeserver written in Go!」；处于中早期增长；项目元数据完整。"
+      "base_score": 27.22,
+      "explanation": "Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships 是 Python 开源项目，主打「Tech internships & CS jobs tracker - 180 open software engineering internships from 4,300 employer job boards, auto-updated every 30 min with visa-sponsorship and H-1B sponsor data.」；增长已饱和；项目元数据完整。"
     }
   },
   {
@@ -3588,10 +3915,6 @@
       "stars_7d_ago": 199,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 199
-        },
-        {
           "d": "11-25",
           "s": 199
         },
@@ -3706,13 +4029,17 @@
         {
           "d": "12-23",
           "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 16.09,
+      "score": 16.69,
       "breakdown": {
-        "vel": 4,
+        "vel": 5,
         "acc": 54,
         "health": 60,
         "fresh": 0,
@@ -3721,332 +4048,8 @@
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 14.62,
+      "base_score": 15.17,
       "explanation": "mxl 是 C++ 开源项目，主打「Dynamic Media Facility: Media Exchange Layer」；处于中早期增长；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "debugmcp",
-      "name": "mcp-debugger",
-      "full_name": "debugmcp/mcp-debugger",
-      "description": "A headless, agentic debugger over MCP — let your AI agents debug running programs in seven languages.",
-      "stars": 200,
-      "forks": 26,
-      "open_issues": 160,
-      "created_at": "2025-06-10T10:32:52+00:00",
-      "pushed_at": "2026-12-23T10:11:16+00:00",
-      "updated_at": "2026-12-20T11:58:27+00:00",
-      "topics": [],
-      "language": "TypeScript",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/debugmcp/mcp-debugger",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 199,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 199
-        },
-        {
-          "d": "12-07",
-          "s": 199
-        },
-        {
-          "d": "12-08",
-          "s": 199
-        },
-        {
-          "d": "12-09",
-          "s": 199
-        },
-        {
-          "d": "12-10",
-          "s": 199
-        },
-        {
-          "d": "12-11",
-          "s": 199
-        },
-        {
-          "d": "12-12",
-          "s": 199
-        },
-        {
-          "d": "12-13",
-          "s": 199
-        },
-        {
-          "d": "12-14",
-          "s": 199
-        },
-        {
-          "d": "12-15",
-          "s": 199
-        },
-        {
-          "d": "12-16",
-          "s": 199
-        },
-        {
-          "d": "12-17",
-          "s": 199
-        },
-        {
-          "d": "12-18",
-          "s": 199
-        },
-        {
-          "d": "12-19",
-          "s": 199
-        },
-        {
-          "d": "12-20",
-          "s": 200
-        },
-        {
-          "d": "12-21",
-          "s": 200
-        },
-        {
-          "d": "12-22",
-          "s": 200
-        },
-        {
-          "d": "12-23",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 15.67,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 66,
-        "fresh": 0,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 14.25,
-      "explanation": "mcp-debugger 是 TypeScript 开源项目，主打「A headless, agentic debugger over MCP — let your AI agents debug running programs in seven languages.」；处于中早期增长。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "leanprover-community",
-      "name": "physlib",
-      "full_name": "leanprover-community/physlib",
-      "description": "A project to digitalise results from physics into Lean.",
-      "stars": 996,
-      "forks": 299,
-      "open_issues": 190,
-      "created_at": "2024-04-16T19:31:13+00:00",
-      "pushed_at": "2026-12-23T13:02:38+00:00",
-      "updated_at": "2026-12-23T05:57:23+00:00",
-      "topics": [
-        "lean",
-        "physics",
-        "theorem-proving"
-      ],
-      "language": "Lean",
-      "license": "Apache-2.0",
-      "homepage": "https://physlib.io",
-      "html_url": "https://github.com/leanprover-community/physlib",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 995,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 995
-        },
-        {
-          "d": "11-25",
-          "s": 995
-        },
-        {
-          "d": "11-26",
-          "s": 995
-        },
-        {
-          "d": "11-27",
-          "s": 995
-        },
-        {
-          "d": "11-28",
-          "s": 995
-        },
-        {
-          "d": "11-29",
-          "s": 995
-        },
-        {
-          "d": "11-30",
-          "s": 995
-        },
-        {
-          "d": "12-01",
-          "s": 995
-        },
-        {
-          "d": "12-02",
-          "s": 995
-        },
-        {
-          "d": "12-03",
-          "s": 995
-        },
-        {
-          "d": "12-04",
-          "s": 995
-        },
-        {
-          "d": "12-05",
-          "s": 995
-        },
-        {
-          "d": "12-06",
-          "s": 995
-        },
-        {
-          "d": "12-07",
-          "s": 995
-        },
-        {
-          "d": "12-08",
-          "s": 995
-        },
-        {
-          "d": "12-09",
-          "s": 995
-        },
-        {
-          "d": "12-10",
-          "s": 995
-        },
-        {
-          "d": "12-11",
-          "s": 995
-        },
-        {
-          "d": "12-12",
-          "s": 995
-        },
-        {
-          "d": "12-13",
-          "s": 995
-        },
-        {
-          "d": "12-14",
-          "s": 995
-        },
-        {
-          "d": "12-15",
-          "s": 995
-        },
-        {
-          "d": "12-16",
-          "s": 995
-        },
-        {
-          "d": "12-17",
-          "s": 995
-        },
-        {
-          "d": "12-18",
-          "s": 995
-        },
-        {
-          "d": "12-19",
-          "s": 995
-        },
-        {
-          "d": "12-20",
-          "s": 995
-        },
-        {
-          "d": "12-21",
-          "s": 995
-        },
-        {
-          "d": "12-22",
-          "s": 995
-        },
-        {
-          "d": "12-23",
-          "s": 996
-        }
-      ]
-    },
-    "score": {
-      "score": 15.36,
-      "breakdown": {
-        "vel": 4,
-        "acc": 54,
-        "health": 70,
-        "fresh": 0,
-        "signal": 100
-      },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
-      "confidence": 1.0,
-      "base_score": 15.36,
-      "explanation": "physlib 是 Lean 开源项目，主打「A project to digitalise results from physics into Lean.」；处于中后期增长；项目元数据完整。"
     }
   },
   {
@@ -4057,9 +4060,9 @@
       "description": "The Operating System for Scalable Enterprise AI Agents - Run, orchestrate, and deploy Compliant Enterprise AI Agents at scale across frameworks, without lock-in, rewrites or fragile glue code. Native support for MCP, A2A. Interface with all mainstream communication channels seamlessly out of the box, production ready from day one.",
       "stars": 200,
       "forks": 93,
-      "open_issues": 154,
+      "open_issues": 156,
       "created_at": "2025-07-18T11:27:58+00:00",
-      "pushed_at": "2026-12-22T04:18:23+00:00",
+      "pushed_at": "2026-12-23T21:34:59+00:00",
       "updated_at": "2026-12-20T15:37:17+00:00",
       "topics": [
         "a2a",
@@ -4091,10 +4094,6 @@
       "stars_7d_ago": 199,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 197
-        },
-        {
           "d": "11-25",
           "s": 197
         },
@@ -4209,13 +4208,17 @@
         {
           "d": "12-23",
           "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 14.94,
+      "score": 15.5,
       "breakdown": {
-        "vel": 4,
+        "vel": 5,
         "acc": 46,
         "health": 51,
         "fresh": 0,
@@ -4224,7 +4227,7 @@
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 13.58,
+      "base_score": 14.09,
       "explanation": "agent-kernel 是 Python 开源项目，主打「The Operating System for Scalable Enterprise AI Agents - Run, orchestrate, and deploy Compliant Enterprise AI Agents at scale across frameworks, without lock-in, rewrites or fragile glue code. Native support for MCP, A2A. Interface with all mainstream communication channels seamlessly out of the box, production ready from day one.」；处于中早期增长；项目元数据完整。"
     }
   },
@@ -4250,10 +4253,6 @@
       "search_score": 1.0,
       "stars_7d_ago": 200,
       "star_series": [
-        {
-          "d": "11-24",
-          "s": 66
-        },
         {
           "d": "11-25",
           "s": 95
@@ -4369,11 +4368,15 @@
         {
           "d": "12-23",
           "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 12.6,
+      "score": 12.59,
       "breakdown": {
         "vel": 0,
         "acc": 50,
@@ -4384,328 +4387,175 @@
       "stage": "saturated",
       "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 18.0,
+      "base_score": 17.99,
       "explanation": "Pecia 是 C++ 开源项目，主打「极简记事本，Windows Notepad的替代品，轻量markdown预览，支持lua脚本处理文本。」；增长已饱和；社区健康（fork/star 比 13.0%，0 个 open issue）、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "csbuddhist",
-      "name": "Karma",
-      "full_name": "csbuddhist/Karma",
-      "description": "免费的家庭色情防护软件，图像识别、关键字、网站、应用多维度防护 | Free family pornography protection software with multi-layered protection across Image recognition, keywords, websites, and applications",
-      "stars": 200,
-      "forks": 29,
-      "open_issues": 0,
-      "created_at": "2026-07-21T11:19:32+00:00",
-      "pushed_at": "2026-12-18T00:32:48+00:00",
-      "updated_at": "2026-12-13T23:24:47+00:00",
-      "topics": [],
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/csbuddhist/Karma",
+      "owner": "cioraneanu",
+      "name": "firefly-pico",
+      "full_name": "cioraneanu/firefly-pico",
+      "description": "A delightful Firefly III companion web app for effortless transaction tracking",
+      "stars": 1000,
+      "forks": 69,
+      "open_issues": 3,
+      "created_at": "2024-04-08T11:27:58+00:00",
+      "pushed_at": "2026-12-22T09:53:55+00:00",
+      "updated_at": "2026-12-24T09:19:57+00:00",
+      "topics": [
+        "docker",
+        "expenses",
+        "firefly-iii",
+        "laravel",
+        "money",
+        "nuxt"
+      ],
+      "language": "Vue",
+      "license": "AGPL-3.0",
+      "homepage": "https://cioraneanu.github.io/firefly-pico-docs",
+      "html_url": "https://github.com/cioraneanu/firefly-pico",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 200,
+      "stars_7d_ago": 999,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 198
-        },
-        {
           "d": "11-25",
-          "s": 198
+          "s": 970
         },
         {
           "d": "11-26",
-          "s": 198
+          "s": 971
         },
         {
           "d": "11-27",
-          "s": 198
+          "s": 971
         },
         {
           "d": "11-28",
-          "s": 198
+          "s": 971
         },
         {
           "d": "11-29",
-          "s": 198
+          "s": 971
         },
         {
           "d": "11-30",
-          "s": 198
+          "s": 972
         },
         {
           "d": "12-01",
-          "s": 198
+          "s": 973
         },
         {
           "d": "12-02",
-          "s": 198
+          "s": 979
         },
         {
           "d": "12-03",
-          "s": 198
+          "s": 983
         },
         {
           "d": "12-04",
-          "s": 199
+          "s": 985
         },
         {
           "d": "12-05",
-          "s": 199
+          "s": 986
         },
         {
           "d": "12-06",
-          "s": 199
+          "s": 989
         },
         {
           "d": "12-07",
-          "s": 199
+          "s": 989
         },
         {
           "d": "12-08",
-          "s": 199
+          "s": 989
         },
         {
           "d": "12-09",
-          "s": 199
+          "s": 991
         },
         {
           "d": "12-10",
-          "s": 199
+          "s": 992
         },
         {
           "d": "12-11",
-          "s": 199
+          "s": 994
         },
         {
           "d": "12-12",
-          "s": 199
+          "s": 994
         },
         {
           "d": "12-13",
-          "s": 200
+          "s": 995
         },
         {
           "d": "12-14",
-          "s": 200
+          "s": 996
         },
         {
           "d": "12-15",
-          "s": 200
+          "s": 998
         },
         {
           "d": "12-16",
-          "s": 200
+          "s": 998
         },
         {
           "d": "12-17",
-          "s": 200
+          "s": 999
         },
         {
           "d": "12-18",
-          "s": 200
+          "s": 999
         },
         {
           "d": "12-19",
-          "s": 200
+          "s": 999
         },
         {
           "d": "12-20",
-          "s": 200
+          "s": 999
         },
         {
           "d": "12-21",
-          "s": 200
+          "s": 999
         },
         {
           "d": "12-22",
-          "s": 200
+          "s": 999
         },
         {
           "d": "12-23",
-          "s": 200
+          "s": 1000
+        },
+        {
+          "d": "12-24",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 12.03,
+      "score": 10.39,
       "breakdown": {
-        "vel": 0,
-        "acc": 46,
-        "health": 100,
-        "fresh": 58,
-        "signal": 55
+        "vel": 5,
+        "acc": 36,
+        "health": 82,
+        "fresh": 0,
+        "signal": 100
       },
       "stage": "saturated",
       "stage_multiplier": 0.7,
       "confidence": 1.0,
-      "base_score": 17.19,
-      "explanation": "Karma 是 Rust 开源项目，主打「免费的家庭色情防护软件，图像识别、关键字、网站、应用多维度防护 | Free family pornography protection software with multi-layered protection across Image recognition, keywords, websites, and applications」；增长已饱和；社区健康（fork/star 比 14.5%，0 个 open issue）。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "tilework-tech",
-      "name": "nori-cli",
-      "full_name": "tilework-tech/nori-cli",
-      "description": "A simple CLI for working with any agent",
-      "stars": 200,
-      "forks": 18,
-      "open_issues": 7,
-      "created_at": "2025-10-31T16:52:34+00:00",
-      "pushed_at": "2026-12-22T20:39:19+00:00",
-      "updated_at": "2026-12-17T15:25:12+00:00",
-      "topics": [],
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "homepage": null,
-      "html_url": "https://github.com/tilework-tech/nori-cli",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 200,
-      "star_series": [
-        {
-          "d": "11-24",
-          "s": 199
-        },
-        {
-          "d": "11-25",
-          "s": 199
-        },
-        {
-          "d": "11-26",
-          "s": 199
-        },
-        {
-          "d": "11-27",
-          "s": 199
-        },
-        {
-          "d": "11-28",
-          "s": 199
-        },
-        {
-          "d": "11-29",
-          "s": 199
-        },
-        {
-          "d": "11-30",
-          "s": 199
-        },
-        {
-          "d": "12-01",
-          "s": 199
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 199
-        },
-        {
-          "d": "12-07",
-          "s": 199
-        },
-        {
-          "d": "12-08",
-          "s": 199
-        },
-        {
-          "d": "12-09",
-          "s": 199
-        },
-        {
-          "d": "12-10",
-          "s": 199
-        },
-        {
-          "d": "12-11",
-          "s": 199
-        },
-        {
-          "d": "12-12",
-          "s": 199
-        },
-        {
-          "d": "12-13",
-          "s": 199
-        },
-        {
-          "d": "12-14",
-          "s": 199
-        },
-        {
-          "d": "12-15",
-          "s": 199
-        },
-        {
-          "d": "12-16",
-          "s": 199
-        },
-        {
-          "d": "12-17",
-          "s": 200
-        },
-        {
-          "d": "12-18",
-          "s": 200
-        },
-        {
-          "d": "12-19",
-          "s": 200
-        },
-        {
-          "d": "12-20",
-          "s": 200
-        },
-        {
-          "d": "12-21",
-          "s": 200
-        },
-        {
-          "d": "12-22",
-          "s": 200
-        },
-        {
-          "d": "12-23",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 9.24,
-      "breakdown": {
-        "vel": 0,
-        "acc": 46,
-        "health": 78,
-        "fresh": 0,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 8.4,
-      "explanation": "nori-cli 是 Rust 开源项目，主打「A simple CLI for working with any agent」；处于中早期增长；社区健康（fork/star 比 9.0%，7 个 open issue）。"
+      "base_score": 14.85,
+      "explanation": "firefly-pico 是 Vue 开源项目，主打「A delightful Firefly III companion web app for effortless transaction tracking」；增长已饱和；社区健康（fork/star 比 6.9%，3 个 open issue）、项目元数据完整。"
     }
   },
   {
@@ -4716,7 +4566,7 @@
       "description": null,
       "stars": 200,
       "forks": 31,
-      "open_issues": 39,
+      "open_issues": 40,
       "created_at": "2024-01-23T16:55:31+00:00",
       "pushed_at": "2026-12-18T16:11:55+00:00",
       "updated_at": "2026-12-04T09:04:47+00:00",
@@ -4731,10 +4581,6 @@
       "stars_7d_ago": 200,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 198
-        },
-        {
           "d": "11-25",
           "s": 198
         },
@@ -4848,6 +4694,10 @@
         },
         {
           "d": "12-23",
+          "s": 200
+        },
+        {
+          "d": "12-24",
           "s": 200
         }
       ]
@@ -4870,183 +4720,108 @@
   },
   {
     "repo": {
-      "owner": "patchorbit",
-      "name": "domscribe",
-      "full_name": "patchorbit/domscribe",
-      "description": "Domscribe is a pixel-to-code development tool that bridges the gap between running web applications and their source code.",
+      "owner": "indifferentbroccoli",
+      "name": "windrose-server-docker",
+      "full_name": "indifferentbroccoli/windrose-server-docker",
+      "description": "This is a Dockerized version of the Windrose dedicated server.",
       "stars": 200,
-      "forks": 14,
-      "open_issues": 1,
-      "created_at": "2025-09-10T04:41:57+00:00",
-      "pushed_at": "2026-12-23T05:13:41+00:00",
-      "updated_at": "2026-12-12T02:35:11+00:00",
+      "forks": 30,
+      "open_issues": 30,
+      "created_at": "2026-04-10T20:18:58+00:00",
+      "pushed_at": "2026-12-23T23:28:37+00:00",
+      "updated_at": "2026-12-12T16:05:30+00:00",
       "topics": [
-        "ai",
-        "claude-code-plugin",
-        "copilot-cli-plugin",
-        "cursor-plugin",
-        "developer-tools",
-        "devtools",
-        "gemini-cli-extension",
-        "kiro-power",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "nextjs",
-        "nuxt",
-        "react",
-        "typescript",
-        "vite",
-        "vite-plugin",
-        "vue",
-        "webpack",
-        "webpack-plugin"
+        "dedicated-server",
+        "docker",
+        "docker-compose",
+        "gameserver",
+        "indifferentbroccoli",
+        "steamcmd",
+        "windrose",
+        "windrose-server",
+        "wine"
       ],
-      "language": "TypeScript",
-      "license": "MIT",
-      "homepage": "https://domscribe.com",
-      "html_url": "https://github.com/patchorbit/domscribe",
+      "language": "Shell",
+      "license": "GPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/indifferentbroccoli/windrose-server-docker",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
       "stars_7d_ago": 200,
       "star_series": [
         {
-          "d": "11-24",
-          "s": 195
-        },
-        {
-          "d": "11-25",
-          "s": 195
-        },
-        {
-          "d": "11-26",
-          "s": 195
-        },
-        {
-          "d": "11-27",
-          "s": 195
-        },
-        {
-          "d": "11-28",
-          "s": 195
-        },
-        {
-          "d": "11-29",
-          "s": 195
-        },
-        {
-          "d": "11-30",
-          "s": 196
-        },
-        {
-          "d": "12-01",
-          "s": 196
-        },
-        {
-          "d": "12-02",
-          "s": 199
-        },
-        {
-          "d": "12-03",
-          "s": 199
-        },
-        {
-          "d": "12-04",
-          "s": 199
-        },
-        {
-          "d": "12-05",
-          "s": 199
-        },
-        {
-          "d": "12-06",
-          "s": 199
-        },
-        {
-          "d": "12-07",
-          "s": 199
-        },
-        {
-          "d": "12-08",
-          "s": 199
-        },
-        {
-          "d": "12-09",
-          "s": 199
-        },
-        {
-          "d": "12-10",
-          "s": 199
-        },
-        {
-          "d": "12-11",
-          "s": 199
-        },
-        {
-          "d": "12-12",
-          "s": 200
-        },
-        {
-          "d": "12-13",
-          "s": 200
-        },
-        {
-          "d": "12-14",
-          "s": 200
-        },
-        {
-          "d": "12-15",
-          "s": 200
-        },
-        {
-          "d": "12-16",
-          "s": 200
-        },
-        {
           "d": "12-17",
           "s": 200
         },
         {
-          "d": "12-18",
-          "s": 200
-        },
-        {
-          "d": "12-19",
-          "s": 200
-        },
-        {
-          "d": "12-20",
-          "s": 200
-        },
-        {
-          "d": "12-21",
-          "s": 200
-        },
-        {
-          "d": "12-22",
-          "s": 200
-        },
-        {
-          "d": "12-23",
+          "d": "12-24",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 6.15,
+      "score": 7.52,
       "breakdown": {
         "vel": 0,
-        "acc": 46,
-        "health": 77,
-        "fresh": 0,
-        "signal": 85
+        "acc": 50,
+        "health": 70,
+        "fresh": 30,
+        "signal": 70
       },
-      "stage": "saturated",
-      "stage_multiplier": 0.7,
-      "confidence": 1.0,
-      "base_score": 8.78,
-      "explanation": "domscribe 是 TypeScript 开源项目，主打「Domscribe is a pixel-to-code development tool that bridges the gap between running web applications and their source code.」；增长已饱和；社区健康（fork/star 比 7.0%，1 个 open issue）、项目元数据完整。"
+      "stage": "mid_late",
+      "stage_multiplier": 1.0,
+      "confidence": 0.5,
+      "base_score": 15.04,
+      "explanation": "windrose-server-docker 是 Shell 开源项目，主打「This is a Dockerized version of the Windrose dedicated server.」；处于中后期增长。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "tilework-tech",
+      "name": "nori-cli",
+      "full_name": "tilework-tech/nori-cli",
+      "description": "A simple CLI for working with any agent",
+      "stars": 200,
+      "forks": 18,
+      "open_issues": 9,
+      "created_at": "2025-10-31T16:52:34+00:00",
+      "pushed_at": "2026-12-24T06:27:13+00:00",
+      "updated_at": "2026-12-17T15:25:12+00:00",
+      "topics": [],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/tilework-tech/nori-cli",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 200,
+      "star_series": [
+        {
+          "d": "12-17",
+          "s": 200
+        },
+        {
+          "d": "12-24",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 3.62,
+      "breakdown": {
+        "vel": 0,
+        "acc": 50,
+        "health": 76,
+        "fresh": 0,
+        "signal": 55
+      },
+      "stage": "late",
+      "stage_multiplier": 0.85,
+      "confidence": 0.5,
+      "base_score": 8.53,
+      "explanation": "nori-cli 是 Rust 开源项目，主打「A simple CLI for working with any agent」；接近增长天花板；社区健康（fork/star 比 9.0%，9 个 open issue）。"
     }
   }
 ]
